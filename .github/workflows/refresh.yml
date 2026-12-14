@@ -50,4 +50,7 @@ jobs:
         if: steps.check.outputs.changed != 'true' && steps.check.outputs.flags != '0'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: gh issue create --title "Weekly check $(date -u +%Y-%m-%d): links or projects need a look" --body-file refresh-report.md
+        run: |
+          gh issue create \
+            --title "Weekly check $(date -u +%Y-%m-%d), links or projects need a look" \
+            --body-file refresh-report.md

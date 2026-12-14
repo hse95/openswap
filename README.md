@@ -52,7 +52,7 @@ Two GitHub Actions workflows run the rest:
 - **Deploy** (`.github/workflows/deploy.yml`): builds and publishes the site on every push to `main`.
 - **Weekly check** (`.github/workflows/refresh.yml`): every Monday it checks every link, refreshes GitHub stars and last-activity dates, and flags archived projects, projects with no commits in 12 months, and license changes. It opens a pull request with the changes and a report. Nothing is merged automatically.
 
-One-time setup for a fork: in **Settings > Pages**, set the source to **GitHub Actions**. In **Settings > Actions > General > Workflow permissions**, tick **Allow GitHub Actions to create and approve pull requests**.
+One-time setup for a fork: in **Settings > Pages**, choose **Deploy from a branch** and the `gh-pages` branch. In **Settings > Actions > General > Workflow permissions**, tick **Allow GitHub Actions to create and approve pull requests**.
 
 ## Data format
 
