@@ -1,0 +1,19 @@
+{
+  "name": "OpenSwap",
+  "tagline": "The free, open-source version of the software you already use.",
+  "url": "https://hse95.github.io/openswap/",
+  "repo": "https://github.com/hse95/openswap",
+  "email": "samsmith@ksu.edu",
+  "credit": "Built by Sam Smith at K-State (email me for feedback: samsmith@ksu.edu)",
+  "categories": [
+    { "id": "engineering", "label": "Engineering & Analysis" },
+    { "id": "math", "label": "Math & Computing" },
+    { "id": "cad", "label": "CAD & 3D" },
+    { "id": "aec", "label": "Architecture & GIS" },
+    { "id": "video", "label": "Video & Motion" },
+    { "id": "audio", "label": "Audio" },
+    { "id": "design", "label": "Image & Design" },
+    { "id": "office", "label": "Office & Docs" },
+    { "id": "work", "label": "Team & Dev Tools" }
+  ]
+}

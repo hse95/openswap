@@ -1,0 +1,53 @@
+name: Weekly check
+
+# Checks every link, refreshes stars and activity dates, and opens a pull request.
+# Nothing is merged automatically: a person reviews the pull request.
+# One-time setup: Settings > Actions > General > Workflow permissions >
+# tick "Allow GitHub Actions to create and approve pull requests".
+
+on:
+  schedule:
+    - cron: "17 9 * * 1" # Mondays 09:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+  issues: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Check links and refresh data
+        id: check
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/refresh.mjs
+      - name: Make sure the data still builds
+        run: node scripts/build.mjs
+      - name: Open a pull request with the changes
+        if: steps.check.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          branch="weekly-check/$(date -u +%Y-%m-%d)"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git checkout -b "$branch"
+          git add data/tools.json
+          git commit -m "Weekly check: refresh stars and dates"
+          git push --force origin "$branch"
+          gh pr create --base main --head "$branch" \
+            --title "Weekly check $(date -u +%Y-%m-%d)" \
+            --body-file refresh-report.md \
+            || gh pr edit "$branch" --body-file refresh-report.md
+      - name: Open an issue when something needs a look but no data changed
+        if: steps.check.outputs.changed != 'true' && steps.check.outputs.flags != '0'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: gh issue create --title "Weekly check $(date -u +%Y-%m-%d): links or projects need a look" --body-file refresh-report.md

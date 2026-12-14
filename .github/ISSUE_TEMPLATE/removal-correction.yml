@@ -1,0 +1,44 @@
+name: Request a removal or correction
+description: For project maintainers, trademark owners, or anyone who found a wrong or outdated entry.
+title: "Correction: "
+labels: ["correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Requests are handled promptly. If you would rather not post publicly, email samsmith@ksu.edu instead.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What do you need?
+      options:
+        - Remove an entry
+        - Correct an entry (license, status, link, description)
+        - Remove or replace an image
+        - Change how a product name is used
+    validations:
+      required: true
+  - type: input
+    id: entry
+    attributes:
+      label: Which entry?
+      description: The product or project name as shown on the site, or a link such as https://hse95.github.io/openswap/#abaqus
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: What should change?
+      description: Please include a link to a page that confirms it, if there is one.
+    validations:
+      required: true
+  - type: dropdown
+    id: role
+    attributes:
+      label: Your connection to it
+      options:
+        - I maintain the open-source project
+        - I represent the owner of the product name or trademark
+        - I am a user who noticed a problem
+    validations:
+      required: true

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Legal notice | OpenSwap</title>
+<meta name="description" content="OpenSwap legal notice: independence, trademarks, third-party projects, no warranty, and how to request a correction or removal.">
+<link rel="canonical" href="{{URL}}legal/">
+<meta name="theme-color" content="#0d1220">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script>try{var t=localStorage.getItem('openswap-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<style>{{CSS}}</style>
+</head>
+<body>
+{{SPRITE}}
+{{HEADER}}
+<main class="wrap">
+  <article class="prose" id="tools">
+    <h1>Legal notice</h1>
+    <div class="notice">
+      <p>OpenSwap is an independent, personal, non-commercial project. It is not affiliated with, sponsored or endorsed by any company or product named here, or by Kansas State University. All product names and trademarks belong to their owners and are used only to identify the products. Listed open-source projects are third-party; OpenSwap does not control them and is not responsible for their content, security or results. Information is provided as is, without warranty, and may be out of date. Many tools are early versions. For engineering analysis and design, users are responsible for verifying all results. To request a correction or removal, contact <a href="mailto:{{EMAIL}}">{{EMAIL}}</a> or <a href="{{REPO}}/issues/new?template=removal-correction.yml">open a GitHub issue</a>; requests are handled promptly.</p>
+    </div>
+
+    <h2>Product names and trademarks</h2>
+    <p>Commercial products are referred to by name, in plain text, only so that readers can find the software they already use. OpenSwap does not use their logos, product icons, screenshots or brand colors. Naming a product does not imply that its owner has reviewed, approved or is connected with this site or with any listed project.</p>
+    <p>Calling a project a "free, open-source alternative" means that it is open-source software used for a similar kind of work. It is not a statement that the project has the same features, file compatibility, accuracy or support as the commercial product.</p>
+
+    <h2>Third-party projects</h2>
+    <p>Every listed project is maintained by other people. Links leave this site. Before you install or run a tool, read its own license, documentation and security information. Status labels (Stable, Beta, Alpha), licenses, star counts and dates are taken from each project's own pages and may have changed since the last check.</p>
+    <p>Logos and screenshots of open-source projects are shown only where the project's license or media page permits it, with credit next to the image. Where that is unclear, a text monogram is used.</p>
+
+    <h2>Engineering and professional use</h2>
+    <p>Nothing on this site is engineering, legal or professional advice. Open-source analysis and design tools, including the site author's own, can contain errors. It is the responsibility of the user to verify results against hand calculations, benchmarks or independently validated software before relying on them, and to meet the requirements of the applicable codes and of their employer or client.</p>
+
+    <h2>No warranty</h2>
+    <p>The site and its data are provided "as is", without warranty of any kind, express or implied. The author is not liable for any loss or damage arising from use of this site or of any software it links to. The site's own code and data are released under the <a href="{{REPO}}/blob/main/LICENSE">MIT License</a>.</p>
+
+    <h2>Privacy</h2>
+    <p>OpenSwap uses no cookies, analytics or tracking. Your theme choice is stored only in your own browser. The site is hosted on GitHub Pages, which processes visitor IP addresses as described in GitHub's privacy statement.</p>
+
+    <h2>Corrections and removals</h2>
+    <p>If you maintain a listed project or own a named trademark and want an entry corrected or removed, email <a href="mailto:{{EMAIL}}">{{EMAIL}}</a> or use the <a href="{{REPO}}/issues/new?template=removal-correction.yml">removal or correction form</a>. Requests are handled promptly.</p>
+
+    <p style="margin-top:2.5rem"><a href="../">Back to the tools</a></p>
+  </article>
+</main>
+{{FOOTER}}
+<script>document.getElementById('theme').addEventListener('click',function(){var r=document.documentElement,n=r.dataset.theme==='light'?'dark':'light';r.dataset.theme=n;try{localStorage.setItem('openswap-theme',n)}catch(e){}});</script>
+</body>
+</html>

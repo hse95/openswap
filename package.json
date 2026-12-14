@@ -1,0 +1,12 @@
+{
+  "name": "openswap",
+  "private": true,
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "validate": "node scripts/validate.mjs",
+    "refresh": "node scripts/refresh.mjs",
+    "serve": "node scripts/serve.mjs"
+  }
+}

@@ -1,0 +1,5 @@
+dist/
+node_modules/
+research/
+.DS_Store
+refresh-report.md
