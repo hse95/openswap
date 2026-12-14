@@ -15,7 +15,7 @@ const OSI = new Set([
 ]);
 const STATUS = new Set(['stable', 'beta', 'alpha']);
 const OS = new Set(['windows', 'macos', 'linux', 'web', 'freebsd', 'android', 'ios']);
-const BANNED = /\b(clone|same as|replaces|replacement for|better than|drop-in)\b/i;
+const BANNED = /\b(clones?|same as|replaces|replacement|better than|drop-in|identical|equivalent|compatible with)\b/i;
 const isUrl = (u) => typeof u === 'string' && /^https:\/\/[^\s]+$/.test(u);
 
 export function validate(db, site) {
@@ -31,6 +31,8 @@ export function validate(db, site) {
     if (!cats.has(t.category)) errs.push(`${at}: unknown category "${t.category}"`);
     if (!t.description || t.description.length > 60) errs.push(`${at}: description missing or over 60 characters`);
     if (!Array.isArray(t.aliases)) errs.push(`${at}: aliases must be a list`);
+    if (t.also && !(Array.isArray(t.also) && t.also.every((x) => typeof x === 'string' && x))) errs.push(`${at}: also must be a list of names`);
+    if (BANNED.test(t.description || '')) errs.push(`${at}: wording rule`);
     if (!Array.isArray(t.alternatives) || !t.alternatives.length) { errs.push(`${at}: needs at least one alternative`); continue; }
     for (const a of t.alternatives) {
       const aa = `${at} -> "${a.name}"`;
@@ -38,13 +40,15 @@ export function validate(db, site) {
       if (!isUrl(a.url)) errs.push(`${aa}: url must be https`);
       if (!isUrl(a.repo_url)) errs.push(`${aa}: repo_url must be https`);
       if (!a.description || a.description.length > 130) errs.push(`${aa}: description missing or over 130 characters`);
-      if (BANNED.test(a.description || '') || BANNED.test(a.notes || '')) errs.push(`${aa}: wording rule (no "clone", "same as", "replaces", "better than")`);
+      if (BANNED.test(a.description || '') || BANNED.test(a.notes || '')) errs.push(`${aa}: wording rule (no "clone", "same as", "replaces", "better than", "identical", "compatible with")`);
       const parts = String(a.license || '').split(/\s+(?:OR|AND)\s+/);
       if (!a.license || !parts.every((p) => OSI.has(p))) errs.push(`${aa}: license "${a.license}" is not on the OSI list in scripts/validate.mjs`);
       if (!isUrl(a.license_source)) errs.push(`${aa}: license_source must be an https link`);
       if (!STATUS.has(a.status)) errs.push(`${aa}: status must be stable, beta or alpha`);
       if (!Array.isArray(a.platforms) || !a.platforms.length || !a.platforms.every((p) => OS.has(p))) errs.push(`${aa}: platforms invalid`);
       if (a.web && !isUrl(a.launch_url)) errs.push(`${aa}: web tools need launch_url`);
+      if (a.web && !a.platforms.includes('web')) errs.push(`${aa}: web is true but platforms does not include "web"`);
+      if (a.mirror_url && !/^https:\/\/github\.com\/[^/]+\/[^/]+$/.test(a.mirror_url)) errs.push(`${aa}: mirror_url must be a GitHub repository`);
       if (a.mcp && !isUrl(a.mcp_source)) errs.push(`${aa}: mcp needs mcp_source`);
       if (a.ai_built && !isUrl(a.ai_built_source)) errs.push(`${aa}: ai_built needs ai_built_source`);
       if (a.stars != null && !Number.isInteger(a.stars)) errs.push(`${aa}: stars must be a whole number or null`);

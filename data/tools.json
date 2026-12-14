@@ -8,10 +8,14 @@
         "abacus",
         "abaqus cae",
         "abaqus fea",
+        "ansys",
+        "ansys apdl",
+        "ansys workbench",
+        "mechanical apdl",
         "simulia"
       ],
       "category": "engineering",
-      "description": "Nonlinear finite element analysis",
+      "description": "Finite element analysis",
       "alternatives": [
         {
           "name": "CalculiX",
@@ -34,6 +38,7 @@
           "stars": 238,
           "last_updated": "2026-12-09",
           "notes": "Driven by text input files whose format follows Abaqus conventions, per the project README.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -56,6 +61,7 @@
           "stars": 3,
           "last_updated": "2026-12-12",
           "notes": "Windows only.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -78,15 +84,16 @@
           "stars": null,
           "last_updated": null,
           "notes": "Built for Linux; commonly run through the salome_meca platform or container images.",
+          "mirror_url": null,
           "image": null
         },
         {
-          "name": "FreeCAD",
-          "url": "https://www.freecad.org",
-          "repo_url": "https://github.com/FreeCAD/FreeCAD",
-          "description": "Parametric 3D CAD modeler with an FEM workbench that prepares models for solvers such as CalculiX and Elmer.",
-          "license": "LGPL-2.0-or-later",
-          "license_source": "https://www.freecad.org/download/",
+          "name": "Elmer FEM",
+          "url": "https://www.elmerfem.org",
+          "repo_url": "https://github.com/ElmerCSC/elmerfem",
+          "description": "Multiphysics finite element suite for structural mechanics, fluid flow, heat transfer and electromagnetics.",
+          "license": "GPL-2.0-or-later",
+          "license_source": "https://github.com/ElmerCSC/elmerfem",
           "platforms": [
             "windows",
             "macos",
@@ -99,9 +106,10 @@
           "ai_built": false,
           "ai_built_source": null,
           "status": "stable",
-          "stars": 34300,
-          "last_updated": "2026-12-13",
-          "notes": "The FEM workbench is one part of a general CAD program and relies on external solvers.",
+          "stars": 1700,
+          "last_updated": "2026-12-10",
+          "notes": "The solver library is LGPL-2.1-or-later; ElmerGUI and most solver modules are GPL. macOS needs a source build.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -127,114 +135,12 @@
           "stars": null,
           "last_updated": "2026-12-13",
           "notes": "Early stage; the project names no closed product and is filed here because it writes Abaqus input decks. Results must be checked by a qualified person.",
+          "mirror_url": null,
           "image": null
         }
-      ]
-    },
-    {
-      "id": "ansys-mechanical",
-      "name": "Ansys Mechanical",
-      "vendor": "Ansys",
-      "aliases": [
-        "ansys",
-        "ansys apdl",
-        "ansys workbench",
-        "mechanical apdl"
       ],
-      "category": "engineering",
-      "description": "Structural and thermal finite element analysis",
-      "alternatives": [
-        {
-          "name": "CalculiX",
-          "url": "https://www.calculix.de/",
-          "repo_url": "https://github.com/Dhondtguido/CalculiX",
-          "description": "Finite element solver for linear and nonlinear static, dynamic and thermal problems, with a pre/post tool.",
-          "license": "GPL-2.0-only",
-          "license_source": "https://github.com/Dhondtguido/CalculiX",
-          "platforms": [
-            "windows",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": 238,
-          "last_updated": "2026-12-09",
-          "notes": "Driven by text input files whose format follows Abaqus conventions, per the project README.",
-          "image": null
-        },
-        {
-          "name": "PrePoMax",
-          "url": "https://prepomax.fs.um.si/",
-          "repo_url": "https://github.com/PrePoMax/PrePoMax",
-          "description": "Graphical pre- and post-processor for the CalculiX solver: CAD import, meshing, model setup and result views.",
-          "license": "GPL-3.0",
-          "license_source": "https://github.com/PrePoMax/PrePoMax",
-          "platforms": [
-            "windows"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": true,
-          "mcp_source": "https://github.com/PrePoMax/PrePoMax",
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": 3,
-          "last_updated": "2026-12-12",
-          "notes": "Windows only.",
-          "image": null
-        },
-        {
-          "name": "code_aster",
-          "url": "https://code-aster.org/",
-          "repo_url": "https://gitlab.com/codeaster/src",
-          "description": "General-purpose finite element solver for structural mechanics, thermal analysis and dynamics, from EDF R&D.",
-          "license": "GPL-3.0",
-          "license_source": "https://gitlab.com/codeaster/src",
-          "platforms": [
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": null,
-          "last_updated": null,
-          "notes": "Built for Linux; commonly run through the salome_meca platform or container images.",
-          "image": null
-        },
-        {
-          "name": "Elmer FEM",
-          "url": "https://www.elmerfem.org",
-          "repo_url": "https://github.com/ElmerCSC/elmerfem",
-          "description": "Multiphysics finite element suite for structural mechanics, fluid flow, heat transfer and electromagnetics.",
-          "license": "GPL-2.0-or-later",
-          "license_source": "https://github.com/ElmerCSC/elmerfem",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": 1700,
-          "last_updated": "2026-12-10",
-          "notes": "The solver library is LGPL-2.1-or-later; ElmerGUI and most solver modules are GPL. macOS needs a source build.",
-          "image": null
-        }
+      "also": [
+        "Ansys Mechanical"
       ]
     },
     {
@@ -270,6 +176,7 @@
           "stars": 1700,
           "last_updated": "2026-12-10",
           "notes": "The solver library is LGPL-2.1-or-later; ElmerGUI and most solver modules are GPL. macOS needs a source build.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -294,6 +201,7 @@
           "stars": 1200,
           "last_updated": "2026-12-14",
           "notes": "A programming library with no graphical interface; the Windows conda build lacks PETSc, so WSL2 or Docker is advised.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -317,17 +225,23 @@
           "stars": 2400,
           "last_updated": "2026-12-13",
           "notes": "A framework for building simulation apps rather than a point-and-click program; Windows only through WSL.",
+          "mirror_url": null,
           "image": null
         }
-      ]
+      ],
+      "also": []
     },
     {
       "id": "sap2000",
       "name": "SAP2000",
       "vendor": "Computers and Structures, Inc.",
       "aliases": [
+        "computers and structures, inc.",
+        "csi etabs",
         "csi sap",
         "csi sap2000",
+        "e-tabs",
+        "etab",
         "sap",
         "sap 2000"
       ],
@@ -356,6 +270,7 @@
           "stars": 798,
           "last_updated": "2026-12-12",
           "notes": "Used by writing Python scripts; there is no graphical model editor.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -380,6 +295,7 @@
           "stars": 469,
           "last_updated": "2026-11-23",
           "notes": "2D only and script-driven; the repository LICENSE is LGPL-3.0 while its package metadata says GPL-3.0-or-later.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -402,68 +318,12 @@
           "stars": 97,
           "last_updated": "2026-12-14",
           "notes": "Version 0.x with code design still in development; a free account is optional and only needed for cloud saving.",
+          "mirror_url": null,
           "image": null
         }
-      ]
-    },
-    {
-      "id": "etabs",
-      "name": "ETABS",
-      "vendor": "Computers and Structures, Inc.",
-      "aliases": [
-        "csi etabs",
-        "e-tabs",
-        "etab"
       ],
-      "category": "engineering",
-      "description": "Building structural analysis and design",
-      "alternatives": [
-        {
-          "name": "Pynite",
-          "url": "https://github.com/JWock82/Pynite",
-          "repo_url": "https://github.com/JWock82/Pynite",
-          "description": "Python library for 3D frame, truss and plate analysis: static, P-Delta, modal, with load combinations.",
-          "license": "MIT",
-          "license_source": "https://github.com/JWock82/Pynite",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": 798,
-          "last_updated": "2026-12-12",
-          "notes": "Used by writing Python scripts; there is no graphical model editor.",
-          "image": null
-        },
-        {
-          "name": "Stabileo",
-          "url": "https://stabileo.com",
-          "repo_url": "https://github.com/lambdaclass/stabileo",
-          "description": "Browser-based 2D and 3D structural analysis of frames, trusses, plates and shells; the solver runs locally.",
-          "license": "AGPL-3.0-only",
-          "license_source": "https://github.com/lambdaclass/stabileo",
-          "platforms": [
-            "web"
-          ],
-          "web": true,
-          "launch_url": "https://stabileo.com",
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "beta",
-          "stars": 97,
-          "last_updated": "2026-12-14",
-          "notes": "Version 0.x with code design still in development; a free account is optional and only needed for cloud saving.",
-          "image": null
-        }
+      "also": [
+        "ETABS"
       ]
     },
     {
@@ -497,6 +357,7 @@
           "stars": 2300,
           "last_updated": "2026-12-13",
           "notes": "Packaged for Ubuntu; runs on Windows through WSL and on macOS through an Ubuntu virtual machine.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -519,8 +380,9 @@
           "ai_built_source": null,
           "status": "stable",
           "stars": null,
-          "last_updated": "2026-06-26",
+          "last_updated": null,
           "notes": "A separate code line from the Foundation release; prebuilt for Linux and Windows, built from source on macOS.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -545,9 +407,11 @@
           "stars": 1900,
           "last_updated": "2026-12-09",
           "notes": "Configured through text files; the prebuilt binaries leave out the discrete adjoint solver.",
+          "mirror_url": null,
           "image": null
         }
-      ]
+      ],
+      "also": []
     },
     {
       "id": "tecplot",
@@ -581,8 +445,9 @@
           "ai_built_source": null,
           "status": "stable",
           "stars": null,
-          "last_updated": "2026-11-13",
+          "last_updated": "2026-12-14",
           "notes": "The GitHub repository is a mirror; development happens on Kitware's GitLab.",
+          "mirror_url": "https://github.com/Kitware/ParaView",
           "image": null
         },
         {
@@ -607,9 +472,11 @@
           "stars": null,
           "last_updated": "2026-12-10",
           "notes": "",
+          "mirror_url": null,
           "image": null
         }
-      ]
+      ],
+      "also": []
     },
     {
       "id": "hypermesh",
@@ -643,8 +510,9 @@
           "ai_built_source": null,
           "status": "stable",
           "stars": null,
-          "last_updated": "2026-03-24",
+          "last_updated": null,
           "notes": "GPL with a linking exception; the authors sell a commercial license for closed-source redistribution.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -668,9 +536,11 @@
           "stars": null,
           "last_updated": "2026-07-27",
           "notes": "Source is split across many repositories under the SalomePlatform GitHub organization.",
+          "mirror_url": null,
           "image": null
         }
-      ]
+      ],
+      "also": []
     },
     {
       "id": "grasshopper",
@@ -679,7 +549,8 @@
       "aliases": [
         "gh",
         "grasshopper 3d",
-        "grasshopper3d",
+        "karamba",
+        "karamba3d",
         "rhino grasshopper"
       ],
       "category": "engineering",
@@ -707,6 +578,7 @@
           "stars": 2600,
           "last_updated": "2026-12-12",
           "notes": "Runs inside Blender; its README describes parametric geometry tools, not structural analysis.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -723,67 +595,17 @@
           "launch_url": "https://hse95.github.io/nodal/",
           "mcp": false,
           "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
+          "ai_built": true,
+          "ai_built_source": "https://github.com/hse95/nodal/commits/main",
           "status": "beta",
           "stars": 2,
           "last_updated": "2026-12-03",
           "notes": "Version 0.x; its README says it is for exploration, teaching and early-stage design and that results must be checked.",
-          "image": {
-            "src": "assets/shots/nodal.webp",
-            "alt": "Nodal: a node graph next to a 3D portal frame with bending moment diagrams",
-            "credit": "Screenshot from the Nodal repository (MIT), by the site author",
-            "license": "MIT",
-            "source_url": "https://github.com/hse95/nodal/blob/main/docs/media/hero.png",
-            "width": 1000,
-            "height": 597
-          }
+          "mirror_url": null,
+          "image": null
         }
-      ]
-    },
-    {
-      "id": "karamba3d",
-      "name": "Karamba3D",
-      "vendor": "",
-      "aliases": [
-        "caramba",
-        "karamba",
-        "karamba 3d"
       ],
-      "category": "engineering",
-      "description": "Parametric structural analysis",
-      "alternatives": [
-        {
-          "name": "Nodal",
-          "url": "https://hse95.github.io/nodal/",
-          "repo_url": "https://github.com/hse95/nodal",
-          "description": "Browser app for node-based parametric modeling with built-in frame, truss and shell finite element analysis.",
-          "license": "MIT",
-          "license_source": "https://github.com/hse95/nodal",
-          "platforms": [
-            "web"
-          ],
-          "web": true,
-          "launch_url": "https://hse95.github.io/nodal/",
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "beta",
-          "stars": 2,
-          "last_updated": "2026-12-03",
-          "notes": "Version 0.x; its README says it is for exploration, teaching and early-stage design and that results must be checked.",
-          "image": {
-            "src": "assets/shots/nodal.webp",
-            "alt": "Nodal: a node graph next to a 3D portal frame with bending moment diagrams",
-            "credit": "Screenshot from the Nodal repository (MIT), by the site author",
-            "license": "MIT",
-            "source_url": "https://github.com/hse95/nodal/blob/main/docs/media/hero.png",
-            "width": 1000,
-            "height": 597
-          }
-        }
-      ]
+      "also": []
     },
     {
       "id": "mathcad",
@@ -817,6 +639,7 @@
           "stars": null,
           "last_updated": "2026-10-30",
           "notes": "Calculations are laid out in cells, not placed freely on a page.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -840,6 +663,7 @@
           "stars": 112,
           "last_updated": "2026-12-12",
           "notes": "Community fork made after the original Calcpad went closed-source; current releases are 8.0 betas.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -862,15 +686,8 @@
           "stars": 0,
           "last_updated": "2026-12-08",
           "notes": "New project; its README says it may contain errors and results should be verified. It does not open Mathcad files.",
-          "image": {
-            "src": "assets/shots/icalpad.webp",
-            "alt": "iCalPad: a worksheet with equations, a plot and an annotated sketch",
-            "credit": "Screenshot from the iCalPad repository (MIT), by the site author",
-            "license": "MIT",
-            "source_url": "https://github.com/hse95/icalpad/blob/main/docs/media/hero.png",
-            "width": 1000,
-            "height": 625
-          }
+          "mirror_url": null,
+          "image": null
         },
         {
           "name": "handcalcs",
@@ -894,9 +711,11 @@
           "stars": 5800,
           "last_updated": "2026-12-13",
           "notes": "Runs inside Jupyter or Streamlit; it formats Python calculations and is not a worksheet application by itself.",
+          "mirror_url": null,
           "image": null
         }
-      ]
+      ],
+      "also": []
     },
     {
       "id": "matlab",
@@ -914,7 +733,7 @@
           "name": "GNU Octave",
           "url": "https://octave.org",
           "repo_url": "https://hg.octave.org/octave",
-          "description": "Scientific programming language with built-in 2D/3D plotting; its syntax is largely compatible with MATLAB.",
+          "description": "Scientific programming language with built-in 2D/3D plotting, aimed at numerical computation.",
           "license": "GPL-3.0-or-later",
           "license_source": "https://github.com/gnu-octave/octave",
           "platforms": [
@@ -930,8 +749,9 @@
           "ai_built_source": null,
           "status": "stable",
           "stars": null,
-          "last_updated": "2026-06-01",
-          "notes": "The main repository is Mercurial; the GitHub repository is a mirror.",
+          "last_updated": "2026-12-12",
+          "notes": "The project aims to run MATLAB scripts with few changes; check your own code.",
+          "mirror_url": "https://github.com/gnu-octave/octave",
           "image": null
         },
         {
@@ -954,8 +774,9 @@
           "ai_built_source": null,
           "status": "stable",
           "stars": null,
-          "last_updated": "2026-10-15",
+          "last_updated": null,
           "notes": "Binaries are compiled and published by Dassault Systèmes.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -980,9 +801,11 @@
           "stars": 49100,
           "last_updated": "2026-12-12",
           "notes": "A different language: existing MATLAB code has to be rewritten.",
+          "mirror_url": null,
           "image": null
         }
-      ]
+      ],
+      "also": []
     },
     {
       "id": "simulink",
@@ -1015,8 +838,9 @@
           "ai_built_source": null,
           "status": "stable",
           "stars": null,
-          "last_updated": "2026-10-15",
+          "last_updated": null,
           "notes": "Part of the Scilab download, not a separate install.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -1041,21 +865,26 @@
           "stars": 1400,
           "last_updated": "2026-12-13",
           "notes": "Offered under GNU AGPL v3 or the consortium's own OSMC Public License, at the recipient's choice.",
+          "mirror_url": null,
           "image": null
         }
-      ]
+      ],
+      "also": []
     },
     {
       "id": "mathematica",
       "name": "Mathematica",
       "vendor": "Wolfram Research",
       "aliases": [
+        "maple flow",
+        "maple soft",
+        "maplesoft",
         "wolfram",
         "wolfram language",
         "wolfram mathematica"
       ],
       "category": "math",
-      "description": "Symbolic and numeric computer algebra system",
+      "description": "Symbolic and numeric computer algebra",
       "alternatives": [
         {
           "name": "Maxima",
@@ -1077,32 +906,9 @@
           "ai_built_source": null,
           "status": "stable",
           "stars": null,
-          "last_updated": "2026-08-17",
-          "notes": "Runs in a terminal by default; wxMaxima adds a notebook interface.",
-          "image": null
-        },
-        {
-          "name": "wxMaxima",
-          "url": "https://wxMaxima-developers.github.io/wxmaxima/",
-          "repo_url": "https://github.com/wxMaxima-developers/wxmaxima",
-          "description": "Document-based graphical interface for the Maxima computer algebra system, with typeset math output.",
-          "license": "GPL-2.0-or-later",
-          "license_source": "https://github.com/wxMaxima-developers/wxmaxima",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": 553,
-          "last_updated": "2026-12-14",
-          "notes": "A front end only; Maxima does the mathematics.",
+          "last_updated": null,
+          "notes": "Runs in a terminal by default; the separate wxMaxima program adds a notebook interface.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -1126,6 +932,7 @@
           "stars": 2600,
           "last_updated": "2026-12-13",
           "notes": "On Windows it runs through WSL.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -1150,6 +957,7 @@
           "stars": 15000,
           "last_updated": "2026-12-13",
           "notes": "A library used from Python or Jupyter, not a standalone notebook application.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -1174,117 +982,12 @@
           "stars": 1200,
           "last_updated": "2026-12-09",
           "notes": "This repository is the kernel with a basic terminal; fuller terminal and web front ends are separate packages.",
+          "mirror_url": null,
           "image": null
         }
-      ]
-    },
-    {
-      "id": "maple",
-      "name": "Maple",
-      "vendor": "Maplesoft",
-      "aliases": [
-        "maple flow",
-        "maple soft",
-        "maplesoft"
       ],
-      "category": "math",
-      "description": "Symbolic and numeric computer algebra system",
-      "alternatives": [
-        {
-          "name": "Maxima",
-          "url": "https://maxima.sourceforge.io",
-          "repo_url": "https://sourceforge.net/p/maxima/code/ci/master/tree/",
-          "description": "Computer algebra system for symbolic and numeric work: calculus, series, differential equations, matrices.",
-          "license": "GPL-2.0",
-          "license_source": "https://sourceforge.net/projects/maxima",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": null,
-          "last_updated": "2026-08-17",
-          "notes": "Runs in a terminal by default; wxMaxima adds a notebook interface.",
-          "image": null
-        },
-        {
-          "name": "wxMaxima",
-          "url": "https://wxMaxima-developers.github.io/wxmaxima/",
-          "repo_url": "https://github.com/wxMaxima-developers/wxmaxima",
-          "description": "Document-based graphical interface for the Maxima computer algebra system, with typeset math output.",
-          "license": "GPL-2.0-or-later",
-          "license_source": "https://github.com/wxMaxima-developers/wxmaxima",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": 553,
-          "last_updated": "2026-12-14",
-          "notes": "A front end only; Maxima does the mathematics.",
-          "image": null
-        },
-        {
-          "name": "SageMath",
-          "url": "https://www.sagemath.org",
-          "repo_url": "https://github.com/sagemath/sage",
-          "description": "Python-based mathematics system that brings together open packages such as Maxima, SymPy, GAP and R.",
-          "license": "GPL-2.0-or-later",
-          "license_source": "https://github.com/sagemath/sage",
-          "platforms": [
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": 2600,
-          "last_updated": "2026-12-13",
-          "notes": "On Windows it runs through WSL.",
-          "image": null
-        },
-        {
-          "name": "SymPy",
-          "url": "https://www.sympy.org",
-          "repo_url": "https://github.com/sympy/sympy",
-          "description": "Computer algebra library written in pure Python.",
-          "license": "BSD-3-Clause",
-          "license_source": "https://github.com/sympy/sympy",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": 15000,
-          "last_updated": "2026-12-13",
-          "notes": "A library used from Python or Jupyter, not a standalone notebook application.",
-          "image": null
-        }
+      "also": [
+        "Maple"
       ]
     },
     {
@@ -1321,6 +1024,7 @@
           "stars": 1000,
           "last_updated": "2026-12-14",
           "notes": "The Linux and ChromeOS build is distributed as a Flatpak.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -1343,8 +1047,9 @@
           "ai_built_source": null,
           "status": "stable",
           "stars": null,
-          "last_updated": "2026-11-29",
+          "last_updated": null,
           "notes": "GNU publishes the source; Windows and macOS installers are maintained by volunteers.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -1369,9 +1074,11 @@
           "stars": 808,
           "last_updated": "2026-12-05",
           "notes": "Some components are GPL-2.0-or-later; a hosted cloud version with a free guest plan also exists.",
+          "mirror_url": null,
           "image": null
         }
-      ]
+      ],
+      "also": []
     },
     {
       "id": "origin",
@@ -1406,8 +1113,9 @@
           "ai_built_source": null,
           "status": "stable",
           "stars": null,
-          "last_updated": "2025-08-18",
+          "last_updated": "2026-12-14",
           "notes": "Also available for FreeBSD and Haiku; the GitHub repository is a mirror of KDE's GitLab.",
+          "mirror_url": "https://github.com/KDE/labplot",
           "image": null
         },
         {
@@ -1432,9 +1140,11 @@
           "stars": 1100,
           "last_updated": "2026-12-12",
           "notes": "Primarily a plotting program.",
+          "mirror_url": null,
           "image": null
         }
-      ]
+      ],
+      "also": []
     },
     {
       "id": "fusion-360",
@@ -1442,11 +1152,18 @@
       "vendor": "Autodesk",
       "aliases": [
         "autodesk fusion",
+        "dassault systèmes",
         "fusion",
-        "fusion360"
+        "fusion360",
+        "on shape",
+        "ptc",
+        "ptc onshape",
+        "sldworks",
+        "solid works",
+        "sw"
       ],
       "category": "cad",
-      "description": "3D CAD/CAM for product design",
+      "description": "Parametric 3D CAD",
       "alternatives": [
         {
           "name": "FreeCAD",
@@ -1470,6 +1187,7 @@
           "stars": 34300,
           "last_updated": "2026-12-13",
           "notes": "Desktop application; files are stored locally rather than in a vendor cloud.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -1495,131 +1213,7 @@
           "stars": 9500,
           "last_updated": "2026-12-14",
           "notes": "Early version that changes fast. Its own disclaimer says geometry and analysis results must be checked by a qualified person.",
-          "image": null
-        }
-      ]
-    },
-    {
-      "id": "solidworks",
-      "name": "SolidWorks",
-      "vendor": "Dassault Systèmes",
-      "aliases": [
-        "sldworks",
-        "solid works",
-        "sw"
-      ],
-      "category": "cad",
-      "description": "Parametric 3D mechanical CAD",
-      "alternatives": [
-        {
-          "name": "FreeCAD",
-          "url": "https://www.freecad.org",
-          "repo_url": "https://github.com/FreeCAD/FreeCAD",
-          "description": "Parametric 3D modeler for parts, assemblies and production drawings, built on the OpenCASCADE kernel.",
-          "license": "LGPL-2.0-or-later",
-          "license_source": "https://www.freecad.org/download/",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": 34300,
-          "last_updated": "2026-12-13",
-          "notes": "",
-          "image": null
-        },
-        {
-          "name": "SolidCraft",
-          "url": "https://solidcraft.io/",
-          "repo_url": "https://github.com/tangency-labs/solidcraft",
-          "description": "Parametric 3D CAD with sketches, feature timeline, assemblies, weldments, sheet metal and 2D drawings.",
-          "license": "MIT OR Apache-2.0",
-          "license_source": "https://solidcraft.io/licenses/",
-          "platforms": [
-            "web",
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": true,
-          "launch_url": "https://solidcraft.io/app",
-          "mcp": true,
-          "mcp_source": "https://solidcraft.io/mcp/",
-          "ai_built": true,
-          "ai_built_source": "https://github.com/tangency-labs/solidcraft/blob/main/CONTRIBUTING.md",
-          "status": "alpha",
-          "stars": 9500,
-          "last_updated": "2026-12-14",
-          "notes": "Early version that changes fast. Its own disclaimer says geometry and analysis results must be checked by a qualified person.",
-          "image": null
-        }
-      ]
-    },
-    {
-      "id": "onshape",
-      "name": "Onshape",
-      "vendor": "PTC",
-      "aliases": [
-        "on shape",
-        "ptc onshape"
-      ],
-      "category": "cad",
-      "description": "Cloud-based parametric 3D CAD",
-      "alternatives": [
-        {
-          "name": "FreeCAD",
-          "url": "https://www.freecad.org",
-          "repo_url": "https://github.com/FreeCAD/FreeCAD",
-          "description": "Parametric 3D modeler for parts, assemblies and drawings that runs as a desktop application.",
-          "license": "LGPL-2.0-or-later",
-          "license_source": "https://www.freecad.org/download/",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": 34300,
-          "last_updated": "2026-12-13",
-          "notes": "Installed desktop software; it does not run in a browser.",
-          "image": null
-        },
-        {
-          "name": "SolidCraft",
-          "url": "https://solidcraft.io/",
-          "repo_url": "https://github.com/tangency-labs/solidcraft",
-          "description": "Parametric 3D CAD that runs in the browser or on the desktop: sketches, timeline, assemblies, drawings.",
-          "license": "MIT OR Apache-2.0",
-          "license_source": "https://solidcraft.io/licenses/",
-          "platforms": [
-            "web",
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": true,
-          "launch_url": "https://solidcraft.io/app",
-          "mcp": true,
-          "mcp_source": "https://solidcraft.io/mcp/",
-          "ai_built": true,
-          "ai_built_source": "https://github.com/tangency-labs/solidcraft/blob/main/CONTRIBUTING.md",
-          "status": "alpha",
-          "stars": 9500,
-          "last_updated": "2026-12-14",
-          "notes": "Early version that changes fast. Its own disclaimer says geometry and analysis results must be checked by a qualified person.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -1642,8 +1236,13 @@
           "stars": 5100,
           "last_updated": "2026-11-21",
           "notes": "Version 0.x; a paid Pro edition adds more direct-editing tools, and the built-in AI assistant needs your own API key.",
+          "mirror_url": null,
           "image": null
         }
+      ],
+      "also": [
+        "SolidWorks",
+        "Onshape"
       ]
     },
     {
@@ -1680,6 +1279,7 @@
           "stars": 6500,
           "last_updated": "2026-12-13",
           "notes": "2D only; DWG reading and writing depend on how the build was configured.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -1704,6 +1304,7 @@
           "stars": 1900,
           "last_updated": "2026-12-13",
           "notes": "Only the Community Edition is open source (the trial download with the Professional add-on removed); DWG support is a paid proprietary add-on.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -1728,6 +1329,7 @@
           "stars": 34300,
           "last_updated": "2026-12-13",
           "notes": "Primarily a 3D modeler; 2D drafting is one of several workbenches rather than the main workflow.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -1745,16 +1347,18 @@
           "web": false,
           "launch_url": null,
           "mcp": true,
-          "mcp_source": "https://craft.wiki/apps/connect-ai/overview/",
+          "mcp_source": "https://github.com/storytold/cadcraft/blob/main/README.md",
           "ai_built": true,
-          "ai_built_source": "https://news.ycombinator.com/item?id=50029182",
+          "ai_built_source": "https://github.com/storytold/cadcraft/commits/main",
           "status": "alpha",
           "stars": 9000,
           "last_updated": "2026-12-13",
           "notes": "Site label \"In development\"; its roadmap says pre-alpha, and saving a drawing made elsewhere can drop objects.",
+          "mirror_url": null,
           "image": null
         }
-      ]
+      ],
+      "also": []
     },
     {
       "id": "rhino",
@@ -1768,30 +1372,6 @@
       "category": "cad",
       "description": "NURBS surface and freeform 3D modeling",
       "alternatives": [
-        {
-          "name": "Blender",
-          "url": "https://www.blender.org/",
-          "repo_url": "https://projects.blender.org/blender/blender",
-          "description": "3D suite for polygon and subdivision-surface modeling, sculpting, rendering and animation.",
-          "license": "GPL-3.0-or-later",
-          "license_source": "https://www.blender.org/about/license/",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": true,
-          "mcp_source": "https://www.blender.org/lab/mcp-server/",
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": 22900,
-          "last_updated": "2026-12-08",
-          "notes": "Modeling is mesh and subdivision based, and its NURBS surface tools are basic. The MCP server is a separate Blender Lab add-on.",
-          "image": null
-        },
         {
           "name": "FreeCAD",
           "url": "https://www.freecad.org",
@@ -1814,106 +1394,50 @@
           "stars": 34300,
           "last_updated": "2026-12-13",
           "notes": "Geared to parametric solid modeling; freeform surfacing is a smaller part of the toolset.",
+          "mirror_url": null,
           "image": null
         },
         {
-          "name": "SolidCraft",
-          "url": "https://solidcraft.io/",
-          "repo_url": "https://github.com/tangency-labs/solidcraft",
-          "description": "Parametric B-rep CAD with loft, boundary, patch and blend surface tools; its README lists Rhino file import.",
-          "license": "MIT OR Apache-2.0",
-          "license_source": "https://solidcraft.io/licenses/",
+          "name": "Blender",
+          "url": "https://www.blender.org/",
+          "repo_url": "https://projects.blender.org/blender/blender",
+          "description": "3D suite for polygon and subdivision-surface modeling, sculpting, rendering and animation.",
+          "license": "GPL-3.0-or-later",
+          "license_source": "https://www.blender.org/about/license/",
           "platforms": [
-            "web",
             "windows",
             "macos",
             "linux"
           ],
-          "web": true,
-          "launch_url": "https://solidcraft.io/app",
+          "web": false,
+          "launch_url": null,
           "mcp": true,
-          "mcp_source": "https://solidcraft.io/mcp/",
-          "ai_built": true,
-          "ai_built_source": "https://github.com/tangency-labs/solidcraft/blob/main/CONTRIBUTING.md",
-          "status": "alpha",
-          "stars": 9500,
-          "last_updated": "2026-12-14",
-          "notes": "Early version that changes fast. Its own disclaimer says geometry and analysis results must be checked by a qualified person.",
+          "mcp_source": "https://www.blender.org/lab/mcp-server/",
+          "ai_built": false,
+          "ai_built_source": null,
+          "status": "stable",
+          "stars": 22900,
+          "last_updated": "2026-12-12",
+          "notes": "Modeling is mesh and subdivision based, and its NURBS surface tools are basic. The MCP server is a separate Blender Lab add-on.",
+          "mirror_url": "https://github.com/blender/blender",
           "image": null
         }
-      ]
+      ],
+      "also": []
     },
     {
       "id": "altium",
       "name": "Altium Designer",
       "vendor": "Altium",
       "aliases": [
-        "altium"
-      ],
-      "category": "cad",
-      "description": "PCB and electronics design",
-      "alternatives": [
-        {
-          "name": "KiCad",
-          "url": "https://www.kicad.org/",
-          "repo_url": "https://gitlab.com/kicad/code/kicad",
-          "description": "Electronics design suite for schematic capture and PCB layout, with Gerber and IPC-2581 output.",
-          "license": "GPL-3.0-or-later",
-          "license_source": "https://www.kicad.org/about/licenses/",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": 3000,
-          "last_updated": "2026-12-12",
-          "notes": "Developed on GitLab.",
-          "image": null
-        },
-        {
-          "name": "LibrePCB",
-          "url": "https://librepcb.org/",
-          "repo_url": "https://github.com/LibrePCB/LibrePCB",
-          "description": "Schematic and PCB design suite with an integrated library manager, built to be easy to learn.",
-          "license": "GPL-3.0-or-later",
-          "license_source": "https://github.com/LibrePCB/LibrePCB",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": null,
-          "last_updated": "2026-11-30",
-          "notes": "",
-          "image": null
-        }
-      ]
-    },
-    {
-      "id": "eagle",
-      "name": "Eagle",
-      "vendor": "Autodesk",
-      "aliases": [
+        "altium",
+        "autodesk",
         "autodesk eagle",
         "cadsoft eagle",
         "eagle pcb"
       ],
       "category": "cad",
-      "description": "Schematic capture and PCB layout",
+      "description": "Schematic capture and PCB design",
       "alternatives": [
         {
           "name": "KiCad",
@@ -1935,8 +1459,9 @@
           "ai_built_source": null,
           "status": "stable",
           "stars": 3000,
-          "last_updated": "2026-12-12",
+          "last_updated": null,
           "notes": "Developed on GitLab.",
+          "mirror_url": "https://github.com/KiCad/kicad-source-mirror",
           "image": null
         },
         {
@@ -1961,8 +1486,12 @@
           "stars": null,
           "last_updated": "2026-11-30",
           "notes": "",
+          "mirror_url": null,
           "image": null
         }
+      ],
+      "also": [
+        "Eagle"
       ]
     },
     {
@@ -1970,10 +1499,22 @@
       "name": "Maya",
       "vendor": "Autodesk",
       "aliases": [
-        "autodesk maya"
+        "3d studio max",
+        "3ds",
+        "3dsmax",
+        "autodesk",
+        "autodesk 3ds max",
+        "autodesk maya",
+        "c4d",
+        "cinema4d",
+        "maxon",
+        "maxon cinema 4d",
+        "pixologic zbrush",
+        "z brush",
+        "zbrush core"
       ],
       "category": "cad",
-      "description": "3D animation, modeling and rendering",
+      "description": "3D modeling, animation and sculpting",
       "alternatives": [
         {
           "name": "Blender",
@@ -1995,30 +1536,38 @@
           "ai_built_source": null,
           "status": "stable",
           "stars": 22900,
-          "last_updated": "2026-12-08",
+          "last_updated": "2026-12-12",
           "notes": "The MCP server is a separate Blender Lab add-on.",
+          "mirror_url": "https://github.com/blender/blender",
           "image": null
         }
+      ],
+      "also": [
+        "3ds Max",
+        "Cinema 4D",
+        "ZBrush"
       ]
     },
     {
-      "id": "3ds-max",
-      "name": "3ds Max",
-      "vendor": "Autodesk",
+      "id": "keyshot",
+      "name": "KeyShot",
+      "vendor": "Luxion",
       "aliases": [
-        "3d studio max",
-        "3ds",
-        "3dsmax",
-        "autodesk 3ds max"
+        "chaos",
+        "chaos vray",
+        "key shot",
+        "luxion keyshot",
+        "v ray",
+        "vray"
       ],
       "category": "cad",
-      "description": "3D modeling, animation and rendering",
+      "description": "Rendering and visualization",
       "alternatives": [
         {
           "name": "Blender",
           "url": "https://www.blender.org/",
           "repo_url": "https://projects.blender.org/blender/blender",
-          "description": "3D suite for modeling, animation and rendering, with geometry nodes and the Cycles and EEVEE renderers.",
+          "description": "3D suite that includes Cycles, a physically based path tracer, and the real-time EEVEE renderer.",
           "license": "GPL-3.0-or-later",
           "license_source": "https://www.blender.org/about/license/",
           "platforms": [
@@ -2034,31 +1583,18 @@
           "ai_built_source": null,
           "status": "stable",
           "stars": 22900,
-          "last_updated": "2026-12-08",
-          "notes": "The MCP server is a separate Blender Lab add-on.",
+          "last_updated": "2026-12-12",
+          "notes": "Rendering happens inside a full 3D suite, so models must first be brought into a Blender scene. MCP is a separate Blender Lab add-on.",
+          "mirror_url": "https://github.com/blender/blender",
           "image": null
-        }
-      ]
-    },
-    {
-      "id": "cinema-4d",
-      "name": "Cinema 4D",
-      "vendor": "Maxon",
-      "aliases": [
-        "c4d",
-        "cinema4d",
-        "maxon cinema 4d"
-      ],
-      "category": "cad",
-      "description": "3D modeling, animation and motion graphics",
-      "alternatives": [
+        },
         {
-          "name": "Blender",
-          "url": "https://www.blender.org/",
-          "repo_url": "https://projects.blender.org/blender/blender",
-          "description": "3D suite for modeling, animation and rendering; procedural motion work is done with geometry nodes.",
-          "license": "GPL-3.0-or-later",
-          "license_source": "https://www.blender.org/about/license/",
+          "name": "LuxCoreRender",
+          "url": "https://luxcorerender.org/",
+          "repo_url": "https://github.com/LuxCoreRender/LuxCore",
+          "description": "Physically based, unbiased render engine, used mainly through the BlendLuxCore add-on for Blender.",
+          "license": "Apache-2.0",
+          "license_source": "https://github.com/LuxCoreRender/LuxCore",
           "platforms": [
             "windows",
             "macos",
@@ -2066,54 +1602,20 @@
           ],
           "web": false,
           "launch_url": null,
-          "mcp": true,
-          "mcp_source": "https://www.blender.org/lab/mcp-server/",
+          "mcp": false,
+          "mcp_source": null,
           "ai_built": false,
           "ai_built_source": null,
           "status": "stable",
-          "stars": 22900,
-          "last_updated": "2026-12-08",
-          "notes": "The MCP server is a separate Blender Lab add-on.",
+          "stars": 1300,
+          "last_updated": "2026-12-12",
+          "notes": "A render engine, not a scene editor; development restarted after a period of inactivity, and standalone use is through Python bindings and sample apps.",
+          "mirror_url": null,
           "image": null
         }
-      ]
-    },
-    {
-      "id": "zbrush",
-      "name": "ZBrush",
-      "vendor": "Maxon",
-      "aliases": [
-        "pixologic zbrush",
-        "z brush",
-        "zbrush core"
       ],
-      "category": "cad",
-      "description": "Digital sculpting",
-      "alternatives": [
-        {
-          "name": "Blender",
-          "url": "https://www.blender.org/",
-          "repo_url": "https://projects.blender.org/blender/blender",
-          "description": "3D suite whose Sculpt Mode provides sculpting brushes alongside its modeling and rendering tools.",
-          "license": "GPL-3.0-or-later",
-          "license_source": "https://www.blender.org/about/license/",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": true,
-          "mcp_source": "https://www.blender.org/lab/mcp-server/",
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": 22900,
-          "last_updated": "2026-12-08",
-          "notes": "Sculpting is one mode of a general 3D suite, not a dedicated sculpting program. The MCP server is a separate Blender Lab add-on.",
-          "image": null
-        }
+      "also": [
+        "V-Ray"
       ]
     },
     {
@@ -2150,6 +1652,7 @@
           "stars": 5544,
           "last_updated": "2026-12-09",
           "notes": "The source is free to build, but ready-made binaries are sold by the developer; the macOS build is for Apple silicon.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -2167,16 +1670,18 @@
           "web": false,
           "launch_url": null,
           "mcp": true,
-          "mcp_source": "https://craft.wiki/apps/connect-ai/overview/",
+          "mcp_source": "https://github.com/storytold/texturecraft/blob/main/README.md",
           "ai_built": true,
-          "ai_built_source": "https://news.ycombinator.com/item?id=50029182",
+          "ai_built_source": "https://github.com/storytold/texturecraft/commits/main",
           "status": "alpha",
           "stars": 894,
           "last_updated": "2026-12-13",
           "notes": "Site label \"In development\"; its roadmap says alpha and its docs advise keeping copies of important projects.",
+          "mirror_url": null,
           "image": null
         }
-      ]
+      ],
+      "also": []
     },
     {
       "id": "substance-designer",
@@ -2211,6 +1716,7 @@
           "stars": 6000,
           "last_updated": "2026-12-05",
           "notes": "Its 3D model painting feature is marked experimental by the author.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -2228,85 +1734,30 @@
           "web": false,
           "launch_url": null,
           "mcp": true,
-          "mcp_source": "https://craft.wiki/apps/connect-ai/overview/",
+          "mcp_source": "https://github.com/storytold/materialcraft/blob/main/README.md",
           "ai_built": true,
-          "ai_built_source": "https://news.ycombinator.com/item?id=50029182",
+          "ai_built_source": "https://github.com/storytold/materialcraft/commits/main",
           "status": "alpha",
           "stars": 558,
           "last_updated": "2026-12-13",
           "notes": "Site label \"In development\"; its docs call it early and changing fast, and opened .sbs files can show placeholder nodes.",
+          "mirror_url": null,
           "image": null
         }
-      ]
+      ],
+      "also": []
     },
     {
       "id": "unity",
       "name": "Unity",
       "vendor": "Unity Technologies",
       "aliases": [
-        "unity 3d",
-        "unity engine",
-        "unity3d"
-      ],
-      "category": "cad",
-      "description": "Game engine",
-      "alternatives": [
-        {
-          "name": "Godot",
-          "url": "https://godotengine.org/",
-          "repo_url": "https://github.com/godotengine/godot",
-          "description": "2D and 3D game engine with an integrated editor and one-click export to desktop, mobile and web.",
-          "license": "MIT",
-          "license_source": "https://github.com/godotengine/godot/blob/master/LICENSE.txt",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": 121600,
-          "last_updated": "2026-12-11",
-          "notes": "An Android build and a browser version of the editor are also offered.",
-          "image": null
-        },
-        {
-          "name": "O3DE",
-          "url": "https://o3de.org/",
-          "repo_url": "https://github.com/o3de/o3de",
-          "description": "Open 3D Engine: real-time 3D engine and editor for high-fidelity games and simulations.",
-          "license": "Apache-2.0 OR MIT",
-          "license_source": "https://github.com/o3de/o3de/blob/development/LICENSE.txt",
-          "platforms": [
-            "windows",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": 10000,
-          "last_updated": "2026-12-12",
-          "notes": "Engine downloads are offered for Windows and Linux only.",
-          "image": null
-        }
-      ]
-    },
-    {
-      "id": "unreal-engine",
-      "name": "Unreal Engine",
-      "vendor": "Epic Games",
-      "aliases": [
+        "epic games",
         "ue4",
         "ue5",
+        "unity 3d",
+        "unity engine",
+        "unity3d",
         "unreal",
         "unreal engine 5"
       ],
@@ -2335,6 +1786,7 @@
           "stars": 121600,
           "last_updated": "2026-12-11",
           "notes": "An Android build and a browser version of the editor are also offered.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -2358,131 +1810,12 @@
           "stars": 10000,
           "last_updated": "2026-12-12",
           "notes": "Engine downloads are offered for Windows and Linux only.",
+          "mirror_url": null,
           "image": null
         }
-      ]
-    },
-    {
-      "id": "keyshot",
-      "name": "KeyShot",
-      "vendor": "Luxion",
-      "aliases": [
-        "key shot",
-        "luxion keyshot"
       ],
-      "category": "cad",
-      "description": "Product rendering and visualization",
-      "alternatives": [
-        {
-          "name": "Blender",
-          "url": "https://www.blender.org/",
-          "repo_url": "https://projects.blender.org/blender/blender",
-          "description": "3D suite that includes Cycles, a physically based path tracer, and the real-time EEVEE renderer.",
-          "license": "GPL-3.0-or-later",
-          "license_source": "https://www.blender.org/about/license/",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": true,
-          "mcp_source": "https://www.blender.org/lab/mcp-server/",
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": 22900,
-          "last_updated": "2026-12-08",
-          "notes": "Rendering happens inside a full 3D suite, so models must first be brought into a Blender scene. MCP is a separate Blender Lab add-on.",
-          "image": null
-        },
-        {
-          "name": "LuxCoreRender",
-          "url": "https://luxcorerender.org/",
-          "repo_url": "https://github.com/LuxCoreRender/LuxCore",
-          "description": "Physically based, unbiased render engine, used mainly through the BlendLuxCore add-on for Blender.",
-          "license": "Apache-2.0",
-          "license_source": "https://github.com/LuxCoreRender/LuxCore",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": 1300,
-          "last_updated": "2026-12-12",
-          "notes": "A render engine, not a scene editor; development restarted after a period of inactivity, and standalone use is through Python bindings and sample apps.",
-          "image": null
-        }
-      ]
-    },
-    {
-      "id": "v-ray",
-      "name": "V-Ray",
-      "vendor": "Chaos",
-      "aliases": [
-        "chaos vray",
-        "v ray",
-        "vray"
-      ],
-      "category": "cad",
-      "description": "Production renderer plug-in",
-      "alternatives": [
-        {
-          "name": "Blender",
-          "url": "https://www.blender.org/",
-          "repo_url": "https://projects.blender.org/blender/blender",
-          "description": "3D suite that includes Cycles, a physically based path tracer, and the real-time EEVEE renderer.",
-          "license": "GPL-3.0-or-later",
-          "license_source": "https://www.blender.org/about/license/",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": true,
-          "mcp_source": "https://www.blender.org/lab/mcp-server/",
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": 22900,
-          "last_updated": "2026-12-08",
-          "notes": "Cycles is used from inside Blender, so scenes from other host applications have to be moved there. MCP is a separate Blender Lab add-on.",
-          "image": null
-        },
-        {
-          "name": "LuxCoreRender",
-          "url": "https://luxcorerender.org/",
-          "repo_url": "https://github.com/LuxCoreRender/LuxCore",
-          "description": "Physically based, unbiased render engine, used mainly through the BlendLuxCore add-on for Blender.",
-          "license": "Apache-2.0",
-          "license_source": "https://github.com/LuxCoreRender/LuxCore",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": 1300,
-          "last_updated": "2026-12-12",
-          "notes": "A render engine, not a scene editor; development restarted after a period of inactivity, and standalone use is through Python bindings and sample apps.",
-          "image": null
-        }
+      "also": [
+        "Unreal Engine"
       ]
     },
     {
@@ -2516,9 +1849,11 @@
           "stars": null,
           "last_updated": "2026-11-26",
           "notes": "No maturity label (v0.3.0) and no named closed product. The hosted app is run by Adam, the company behind it; self-hosting needs Supabase and your own AI model API keys.",
+          "mirror_url": null,
           "image": null
         }
-      ]
+      ],
+      "also": []
     },
     {
       "id": "sketchup",
@@ -2552,32 +1887,9 @@
           "ai_built_source": null,
           "status": "stable",
           "stars": 22900,
-          "last_updated": "2026-12-08",
+          "last_updated": "2026-12-12",
           "notes": "A general 3D suite rather than an architectural sketching tool. The MCP server is a separate Blender Lab add-on.",
-          "image": null
-        },
-        {
-          "name": "FreeCAD",
-          "url": "https://www.freecad.org",
-          "repo_url": "https://github.com/FreeCAD/FreeCAD",
-          "description": "Parametric modeler with a BIM workbench for walls, windows, roofs, stairs and other building elements.",
-          "license": "LGPL-2.0-or-later",
-          "license_source": "https://www.freecad.org/download/",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": 34300,
-          "last_updated": "2026-12-13",
-          "notes": "Works through constrained, parametric objects rather than free push-pull sketching.",
+          "mirror_url": "https://github.com/blender/blender",
           "image": null
         },
         {
@@ -2600,16 +1912,22 @@
           "stars": null,
           "last_updated": "2026-12-13",
           "notes": "The project names no closed product itself. Some hosted operations consume Pascal credits; running it locally with the CLI needs no account.",
+          "mirror_url": null,
           "image": null
         }
-      ]
+      ],
+      "also": []
     },
     {
       "id": "revit",
       "name": "Revit",
       "vendor": "Autodesk",
       "aliases": [
+        "autodesk",
+        "autodesk navisworks",
         "autodesk revit",
+        "navis",
+        "navisworks manage",
         "revit lt"
       ],
       "category": "aec",
@@ -2637,6 +1955,7 @@
           "stars": 34300,
           "last_updated": "2026-12-13",
           "notes": "Works with IFC files, not Revit's own file format; native IFC support relies on the IfcOpenShell library.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -2661,6 +1980,7 @@
           "stars": 2900,
           "last_updated": "2026-12-13",
           "notes": "Labelled \"Alpha software\" by the project and installed into Blender; the same repository also holds IfcMCP, an MCP server for IFC files rather than for the add-on.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -2685,46 +2005,12 @@
           "stars": null,
           "last_updated": "2026-12-09",
           "notes": "Early development: some features are missing or change between versions. Revit .rvt files can be read but not written.",
+          "mirror_url": null,
           "image": null
         }
-      ]
-    },
-    {
-      "id": "navisworks",
-      "name": "Navisworks",
-      "vendor": "Autodesk",
-      "aliases": [
-        "autodesk navisworks",
-        "navis",
-        "navisworks manage"
       ],
-      "category": "aec",
-      "description": "BIM model review and clash detection",
-      "alternatives": [
-        {
-          "name": "Bonsai",
-          "url": "https://bonsaibim.org/",
-          "repo_url": "https://github.com/IfcOpenShell/IfcOpenShell",
-          "description": "IFC coordination inside Blender: link several models, run clash detection and exchange BCF issues.",
-          "license": "GPL-3.0-or-later",
-          "license_source": "https://github.com/IfcOpenShell/IfcOpenShell",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "alpha",
-          "stars": 2900,
-          "last_updated": "2026-12-13",
-          "notes": "Labelled \"Alpha software\" and works on IFC files only; the project also publishes Bonsai Viewer, a separate desktop app for reviewing federated IFC models.",
-          "image": null
-        }
+      "also": [
+        "Navisworks"
       ]
     },
     {
@@ -2762,6 +2048,7 @@
           "stars": 14900,
           "last_updated": "2026-12-13",
           "notes": "",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -2786,9 +2073,11 @@
           "stars": 1200,
           "last_updated": "2026-12-13",
           "notes": "Formerly branded GRASS GIS; oriented to analysis and scripting more than map design.",
+          "mirror_url": null,
           "image": null
         }
-      ]
+      ],
+      "also": []
     },
     {
       "id": "premiere-pro",
@@ -2796,6 +2085,11 @@
       "vendor": "Adobe",
       "aliases": [
         "adobe premiere",
+        "apple",
+        "fcp",
+        "fcpx",
+        "final cut",
+        "finalcut",
         "premier",
         "premiere"
       ],
@@ -2822,8 +2116,9 @@
           "ai_built_source": null,
           "status": "stable",
           "stars": 6300,
-          "last_updated": "2026-11-07",
+          "last_updated": "2026-12-14",
           "notes": "Development happens on invent.kde.org.",
+          "mirror_url": "https://github.com/KDE/kdenlive",
           "image": null
         },
         {
@@ -2848,6 +2143,7 @@
           "stars": 15600,
           "last_updated": "2026-12-13",
           "notes": "",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -2872,6 +2168,7 @@
           "stars": 6934,
           "last_updated": "2026-12-12",
           "notes": "",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -2894,6 +2191,7 @@
           "stars": 932,
           "last_updated": "2026-12-12",
           "notes": "New project (first release November 2026); needs macOS 14+ on Apple silicon; AI editing uses your own Claude or ChatGPT plan or a local model.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -2911,100 +2209,19 @@
           "web": false,
           "launch_url": null,
           "mcp": true,
-          "mcp_source": "https://craft.wiki/apps/connect-ai/overview/",
+          "mcp_source": "https://github.com/storytold/filmcraft/blob/main/README.md",
           "ai_built": true,
-          "ai_built_source": "https://news.ycombinator.com/item?id=50029182",
+          "ai_built_source": "https://github.com/storytold/filmcraft/commits/main",
           "status": "alpha",
           "stars": 18766,
           "last_updated": "2026-12-13",
           "notes": "Site label \"In development\"; README says alpha, young and moving fast.",
+          "mirror_url": null,
           "image": null
         }
-      ]
-    },
-    {
-      "id": "final-cut-pro",
-      "name": "Final Cut Pro",
-      "vendor": "Apple",
-      "aliases": [
-        "fcp",
-        "fcpx",
-        "final cut",
-        "finalcut"
       ],
-      "category": "video",
-      "description": "Video editing for Mac",
-      "alternatives": [
-        {
-          "name": "Kdenlive",
-          "url": "https://kdenlive.org/",
-          "repo_url": "https://invent.kde.org/multimedia/kdenlive",
-          "description": "Multi-track non-linear video editor from the KDE community, built on the MLT framework.",
-          "license": "GPL-3.0",
-          "license_source": "https://github.com/KDE/kdenlive",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": 6300,
-          "last_updated": "2026-11-07",
-          "notes": "Development happens on invent.kde.org.",
-          "image": null
-        },
-        {
-          "name": "Shotcut",
-          "url": "https://www.shotcut.org/",
-          "repo_url": "https://github.com/mltframework/shotcut",
-          "description": "Cross-platform timeline video editor built with Qt on the MLT framework.",
-          "license": "GPL-3.0",
-          "license_source": "https://github.com/mltframework/shotcut",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": 15600,
-          "last_updated": "2026-12-13",
-          "notes": "",
-          "image": null
-        },
-        {
-          "name": "Editroom",
-          "url": "https://robbietilton.com/editroom",
-          "repo_url": "https://github.com/robbietilton/Editroom",
-          "description": "Small native Mac video editor with color grading, speed ramps, captions and a built-in MCP server.",
-          "license": "MIT",
-          "license_source": "https://github.com/robbietilton/Editroom",
-          "platforms": [
-            "macos"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": true,
-          "mcp_source": "https://github.com/robbietilton/Editroom",
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": 932,
-          "last_updated": "2026-12-12",
-          "notes": "New project (first release November 2026); needs macOS 14+ on Apple silicon; AI editing uses your own Claude or ChatGPT plan or a local model.",
-          "image": null
-        }
+      "also": [
+        "Final Cut Pro"
       ]
     },
     {
@@ -3019,30 +2236,6 @@
       "category": "video",
       "description": "Motion graphics and compositing",
       "alternatives": [
-        {
-          "name": "Blender",
-          "url": "https://www.blender.org/",
-          "repo_url": "https://projects.blender.org/blender/blender",
-          "description": "3D creation suite that also includes a node compositor, video sequencer and 2D animation tools.",
-          "license": "GPL-3.0-or-later",
-          "license_source": "https://www.blender.org/about/license/",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": true,
-          "mcp_source": "https://www.blender.org/lab/mcp-server/",
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": 22900,
-          "last_updated": "2026-12-08",
-          "notes": "The MCP server is a separate Blender Lab add-on.",
-          "image": null
-        },
         {
           "name": "Natron",
           "url": "https://natrongithub.github.io/",
@@ -3061,10 +2254,11 @@
           "mcp_source": null,
           "ai_built": false,
           "ai_built_source": null,
-          "status": "stable",
+          "status": "beta",
           "stars": 5600,
           "last_updated": "2026-12-13",
           "notes": "Latest stable release (2.5.0) is from November 2022; 2.6 is in testing and the README says the project is looking for maintainers.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -3089,6 +2283,7 @@
           "stars": 1900,
           "last_updated": "2026-11-13",
           "notes": "",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -3106,16 +2301,18 @@
           "web": false,
           "launch_url": null,
           "mcp": true,
-          "mcp_source": "https://craft.wiki/apps/connect-ai/overview/",
+          "mcp_source": "https://github.com/storytold/effectcraft/blob/main/README.md",
           "ai_built": true,
-          "ai_built_source": "https://news.ycombinator.com/item?id=50029182",
+          "ai_built_source": "https://github.com/storytold/effectcraft/commits/main",
           "status": "alpha",
           "stars": 9087,
           "last_updated": "2026-12-13",
           "notes": "Site label \"In development\"; README says alpha and not yet recommended for production client work.",
+          "mirror_url": null,
           "image": null
         }
-      ]
+      ],
+      "also": []
     },
     {
       "id": "animate",
@@ -3152,6 +2349,7 @@
           "stars": 7900,
           "last_updated": "2026-12-13",
           "notes": "README calls it the modified BSD license; third-party folders carry their own licenses.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -3176,6 +2374,7 @@
           "stars": 2300,
           "last_updated": "2026-12-13",
           "notes": "",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -3200,6 +2399,7 @@
           "stars": 1800,
           "last_updated": "2026-11-23",
           "notes": "",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -3217,28 +2417,36 @@
           "web": false,
           "launch_url": null,
           "mcp": true,
-          "mcp_source": "https://craft.wiki/apps/connect-ai/overview/",
+          "mcp_source": "https://github.com/storytold/anicraft/blob/main/README.md",
           "ai_built": true,
-          "ai_built_source": "https://news.ycombinator.com/item?id=50029182",
+          "ai_built_source": "https://github.com/storytold/anicraft/commits/main",
           "status": "alpha",
           "stars": 615,
           "last_updated": "2026-12-11",
           "notes": "Site label \"Early alpha\"; README says it is not yet for production animation work.",
+          "mirror_url": null,
           "image": null
         }
-      ]
+      ],
+      "also": []
     },
     {
       "id": "camtasia",
       "name": "Camtasia",
       "vendor": "TechSmith",
       "aliases": [
+        "atlassian",
+        "atlassian loom",
         "camtasia recorder",
         "camtasia studio",
+        "loom screen recorder",
+        "loom video",
+        "screen studio mac",
+        "screenstudio",
         "techsmith camtasia"
       ],
       "category": "video",
-      "description": "Screen recording and video editing",
+      "description": "Screen recording",
       "alternatives": [
         {
           "name": "OBS Studio",
@@ -3262,30 +2470,7 @@
           "stars": 80834,
           "last_updated": "2026-12-11",
           "notes": "Records and streams but does not edit; pair it with a video editor such as Kdenlive.",
-          "image": null
-        },
-        {
-          "name": "Kdenlive",
-          "url": "https://kdenlive.org/",
-          "repo_url": "https://invent.kde.org/multimedia/kdenlive",
-          "description": "Multi-track non-linear video editor from the KDE community, built on the MLT framework.",
-          "license": "GPL-3.0",
-          "license_source": "https://github.com/KDE/kdenlive",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": 6300,
-          "last_updated": "2026-11-07",
-          "notes": "Development happens on invent.kde.org.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -3310,59 +2495,9 @@
           "stars": 26304,
           "last_updated": "2026-12-13",
           "notes": "Hosted share links run on Cap's cloud, which has paid plans; self-hosting and custom S3 storage are supported; some camera and capture crates are MIT.",
+          "mirror_url": null,
           "image": null
-        }
-      ]
-    },
-    {
-      "id": "loom",
-      "name": "Loom",
-      "vendor": "Atlassian",
-      "aliases": [
-        "atlassian loom",
-        "loom screen recorder",
-        "loom video"
-      ],
-      "category": "video",
-      "description": "Screen recording with share links",
-      "alternatives": [
-        {
-          "name": "Cap",
-          "url": "https://cap.so/",
-          "repo_url": "https://github.com/CapSoftware/Cap",
-          "description": "Screen, camera and microphone recorder that produces share links or local exports.",
-          "license": "AGPL-3.0",
-          "license_source": "https://github.com/CapSoftware/Cap/blob/main/LICENSE",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": 26304,
-          "last_updated": "2026-12-13",
-          "notes": "Hosted share links run on Cap's cloud, which has paid plans; self-hosting and custom S3 storage are supported; some camera and capture crates are MIT.",
-          "image": null
-        }
-      ]
-    },
-    {
-      "id": "screen-studio",
-      "name": "Screen Studio",
-      "vendor": "Screen Studio",
-      "aliases": [
-        "screen studio mac",
-        "screenstudio"
-      ],
-      "category": "video",
-      "description": "Screen recording for product demos",
-      "alternatives": [
+        },
         {
           "name": "OpenScreen",
           "url": "https://getopenscreen.com",
@@ -3385,44 +2520,13 @@
           "stars": null,
           "last_updated": "2026-12-12",
           "notes": "Continued by new maintainers after the original repo (siddharthvaddem/openscreen) was archived; the project warns of rough edges and breaking changes.",
+          "mirror_url": null,
           "image": null
         }
-      ]
-    },
-    {
-      "id": "capcut",
-      "name": "CapCut",
-      "vendor": "ByteDance",
-      "aliases": [
-        "cap cut",
-        "capcut online",
-        "capcut pro"
       ],
-      "category": "video",
-      "description": "Video editing for social clips",
-      "alternatives": [
-        {
-          "name": "OpenCut",
-          "url": "https://opencut.app",
-          "repo_url": "https://github.com/OpenCut-app/OpenCut",
-          "description": "Timeline video editor that runs in the browser and keeps your media files on your own device.",
-          "license": "MIT",
-          "license_source": "https://github.com/OpenCut-app/OpenCut/blob/main/LICENSE",
-          "platforms": [
-            "web"
-          ],
-          "web": true,
-          "launch_url": "https://opencut.app",
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "beta",
-          "stars": 100400,
-          "last_updated": "2026-09-24",
-          "notes": "Being rewritten from scratch; opencut.app still runs the older version, whose repository (opencut-app/opencut-classic) is archived. An MCP server is planned, not shipped.",
-          "image": null
-        }
+      "also": [
+        "Loom",
+        "Screen Studio"
       ]
     },
     {
@@ -3459,30 +2563,7 @@
           "stars": 19318,
           "last_updated": "2026-12-11",
           "notes": "Audacity 4 (September 2026) has a rebuilt interface; the team says some earlier features return in 4.1.",
-          "image": null
-        },
-        {
-          "name": "Ardour",
-          "url": "https://ardour.org/",
-          "repo_url": "https://github.com/Ardour/ardour",
-          "description": "Digital audio workstation for multi-track recording, editing, mixing and MIDI.",
-          "license": "GPL-2.0",
-          "license_source": "https://ardour.org/faq.html",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": 5411,
-          "last_updated": "2026-12-14",
-          "notes": "Ready-to-run builds from ardour.org ask for a payment or subscription; the source code is free and Linux distributions package it. Repo link is the official GitHub mirror.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -3505,23 +2586,30 @@
           "ai_built_source": null,
           "status": "stable",
           "stars": null,
-          "last_updated": "2026-07-06",
+          "last_updated": null,
           "notes": "",
+          "mirror_url": null,
           "image": null
         }
-      ]
+      ],
+      "also": []
     },
     {
       "id": "pro-tools",
       "name": "Pro Tools",
       "vendor": "Avid",
       "aliases": [
+        "apple",
+        "apple logic",
         "avid pro tools",
+        "logic",
+        "logic pro x",
+        "logic x",
         "pro tool",
         "protools"
       ],
       "category": "audio",
-      "description": "Audio recording and mixing workstation",
+      "description": "Audio recording and mixing",
       "alternatives": [
         {
           "name": "Ardour",
@@ -3545,6 +2633,7 @@
           "stars": 5411,
           "last_updated": "2026-12-14",
           "notes": "Ready-to-run builds from ardour.org ask for a payment or subscription; the source code is free and Linux distributions package it. Repo link is the official GitHub mirror.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -3562,15 +2651,19 @@
           "web": false,
           "launch_url": null,
           "mcp": true,
-          "mcp_source": "https://craft.wiki/apps/connect-ai/overview/",
+          "mcp_source": "https://github.com/storytold/soundcraft/blob/main/README.md",
           "ai_built": true,
-          "ai_built_source": "https://news.ycombinator.com/item?id=50029182",
+          "ai_built_source": "https://github.com/storytold/soundcraft/commits/main",
           "status": "alpha",
           "stars": 3800,
           "last_updated": "2026-12-13",
           "notes": "Site label \"In development\"; README says pre-alpha, roughly 40% of the way to real-work use.",
+          "mirror_url": null,
           "image": null
         }
+      ],
+      "also": [
+        "Logic Pro"
       ]
     },
     {
@@ -3580,11 +2673,41 @@
       "aliases": [
         "abelton",
         "ableton",
+        "fl",
+        "flstudio",
+        "fruity loops",
+        "fruityloops",
+        "image-line",
         "live"
       ],
       "category": "audio",
-      "description": "Music production and live performance",
+      "description": "Music production",
       "alternatives": [
+        {
+          "name": "LMMS",
+          "url": "https://lmms.io/",
+          "repo_url": "https://github.com/LMMS/lmms",
+          "description": "Music production workstation with a song editor, piano roll, beat sequencer, mixer and built-in synths.",
+          "license": "GPL-2.0",
+          "license_source": "https://github.com/LMMS/lmms",
+          "platforms": [
+            "windows",
+            "macos",
+            "linux"
+          ],
+          "web": false,
+          "launch_url": null,
+          "mcp": false,
+          "mcp_source": null,
+          "ai_built": false,
+          "ai_built_source": null,
+          "status": "beta",
+          "stars": 10759,
+          "last_updated": "2026-12-13",
+          "notes": "Latest stable release is 1.2.2 from 2020; 1.3.0-alpha.2 came out in September 2026.",
+          "mirror_url": null,
+          "image": null
+        },
         {
           "name": "Ardour",
           "url": "https://ardour.org/",
@@ -3607,134 +2730,12 @@
           "stars": 5411,
           "last_updated": "2026-12-14",
           "notes": "Ready-to-run builds from ardour.org ask for a payment or subscription; the source code is free and Linux distributions package it. Repo link is the official GitHub mirror.",
-          "image": null
-        },
-        {
-          "name": "LMMS",
-          "url": "https://lmms.io/",
-          "repo_url": "https://github.com/LMMS/lmms",
-          "description": "Music production workstation with a song editor, piano roll, beat sequencer, mixer and built-in synths.",
-          "license": "GPL-2.0",
-          "license_source": "https://github.com/LMMS/lmms",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": 10759,
-          "last_updated": "2026-12-13",
-          "notes": "Latest stable release is 1.2.2 from 2020; 1.3.0-alpha.2 came out in September 2026.",
+          "mirror_url": null,
           "image": null
         }
-      ]
-    },
-    {
-      "id": "fl-studio",
-      "name": "FL Studio",
-      "vendor": "Image-Line",
-      "aliases": [
-        "fl",
-        "flstudio",
-        "fruity loops",
-        "fruityloops"
       ],
-      "category": "audio",
-      "description": "Beat making and music production",
-      "alternatives": [
-        {
-          "name": "LMMS",
-          "url": "https://lmms.io/",
-          "repo_url": "https://github.com/LMMS/lmms",
-          "description": "Music production workstation with a song editor, piano roll, beat sequencer, mixer and built-in synths.",
-          "license": "GPL-2.0",
-          "license_source": "https://github.com/LMMS/lmms",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": 10759,
-          "last_updated": "2026-12-13",
-          "notes": "Latest stable release is 1.2.2 from 2020; 1.3.0-alpha.2 came out in September 2026.",
-          "image": null
-        }
-      ]
-    },
-    {
-      "id": "logic-pro",
-      "name": "Logic Pro",
-      "vendor": "Apple",
-      "aliases": [
-        "apple logic",
-        "logic",
-        "logic pro x",
-        "logic x"
-      ],
-      "category": "audio",
-      "description": "Music production workstation for Mac",
-      "alternatives": [
-        {
-          "name": "Ardour",
-          "url": "https://ardour.org/",
-          "repo_url": "https://github.com/Ardour/ardour",
-          "description": "Digital audio workstation for multi-track recording, editing, mixing and MIDI.",
-          "license": "GPL-2.0",
-          "license_source": "https://ardour.org/faq.html",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": 5411,
-          "last_updated": "2026-12-14",
-          "notes": "Ready-to-run builds from ardour.org ask for a payment or subscription; the source code is free and Linux distributions package it. Repo link is the official GitHub mirror.",
-          "image": null
-        },
-        {
-          "name": "SoundCraft",
-          "url": "https://getartcraft.com/apps/soundcraft",
-          "repo_url": "https://github.com/storytold/soundcraft",
-          "description": "Digital audio workstation written in Rust with edit and mix views, MIDI and automation.",
-          "license": "MIT OR Apache-2.0",
-          "license_source": "https://github.com/storytold/soundcraft",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": true,
-          "mcp_source": "https://craft.wiki/apps/connect-ai/overview/",
-          "ai_built": true,
-          "ai_built_source": "https://news.ycombinator.com/item?id=50029182",
-          "status": "alpha",
-          "stars": 3800,
-          "last_updated": "2026-12-13",
-          "notes": "Site label \"In development\"; README says pre-alpha, roughly 40% of the way to real-work use.",
-          "image": null
-        }
+      "also": [
+        "FL Studio"
       ]
     },
     {
@@ -3769,8 +2770,9 @@
           "ai_built_source": null,
           "status": "stable",
           "stars": 6500,
-          "last_updated": "2026-11-02",
+          "last_updated": "2026-12-14",
           "notes": "Development happens on gitlab.gnome.org.",
+          "mirror_url": "https://github.com/GNOME/gimp",
           "image": null
         },
         {
@@ -3793,8 +2795,9 @@
           "ai_built_source": null,
           "status": "stable",
           "stars": 10700,
-          "last_updated": "2026-11-25",
+          "last_updated": "2026-12-14",
           "notes": "Geared to painting more than photo retouching.",
+          "mirror_url": "https://github.com/KDE/krita",
           "image": null
         },
         {
@@ -3812,16 +2815,18 @@
           "web": false,
           "launch_url": null,
           "mcp": true,
-          "mcp_source": "https://craft.wiki/apps/connect-ai/overview/",
+          "mcp_source": "https://github.com/storytold/photocraft/blob/main/README.md",
           "ai_built": true,
-          "ai_built_source": "https://news.ycombinator.com/item?id=50029182",
+          "ai_built_source": "https://github.com/storytold/photocraft/commits/main",
           "status": "alpha",
           "stars": 80872,
           "last_updated": "2026-12-14",
           "notes": "Site label \"Early alpha\"; README says it is not yet ready for daily professional work.",
+          "mirror_url": null,
           "image": null
         }
-      ]
+      ],
+      "also": []
     },
     {
       "id": "illustrator",
@@ -3830,6 +2835,10 @@
       "aliases": [
         "adobe ai",
         "ai",
+        "cdr",
+        "corel",
+        "corel draw",
+        "coreldraw graphics suite",
         "ilustrator"
       ],
       "category": "design",
@@ -3855,8 +2864,9 @@
           "ai_built_source": null,
           "status": "stable",
           "stars": null,
-          "last_updated": "2026-05-06",
+          "last_updated": null,
           "notes": "",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -3879,6 +2889,7 @@
           "stars": 28100,
           "last_updated": "2026-12-12",
           "notes": "Alpha; runs in the browser, and the desktop apps are still release candidates.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -3896,15 +2907,19 @@
           "web": false,
           "launch_url": null,
           "mcp": true,
-          "mcp_source": "https://craft.wiki/apps/connect-ai/overview/",
+          "mcp_source": "https://github.com/storytold/vectorcraft/blob/main/README.md",
           "ai_built": true,
-          "ai_built_source": "https://news.ycombinator.com/item?id=50029182",
+          "ai_built_source": "https://github.com/storytold/vectorcraft/commits/main",
           "status": "alpha",
           "stars": 11992,
           "last_updated": "2026-12-13",
           "notes": "Site label \"In development\"; README says alpha and under active development.",
+          "mirror_url": null,
           "image": null
         }
+      ],
+      "also": [
+        "CorelDRAW"
       ]
     },
     {
@@ -3941,6 +2956,7 @@
           "stars": 13600,
           "last_updated": "2026-12-13",
           "notes": "MacOS builds target Apple silicon Macs.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -3965,6 +2981,7 @@
           "stars": 4300,
           "last_updated": "2026-11-29",
           "notes": "",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -3982,16 +2999,18 @@
           "web": false,
           "launch_url": null,
           "mcp": true,
-          "mcp_source": "https://craft.wiki/apps/connect-ai/overview/",
+          "mcp_source": "https://github.com/storytold/lightcraft/blob/main/README.md",
           "ai_built": true,
-          "ai_built_source": "https://news.ycombinator.com/item?id=50029182",
+          "ai_built_source": "https://github.com/storytold/lightcraft/commits/main",
           "status": "alpha",
           "stars": 16268,
           "last_updated": "2026-12-14",
           "notes": "Site label \"In development\"; README says alpha, young and moving fast.",
+          "mirror_url": null,
           "image": null
         }
-      ]
+      ],
+      "also": []
     },
     {
       "id": "indesign",
@@ -4027,6 +3046,7 @@
           "stars": 642,
           "last_updated": "2026-12-11",
           "notes": "Official source is kept in Subversion; the GitHub repository is a community mirror not run by the Scribus team.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -4044,16 +3064,18 @@
           "web": false,
           "launch_url": null,
           "mcp": true,
-          "mcp_source": "https://craft.wiki/apps/connect-ai/overview/",
+          "mcp_source": "https://github.com/storytold/designcraft/blob/main/README.md",
           "ai_built": true,
-          "ai_built_source": "https://news.ycombinator.com/item?id=50029182",
+          "ai_built_source": "https://github.com/storytold/designcraft/commits/main",
           "status": "alpha",
           "stars": 5500,
           "last_updated": "2026-12-12",
           "notes": "Site label \"In development\"; README lists the stage as pre-alpha.",
+          "mirror_url": null,
           "image": null
         }
-      ]
+      ],
+      "also": []
     },
     {
       "id": "figma",
@@ -4087,30 +3109,7 @@
           "stars": 62300,
           "last_updated": "2026-12-13",
           "notes": "The hosted app needs an account; it can also be self-hosted, and a paid Enterprise plan adds SSO and admin features.",
-          "image": null
-        },
-        {
-          "name": "FigCraft",
-          "url": "https://getartcraft.com/apps/figcraft",
-          "repo_url": "https://github.com/storytold/figcraft",
-          "description": "Interface design tool written in Rust with components, prototyping and a developer inspect mode.",
-          "license": "MIT OR Apache-2.0",
-          "license_source": "https://github.com/storytold/figcraft",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": true,
-          "mcp_source": "https://craft.wiki/apps/connect-ai/overview/",
-          "ai_built": true,
-          "ai_built_source": "https://news.ycombinator.com/item?id=50029182",
-          "status": "alpha",
-          "stars": 3600,
-          "last_updated": "2026-12-14",
-          "notes": "Site label \"Early alpha\"; README says alpha, about halfway to being usable for real work.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -4136,9 +3135,36 @@
           "stars": null,
           "last_updated": "2026-12-14",
           "notes": "Pre-1.0 (v0.18.0) with no maturity label; Figma compatibility gaps are listed on its roadmap. The AI chat needs your own API key; a hosted cloud is optional.",
+          "mirror_url": null,
+          "image": null
+        },
+        {
+          "name": "FigCraft",
+          "url": "https://getartcraft.com/apps/figcraft",
+          "repo_url": "https://github.com/storytold/figcraft",
+          "description": "Interface design tool written in Rust with components, prototyping and a developer inspect mode.",
+          "license": "MIT OR Apache-2.0",
+          "license_source": "https://github.com/storytold/figcraft",
+          "platforms": [
+            "windows",
+            "macos",
+            "linux"
+          ],
+          "web": false,
+          "launch_url": null,
+          "mcp": true,
+          "mcp_source": "https://github.com/storytold/figcraft/blob/main/README.md",
+          "ai_built": true,
+          "ai_built_source": "https://github.com/storytold/figcraft/commits/main",
+          "status": "alpha",
+          "stars": 3600,
+          "last_updated": "2026-12-14",
+          "notes": "Site label \"Early alpha\"; README says alpha, about halfway to being usable for real work.",
+          "mirror_url": null,
           "image": null
         }
-      ]
+      ],
+      "also": []
     },
     {
       "id": "acrobat",
@@ -4172,8 +3198,9 @@
           "ai_built_source": null,
           "status": "stable",
           "stars": 1500,
-          "last_updated": "2026-08-20",
+          "last_updated": "2026-12-13",
           "notes": "A viewer with annotation and signing, not a full PDF editor.",
+          "mirror_url": "https://github.com/KDE/okular",
           "image": null
         },
         {
@@ -4197,6 +3224,7 @@
           "stars": 6000,
           "last_updated": "2026-12-03",
           "notes": "Works on whole pages only; it does not edit text or images inside a page.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -4214,76 +3242,61 @@
           "web": false,
           "launch_url": null,
           "mcp": true,
-          "mcp_source": "https://craft.wiki/apps/connect-ai/overview/",
+          "mcp_source": "https://github.com/storytold/pdfcraft/blob/main/README.md",
           "ai_built": true,
-          "ai_built_source": "https://news.ycombinator.com/item?id=50029182",
+          "ai_built_source": "https://github.com/storytold/pdfcraft/commits/main",
           "status": "alpha",
           "stars": 20600,
           "last_updated": "2026-12-13",
           "notes": "Site label \"Early alpha\"; README says alpha, and its MCP server is opt-in.",
+          "mirror_url": null,
           "image": null
         }
-      ]
-    },
-    {
-      "id": "coreldraw",
-      "name": "CorelDRAW",
-      "vendor": "Corel",
-      "aliases": [
-        "cdr",
-        "corel",
-        "corel draw",
-        "coreldraw graphics suite"
       ],
-      "category": "design",
-      "description": "Vector illustration and layout",
-      "alternatives": [
-        {
-          "name": "Inkscape",
-          "url": "https://inkscape.org/",
-          "repo_url": "https://gitlab.com/inkscape/inkscape",
-          "description": "Vector graphics editor that uses SVG as its native file format.",
-          "license": "GPL-2.0-or-later",
-          "license_source": "https://gitlab.com/inkscape/inkscape/-/blob/master/COPYING",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": null,
-          "last_updated": "2026-05-06",
-          "notes": "",
-          "image": null
-        }
-      ]
+      "also": []
     },
     {
-      "id": "word",
-      "name": "Microsoft Word",
+      "id": "microsoft-office",
+      "name": "Word",
       "vendor": "Microsoft",
       "aliases": [
         "docx editor",
+        "excel",
+        "exel",
+        "microsoft",
+        "microsoft 365",
+        "microsoft excel",
+        "microsoft office",
+        "microsoft powerpoint",
+        "microsoft word",
+        "ms excel",
+        "ms office",
+        "ms powerpoint",
         "ms word",
+        "msexcel",
         "msword",
+        "office",
+        "office 365",
+        "office excel",
+        "office powerpoint",
         "office word",
+        "power point",
+        "powerpoint",
+        "ppt",
+        "pptx",
+        "visio",
         "winword",
-        "word"
+        "word",
+        "xlsx"
       ],
       "category": "office",
-      "description": "Word processor",
+      "description": "Documents, spreadsheets and slides",
       "alternatives": [
         {
-          "name": "LibreOffice Writer",
+          "name": "LibreOffice",
           "url": "https://www.libreoffice.org/",
           "repo_url": "https://github.com/LibreOffice/core",
-          "description": "Word processor from the LibreOffice suite; opens and saves Microsoft Word and OpenDocument files.",
+          "description": "Office suite with a word processor, spreadsheets, slides and drawing; opens and saves Microsoft Office files.",
           "license": "MPL-2.0",
           "license_source": "https://www.libreoffice.org/about-us/licenses/",
           "platforms": [
@@ -4301,6 +3314,7 @@
           "stars": null,
           "last_updated": "2026-12-14",
           "notes": "The GitHub repository is a mirror of the project's own code hosting.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -4325,6 +3339,7 @@
           "stars": null,
           "last_updated": "2026-11-13",
           "notes": "AGPL-3.0 with extra attribution and trademark terms added in the LICENSE file; the server editions for teams are partly commercial.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -4342,78 +3357,14 @@
           "web": false,
           "launch_url": null,
           "mcp": true,
-          "mcp_source": "https://craft.wiki/apps/connect-ai/overview/",
+          "mcp_source": "https://github.com/storytold/wordcraft/blob/main/README.md",
           "ai_built": true,
-          "ai_built_source": "https://news.ycombinator.com/item?id=50029182",
+          "ai_built_source": "https://github.com/storytold/wordcraft/commits/main",
           "status": "alpha",
           "stars": 16200,
           "last_updated": "2026-12-13",
           "notes": "Site label is \"In development\"; README says alpha and about 60% ready for real work; many commits are co-authored by Claude.",
-          "image": null
-        }
-      ]
-    },
-    {
-      "id": "excel",
-      "name": "Microsoft Excel",
-      "vendor": "Microsoft",
-      "aliases": [
-        "excel",
-        "exel",
-        "ms excel",
-        "msexcel",
-        "office excel",
-        "xlsx"
-      ],
-      "category": "office",
-      "description": "Spreadsheet editor",
-      "alternatives": [
-        {
-          "name": "LibreOffice Calc",
-          "url": "https://www.libreoffice.org/",
-          "repo_url": "https://github.com/LibreOffice/core",
-          "description": "Spreadsheet program from the LibreOffice suite; works with Microsoft Excel and OpenDocument files.",
-          "license": "MPL-2.0",
-          "license_source": "https://www.libreoffice.org/about-us/licenses/",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": null,
-          "last_updated": "2026-12-14",
-          "notes": "The GitHub repository is a mirror of the project's own code hosting.",
-          "image": null
-        },
-        {
-          "name": "ONLYOFFICE Desktop Editors",
-          "url": "https://www.onlyoffice.com/desktop",
-          "repo_url": "https://github.com/ONLYOFFICE/DesktopEditors",
-          "description": "Desktop office suite with editors for text documents, spreadsheets, presentations and PDFs.",
-          "license": "AGPL-3.0-only",
-          "license_source": "https://github.com/ONLYOFFICE/DesktopEditors/blob/master/LICENSE",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": null,
-          "last_updated": "2026-11-13",
-          "notes": "AGPL-3.0 with extra attribution and trademark terms added in the LICENSE file; the server editions for teams are partly commercial.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -4431,78 +3382,14 @@
           "web": false,
           "launch_url": null,
           "mcp": true,
-          "mcp_source": "https://craft.wiki/apps/connect-ai/overview/",
+          "mcp_source": "https://github.com/storytold/gridcraft/blob/main/README.md",
           "ai_built": true,
-          "ai_built_source": "https://news.ycombinator.com/item?id=50029182",
+          "ai_built_source": "https://github.com/storytold/gridcraft/commits/main",
           "status": "alpha",
           "stars": 8000,
           "last_updated": "2026-12-13",
           "notes": "Site label is \"In development\"; README says alpha, with depth and file fidelity still incomplete; many commits are co-authored by Claude.",
-          "image": null
-        }
-      ]
-    },
-    {
-      "id": "powerpoint",
-      "name": "Microsoft PowerPoint",
-      "vendor": "Microsoft",
-      "aliases": [
-        "ms powerpoint",
-        "office powerpoint",
-        "power point",
-        "powerpoint",
-        "ppt",
-        "pptx"
-      ],
-      "category": "office",
-      "description": "Presentation software",
-      "alternatives": [
-        {
-          "name": "LibreOffice Impress",
-          "url": "https://www.libreoffice.org/",
-          "repo_url": "https://github.com/LibreOffice/core",
-          "description": "Presentation program from the LibreOffice suite; works with PowerPoint and OpenDocument files.",
-          "license": "MPL-2.0",
-          "license_source": "https://www.libreoffice.org/about-us/licenses/",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": null,
-          "last_updated": "2026-12-14",
-          "notes": "The GitHub repository is a mirror of the project's own code hosting.",
-          "image": null
-        },
-        {
-          "name": "ONLYOFFICE Desktop Editors",
-          "url": "https://www.onlyoffice.com/desktop",
-          "repo_url": "https://github.com/ONLYOFFICE/DesktopEditors",
-          "description": "Desktop office suite with editors for text documents, spreadsheets, presentations and PDFs.",
-          "license": "AGPL-3.0-only",
-          "license_source": "https://github.com/ONLYOFFICE/DesktopEditors/blob/master/LICENSE",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": null,
-          "last_updated": "2026-11-13",
-          "notes": "AGPL-3.0 with extra attribution and trademark terms added in the LICENSE file; the server editions for teams are partly commercial.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -4520,22 +3407,28 @@
           "web": false,
           "launch_url": null,
           "mcp": true,
-          "mcp_source": "https://craft.wiki/apps/connect-ai/overview/",
+          "mcp_source": "https://github.com/storytold/deckcraft/blob/main/README.md",
           "ai_built": true,
-          "ai_built_source": "https://news.ycombinator.com/item?id=50029182",
+          "ai_built_source": "https://github.com/storytold/deckcraft/commits/main",
           "status": "alpha",
           "stars": 4000,
           "last_updated": "2026-12-11",
           "notes": "Site label is \"In development\"; README says alpha, heading for beta; many commits are co-authored by Claude.",
+          "mirror_url": null,
           "image": null
         }
+      ],
+      "also": [
+        "Excel",
+        "PowerPoint"
       ]
     },
     {
       "id": "outlook",
-      "name": "Microsoft Outlook",
+      "name": "Outlook",
       "vendor": "Microsoft",
       "aliases": [
+        "microsoft outlook",
         "ms outlook",
         "office outlook",
         "outlok",
@@ -4567,6 +3460,7 @@
           "stars": null,
           "last_updated": "2026-12-13",
           "notes": "A separate Thunderbird app exists for Android.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -4591,48 +3485,11 @@
           "stars": null,
           "last_updated": "2026-12-14",
           "notes": "Public beta; its roadmap estimates about 25% readiness for real work. A community Craft app, not made by ArtCraft. A WebAssembly build exists for self-hosting.",
+          "mirror_url": null,
           "image": null
         }
-      ]
-    },
-    {
-      "id": "visio",
-      "name": "Microsoft Visio",
-      "vendor": "Microsoft",
-      "aliases": [
-        "ms visio",
-        "office visio",
-        "visio",
-        "vsdx"
       ],
-      "category": "office",
-      "description": "Diagramming and flowcharts",
-      "alternatives": [
-        {
-          "name": "LibreOffice Draw",
-          "url": "https://www.libreoffice.org/",
-          "repo_url": "https://github.com/LibreOffice/core",
-          "description": "Drawing program from the LibreOffice suite for flowcharts, diagrams and other vector graphics.",
-          "license": "MPL-2.0",
-          "license_source": "https://www.libreoffice.org/about-us/licenses/",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": null,
-          "last_updated": "2026-12-14",
-          "notes": "The GitHub repository is a mirror of the project's own code hosting.",
-          "image": null
-        }
-      ]
+      "also": []
     },
     {
       "id": "ms-project",
@@ -4670,6 +3527,7 @@
           "stars": null,
           "last_updated": "2026-12-13",
           "notes": "The optional GanttProject Cloud collaboration service is commercial.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -4692,8 +3550,9 @@
           "ai_built_source": null,
           "status": "stable",
           "stars": null,
-          "last_updated": "2026-07-13",
+          "last_updated": null,
           "notes": "Only the desktop app is open source; ProjectLibre Cloud is a separate subscription product.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -4716,107 +3575,30 @@
           "stars": null,
           "last_updated": "2026-12-14",
           "notes": "The Community edition is free to self-host; hosting and Enterprise add-ons are paid.",
+          "mirror_url": null,
           "image": null
         }
-      ]
-    },
-    {
-      "id": "onenote",
-      "name": "OneNote",
-      "vendor": "Microsoft",
-      "aliases": [
-        "ms onenote",
-        "office onenote",
-        "one note"
       ],
-      "category": "office",
-      "description": "Note-taking notebooks",
-      "alternatives": [
-        {
-          "name": "Joplin",
-          "url": "https://joplinapp.org/",
-          "repo_url": "https://github.com/laurent22/joplin",
-          "description": "Offline-first note-taking app with Markdown notes, notebooks, search and optional encrypted sync.",
-          "license": "AGPL-3.0-or-later",
-          "license_source": "https://github.com/laurent22/joplin/blob/dev/LICENSE",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": true,
-          "mcp_source": "https://github.com/laurent22/joplin/blob/dev/readme/apps/ai_mcp.md",
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": null,
-          "last_updated": "2026-12-13",
-          "notes": "Sync works through services such as Nextcloud, Dropbox or OneDrive; Joplin Cloud is paid and Joplin Server has its own non-open licence.",
-          "image": null
-        },
-        {
-          "name": "Trilium Notes",
-          "url": "https://triliumnotes.org/",
-          "repo_url": "https://github.com/TriliumNext/Trilium",
-          "description": "Note-taking app that organises notes in a tree, for building a personal knowledge base.",
-          "license": "AGPL-3.0-or-later",
-          "license_source": "https://github.com/TriliumNext/Trilium/blob/main/README.md",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": true,
-          "mcp_source": "https://docs.triliumnotes.org/user-guide/llm/mcp",
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": 39400,
-          "last_updated": "2026-12-13",
-          "notes": "Syncing between devices needs a Trilium server that you host yourself.",
-          "image": null
-        },
-        {
-          "name": "Logseq",
-          "url": "https://logseq.com/",
-          "repo_url": "https://github.com/logseq/logseq",
-          "description": "Knowledge management app for linked notes that keeps your data under your own control.",
-          "license": "AGPL-3.0-only",
-          "license_source": "https://github.com/logseq/logseq/blob/master/LICENSE.md",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux",
-            "web"
-          ],
-          "web": true,
-          "launch_url": "https://app.logseq.com/",
-          "mcp": true,
-          "mcp_source": "https://github.com/logseq/docs/blob/master/db-version.md#mcp-server",
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "beta",
-          "stars": null,
-          "last_updated": "2026-12-13",
-          "notes": "README says the database version is in beta and its sync in alpha, that data loss is possible, and recommends backups.",
-          "image": null
-        }
-      ]
+      "also": []
     },
     {
       "id": "evernote",
       "name": "Evernote",
       "vendor": "Bending Spoons",
       "aliases": [
+        "dynalist inc.",
         "ever note",
-        "evernot"
+        "evernot",
+        "microsoft",
+        "ms onenote",
+        "obsidian md",
+        "obsidian notes",
+        "obsidian.md",
+        "office onenote",
+        "one note"
       ],
       "category": "office",
-      "description": "Note-taking and web clipping",
+      "description": "Notes and personal knowledge base",
       "alternatives": [
         {
           "name": "Joplin",
@@ -4840,6 +3622,7 @@
           "stars": null,
           "last_updated": "2026-12-13",
           "notes": "Sync works through services such as Nextcloud, Dropbox or OneDrive; Joplin Cloud is paid and Joplin Server has its own non-open licence.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -4864,6 +3647,7 @@
           "stars": 39400,
           "last_updated": "2026-12-13",
           "notes": "Syncing between devices needs a Trilium server that you host yourself.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -4889,8 +3673,13 @@
           "stars": null,
           "last_updated": "2026-12-13",
           "notes": "README says the database version is in beta and its sync in alpha, that data loss is possible, and recommends backups.",
+          "mirror_url": null,
           "image": null
         }
+      ],
+      "also": [
+        "OneNote",
+        "Obsidian"
       ]
     },
     {
@@ -4926,6 +3715,7 @@
           "stars": null,
           "last_updated": "2026-10-28",
           "notes": "Sync and team features need AppFlowy Cloud, either the project's hosted service or a self-hosted server.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -4951,164 +3741,21 @@
           "stars": null,
           "last_updated": "2026-12-13",
           "notes": "Client code is MIT; the server and native packages have a separate licence file (MPL-2.0 for Community Edition parts); AFFiNE Cloud plans are paid.",
+          "mirror_url": null,
           "image": null
         }
-      ]
-    },
-    {
-      "id": "obsidian",
-      "name": "Obsidian",
-      "vendor": "Dynalist Inc.",
-      "aliases": [
-        "obsidian md",
-        "obsidian notes",
-        "obsidian.md"
       ],
-      "category": "office",
-      "description": "Markdown notes and knowledge base",
-      "alternatives": [
-        {
-          "name": "Joplin",
-          "url": "https://joplinapp.org/",
-          "repo_url": "https://github.com/laurent22/joplin",
-          "description": "Offline-first note-taking app with Markdown notes, notebooks, search and optional encrypted sync.",
-          "license": "AGPL-3.0-or-later",
-          "license_source": "https://github.com/laurent22/joplin/blob/dev/LICENSE",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": true,
-          "mcp_source": "https://github.com/laurent22/joplin/blob/dev/readme/apps/ai_mcp.md",
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": null,
-          "last_updated": "2026-12-13",
-          "notes": "Sync works through services such as Nextcloud, Dropbox or OneDrive; Joplin Cloud is paid and Joplin Server has its own non-open licence.",
-          "image": null
-        },
-        {
-          "name": "Trilium Notes",
-          "url": "https://triliumnotes.org/",
-          "repo_url": "https://github.com/TriliumNext/Trilium",
-          "description": "Note-taking app that organises notes in a tree, for building a personal knowledge base.",
-          "license": "AGPL-3.0-or-later",
-          "license_source": "https://github.com/TriliumNext/Trilium/blob/main/README.md",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": true,
-          "mcp_source": "https://docs.triliumnotes.org/user-guide/llm/mcp",
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": 39400,
-          "last_updated": "2026-12-13",
-          "notes": "Syncing between devices needs a Trilium server that you host yourself.",
-          "image": null
-        },
-        {
-          "name": "Logseq",
-          "url": "https://logseq.com/",
-          "repo_url": "https://github.com/logseq/logseq",
-          "description": "Knowledge management app for linked notes that keeps your data under your own control.",
-          "license": "AGPL-3.0-only",
-          "license_source": "https://github.com/logseq/logseq/blob/master/LICENSE.md",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux",
-            "web"
-          ],
-          "web": true,
-          "launch_url": "https://app.logseq.com/",
-          "mcp": true,
-          "mcp_source": "https://github.com/logseq/docs/blob/master/db-version.md#mcp-server",
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "beta",
-          "stars": null,
-          "last_updated": "2026-12-13",
-          "notes": "README says the database version is in beta and its sync in alpha, that data loss is possible, and recommends backups.",
-          "image": null
-        }
-      ]
+      "also": []
     },
     {
       "id": "endnote",
       "name": "EndNote",
       "vendor": "Clarivate",
       "aliases": [
+        "elsevier",
         "end note",
         "endnote 2025",
-        "endnote 21"
-      ],
-      "category": "office",
-      "description": "Reference manager",
-      "alternatives": [
-        {
-          "name": "Zotero",
-          "url": "https://www.zotero.org/",
-          "repo_url": "https://github.com/zotero/zotero",
-          "description": "Reference manager for collecting, organising, annotating and citing research sources.",
-          "license": "AGPL-3.0-or-later",
-          "license_source": "https://github.com/zotero/zotero/blob/main/COPYING",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": null,
-          "last_updated": "2026-12-13",
-          "notes": "Sync is optional and uses a Zotero account; larger cloud file storage is a paid upgrade. iOS and Android apps also exist.",
-          "image": null
-        },
-        {
-          "name": "JabRef",
-          "url": "https://www.jabref.org/",
-          "repo_url": "https://github.com/JabRef/jabref",
-          "description": "Reference manager that keeps the library in a plain text file, with catalogue search and PDF metadata import.",
-          "license": "MIT",
-          "license_source": "https://github.com/JabRef/jabref/blob/main/LICENSE",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": null,
-          "last_updated": "2026-12-13",
-          "notes": "",
-          "image": null
-        }
-      ]
-    },
-    {
-      "id": "mendeley",
-      "name": "Mendeley",
-      "vendor": "Elsevier",
-      "aliases": [
+        "endnote 21",
         "mendeley desktop",
         "mendeley reference manager",
         "mendely"
@@ -5138,6 +3785,7 @@
           "stars": null,
           "last_updated": "2026-12-13",
           "notes": "Sync is optional and uses a Zotero account; larger cloud file storage is a paid upgrade. iOS and Android apps also exist.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -5162,8 +3810,12 @@
           "stars": null,
           "last_updated": "2026-12-13",
           "notes": "",
+          "mirror_url": null,
           "image": null
         }
+      ],
+      "also": [
+        "Mendeley"
       ]
     },
     {
@@ -5200,6 +3852,7 @@
           "stars": null,
           "last_updated": "2026-12-13",
           "notes": "The README states that the core in this repository is LGPL; LanguageTool's commercial apps and hosted service are separate from it.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -5224,9 +3877,11 @@
           "stars": null,
           "last_updated": "2026-12-10",
           "notes": "Checks English only.",
+          "mirror_url": null,
           "image": null
         }
-      ]
+      ],
+      "also": []
     },
     {
       "id": "miro",
@@ -5260,17 +3915,23 @@
           "stars": null,
           "last_updated": "2026-12-13",
           "notes": "Cloud storage, team workspaces and comments belong to the paid Excalidraw+ service.",
+          "mirror_url": null,
           "image": null
         }
-      ]
+      ],
+      "also": []
     },
     {
       "id": "slack",
       "name": "Slack",
       "vendor": "Salesforce",
       "aliases": [
+        "microsoft",
+        "ms teams",
+        "msteams",
         "slack chat",
-        "slak"
+        "slak",
+        "teams"
       ],
       "category": "work",
       "description": "Team chat",
@@ -5298,6 +3959,7 @@
           "stars": null,
           "last_updated": "2026-12-14",
           "notes": "Open core: source is AGPL-3.0 and Mattermost's own builds are MIT; enterprise features, including the official MCP endpoint, need a paid licence.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -5323,6 +3985,7 @@
           "stars": null,
           "last_updated": "2026-12-13",
           "notes": "Needs a self-hosted server or an account on the project's Zulip Cloud service.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -5348,119 +4011,12 @@
           "stars": null,
           "last_updated": "2026-12-11",
           "notes": "Needs an account on a Matrix server, either a public one or one you host; also offered under a paid commercial licence.",
+          "mirror_url": null,
           "image": null
         }
-      ]
-    },
-    {
-      "id": "teams",
-      "name": "Microsoft Teams",
-      "vendor": "Microsoft",
-      "aliases": [
-        "ms teams",
-        "msteams",
-        "teams"
       ],
-      "category": "work",
-      "description": "Team chat and video meetings",
-      "alternatives": [
-        {
-          "name": "Mattermost",
-          "url": "https://mattermost.com",
-          "repo_url": "https://github.com/mattermost/mattermost",
-          "description": "Self-hosted team chat with channels, voice calls, screen sharing and workflow automation.",
-          "license": "AGPL-3.0-only",
-          "license_source": "https://github.com/mattermost/mattermost/blob/master/LICENSE.txt",
-          "platforms": [
-            "web",
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": null,
-          "last_updated": "2026-12-14",
-          "notes": "Open core: source is AGPL-3.0 and Mattermost's own builds are MIT; enterprise features, including the official MCP endpoint, need a paid licence.",
-          "image": null
-        },
-        {
-          "name": "Zulip",
-          "url": "https://zulip.com",
-          "repo_url": "https://github.com/zulip/zulip",
-          "description": "Team chat that organises conversations into topics, for both live and asynchronous discussion.",
-          "license": "Apache-2.0",
-          "license_source": "https://github.com/zulip/zulip/blob/main/LICENSE",
-          "platforms": [
-            "web",
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": null,
-          "last_updated": "2026-12-13",
-          "notes": "Needs a self-hosted server or an account on the project's Zulip Cloud service.",
-          "image": null
-        },
-        {
-          "name": "Element",
-          "url": "https://element.io/",
-          "repo_url": "https://github.com/element-hq/element-web",
-          "description": "Chat client for the Matrix network, usable in a browser or as a desktop app.",
-          "license": "AGPL-3.0-or-later OR GPL-3.0-or-later",
-          "license_source": "https://github.com/element-hq/element-web/blob/develop/README.md",
-          "platforms": [
-            "web",
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": true,
-          "launch_url": "https://app.element.io",
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": null,
-          "last_updated": "2026-12-11",
-          "notes": "Needs an account on a Matrix server, either a public one or one you host; also offered under a paid commercial licence.",
-          "image": null
-        },
-        {
-          "name": "Jitsi Meet",
-          "url": "https://jitsi.org/",
-          "repo_url": "https://github.com/jitsi/jitsi-meet",
-          "description": "Browser-based video meetings, usable on the public meet.jit.si service or on your own server.",
-          "license": "Apache-2.0",
-          "license_source": "https://github.com/jitsi/jitsi-meet/blob/master/LICENSE",
-          "platforms": [
-            "web"
-          ],
-          "web": true,
-          "launch_url": "https://meet.jit.si",
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": null,
-          "last_updated": "2026-12-11",
-          "notes": "On meet.jit.si, starting a meeting requires signing in with a Google, Facebook or GitHub account.",
-          "image": null
-        }
+      "also": [
+        "Microsoft Teams"
       ]
     },
     {
@@ -5495,6 +4051,7 @@
           "stars": null,
           "last_updated": "2026-12-11",
           "notes": "On meet.jit.si, starting a meeting requires signing in with a Google, Facebook or GitHub account.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -5517,21 +4074,98 @@
           "stars": null,
           "last_updated": "2026-12-14",
           "notes": "Needs its own server (README: installs on Ubuntu 24.04); designed mainly for online teaching.",
+          "mirror_url": null,
           "image": null
         }
-      ]
+      ],
+      "also": []
     },
     {
-      "id": "trello",
-      "name": "Trello",
+      "id": "jira",
+      "name": "Jira",
       "vendor": "Atlassian",
       "aliases": [
+        "asana tasks",
+        "asanna",
+        "atlassian",
+        "atlassian jira",
+        "jira cloud",
+        "jira software",
         "trello boards",
         "trelo"
       ],
       "category": "work",
-      "description": "Kanban boards",
+      "description": "Project and task tracking",
       "alternatives": [
+        {
+          "name": "OpenProject",
+          "url": "https://www.openproject.org/",
+          "repo_url": "https://github.com/opf/openproject",
+          "description": "Web-based project management for tasks, bugs, agile workflows and roadmaps; can be self-hosted.",
+          "license": "GPL-3.0-only",
+          "license_source": "https://github.com/opf/openproject/blob/dev/COPYRIGHT",
+          "platforms": [
+            "web"
+          ],
+          "web": false,
+          "launch_url": null,
+          "mcp": true,
+          "mcp_source": "https://github.com/opf/openproject/blob/dev/docs/system-admin-guide/ai/mcp-server/README.md",
+          "ai_built": false,
+          "ai_built_source": null,
+          "status": "stable",
+          "stars": null,
+          "last_updated": "2026-12-14",
+          "notes": "The Community edition is free to self-host; hosting and Enterprise add-ons are paid.",
+          "mirror_url": null,
+          "image": null
+        },
+        {
+          "name": "Plane",
+          "url": "https://plane.so",
+          "repo_url": "https://github.com/makeplane/plane",
+          "description": "Project tracker for issues, cycles and product roadmaps; cloud-hosted or self-hosted.",
+          "license": "AGPL-3.0-only",
+          "license_source": "https://github.com/makeplane/plane/blob/preview/LICENSE.txt",
+          "platforms": [
+            "web"
+          ],
+          "web": false,
+          "launch_url": null,
+          "mcp": true,
+          "mcp_source": "https://github.com/makeplane/plane-mcp-server",
+          "ai_built": false,
+          "ai_built_source": null,
+          "status": "stable",
+          "stars": null,
+          "last_updated": "2026-12-13",
+          "notes": "This repository is the self-hostable Community edition; Plane Cloud is the vendor's hosted service.",
+          "mirror_url": null,
+          "image": null
+        },
+        {
+          "name": "Vikunja",
+          "url": "https://vikunja.io/",
+          "repo_url": "https://github.com/go-vikunja/vikunja",
+          "description": "Task manager for personal and team to-do lists and boards; self-hosted or on the hosted service.",
+          "license": "AGPL-3.0-or-later",
+          "license_source": "https://github.com/go-vikunja/vikunja/blob/main/README.md",
+          "platforms": [
+            "web"
+          ],
+          "web": false,
+          "launch_url": null,
+          "mcp": true,
+          "mcp_source": "https://github.com/go-vikunja/vikunja/tree/main/pkg/modules/mcp",
+          "ai_built": false,
+          "ai_built_source": null,
+          "status": "stable",
+          "stars": null,
+          "last_updated": "2026-12-13",
+          "notes": "The hosted Vikunja Cloud and Vikunja Pro are paid; self-hosting is free.",
+          "mirror_url": null,
+          "image": null
+        },
         {
           "name": "WeKan",
           "url": "https://wekan.fi/",
@@ -5552,50 +4186,7 @@
           "stars": null,
           "last_updated": "2026-12-13",
           "notes": "Self-hosted; paid hosting and commercial support are offered by the maintainer.",
-          "image": null
-        },
-        {
-          "name": "Plane",
-          "url": "https://plane.so",
-          "repo_url": "https://github.com/makeplane/plane",
-          "description": "Project tracker for issues, cycles and product roadmaps; cloud-hosted or self-hosted.",
-          "license": "AGPL-3.0-only",
-          "license_source": "https://github.com/makeplane/plane/blob/preview/LICENSE.txt",
-          "platforms": [
-            "web"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": true,
-          "mcp_source": "https://github.com/makeplane/plane-mcp-server",
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": null,
-          "last_updated": "2026-12-13",
-          "notes": "This repository is the self-hostable Community edition; Plane Cloud is the vendor's hosted service.",
-          "image": null
-        },
-        {
-          "name": "Vikunja",
-          "url": "https://vikunja.io/",
-          "repo_url": "https://github.com/go-vikunja/vikunja",
-          "description": "Task manager for personal and team to-do lists and boards; self-hosted or on the hosted service.",
-          "license": "AGPL-3.0-or-later",
-          "license_source": "https://github.com/go-vikunja/vikunja/blob/main/README.md",
-          "platforms": [
-            "web"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": true,
-          "mcp_source": "https://github.com/go-vikunja/vikunja/tree/main/pkg/modules/mcp",
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": null,
-          "last_updated": "2026-12-13",
-          "notes": "The hosted Vikunja Cloud and Vikunja Pro are paid; self-hosting is free.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -5618,167 +4209,13 @@
           "stars": null,
           "last_updated": "2026-12-02",
           "notes": "Self-hosted, or used through the project's hosted service.",
+          "mirror_url": null,
           "image": null
         }
-      ]
-    },
-    {
-      "id": "jira",
-      "name": "Jira",
-      "vendor": "Atlassian",
-      "aliases": [
-        "atlassian jira",
-        "jira cloud",
-        "jira software"
       ],
-      "category": "work",
-      "description": "Issue and project tracking",
-      "alternatives": [
-        {
-          "name": "OpenProject",
-          "url": "https://www.openproject.org/",
-          "repo_url": "https://github.com/opf/openproject",
-          "description": "Web-based project management for tasks, bugs, agile workflows and roadmaps; can be self-hosted.",
-          "license": "GPL-3.0-only",
-          "license_source": "https://github.com/opf/openproject/blob/dev/COPYRIGHT",
-          "platforms": [
-            "web"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": true,
-          "mcp_source": "https://github.com/opf/openproject/blob/dev/docs/system-admin-guide/ai/mcp-server/README.md",
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": null,
-          "last_updated": "2026-12-14",
-          "notes": "The Community edition is free to self-host; hosting and Enterprise add-ons are paid.",
-          "image": null
-        },
-        {
-          "name": "Plane",
-          "url": "https://plane.so",
-          "repo_url": "https://github.com/makeplane/plane",
-          "description": "Project tracker for issues, cycles and product roadmaps; cloud-hosted or self-hosted.",
-          "license": "AGPL-3.0-only",
-          "license_source": "https://github.com/makeplane/plane/blob/preview/LICENSE.txt",
-          "platforms": [
-            "web"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": true,
-          "mcp_source": "https://github.com/makeplane/plane-mcp-server",
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": null,
-          "last_updated": "2026-12-13",
-          "notes": "This repository is the self-hostable Community edition; Plane Cloud is the vendor's hosted service.",
-          "image": null
-        },
-        {
-          "name": "Taiga",
-          "url": "https://taiga.io",
-          "repo_url": "https://github.com/taigaio/taiga-back",
-          "description": "Web-based project management platform for agile teams; this repository is its server backend.",
-          "license": "MPL-2.0",
-          "license_source": "https://github.com/taigaio/taiga-back/blob/main/LICENSE",
-          "platforms": [
-            "web"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": null,
-          "last_updated": "2026-12-02",
-          "notes": "Self-hosted, or used through the project's hosted service.",
-          "image": null
-        }
-      ]
-    },
-    {
-      "id": "asana",
-      "name": "Asana",
-      "vendor": "Asana",
-      "aliases": [
-        "asana tasks",
-        "asanna"
-      ],
-      "category": "work",
-      "description": "Task and project management",
-      "alternatives": [
-        {
-          "name": "OpenProject",
-          "url": "https://www.openproject.org/",
-          "repo_url": "https://github.com/opf/openproject",
-          "description": "Web-based project management for tasks, bugs, agile workflows and roadmaps; can be self-hosted.",
-          "license": "GPL-3.0-only",
-          "license_source": "https://github.com/opf/openproject/blob/dev/COPYRIGHT",
-          "platforms": [
-            "web"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": true,
-          "mcp_source": "https://github.com/opf/openproject/blob/dev/docs/system-admin-guide/ai/mcp-server/README.md",
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": null,
-          "last_updated": "2026-12-14",
-          "notes": "The Community edition is free to self-host; hosting and Enterprise add-ons are paid.",
-          "image": null
-        },
-        {
-          "name": "Plane",
-          "url": "https://plane.so",
-          "repo_url": "https://github.com/makeplane/plane",
-          "description": "Project tracker for issues, cycles and product roadmaps; cloud-hosted or self-hosted.",
-          "license": "AGPL-3.0-only",
-          "license_source": "https://github.com/makeplane/plane/blob/preview/LICENSE.txt",
-          "platforms": [
-            "web"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": true,
-          "mcp_source": "https://github.com/makeplane/plane-mcp-server",
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": null,
-          "last_updated": "2026-12-13",
-          "notes": "This repository is the self-hostable Community edition; Plane Cloud is the vendor's hosted service.",
-          "image": null
-        },
-        {
-          "name": "Vikunja",
-          "url": "https://vikunja.io/",
-          "repo_url": "https://github.com/go-vikunja/vikunja",
-          "description": "Task manager for personal and team to-do lists and boards; self-hosted or on the hosted service.",
-          "license": "AGPL-3.0-or-later",
-          "license_source": "https://github.com/go-vikunja/vikunja/blob/main/README.md",
-          "platforms": [
-            "web"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": true,
-          "mcp_source": "https://github.com/go-vikunja/vikunja/tree/main/pkg/modules/mcp",
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": null,
-          "last_updated": "2026-12-13",
-          "notes": "The hosted Vikunja Cloud and Vikunja Pro are paid; self-hosting is free.",
-          "image": null
-        }
+      "also": [
+        "Trello",
+        "Asana"
       ]
     },
     {
@@ -5786,74 +4223,15 @@
       "name": "Dropbox",
       "vendor": "Dropbox",
       "aliases": [
-        "drop box",
-        "dropbox sync"
-      ],
-      "category": "work",
-      "description": "Cloud file sync and sharing",
-      "alternatives": [
-        {
-          "name": "Nextcloud",
-          "url": "https://nextcloud.com",
-          "repo_url": "https://github.com/nextcloud/server",
-          "description": "Self-hosted file sync and sharing server with apps for calendar, contacts, mail and video calls.",
-          "license": "AGPL-3.0-or-later",
-          "license_source": "https://github.com/nextcloud/server/blob/master/README.md",
-          "platforms": [
-            "web",
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": true,
-          "mcp_source": "https://docs.nextcloud.com/server/latest/admin_manual/ai/app_context_agent.html",
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": null,
-          "last_updated": "2026-12-14",
-          "notes": "Needs a server that you or a provider run; the MCP server comes with the optional Context Agent app.",
-          "image": null
-        },
-        {
-          "name": "Syncthing",
-          "url": "https://syncthing.net/",
-          "repo_url": "https://github.com/syncthing/syncthing",
-          "description": "Continuous file synchronisation directly between two or more of your own computers.",
-          "license": "MPL-2.0",
-          "license_source": "https://github.com/syncthing/syncthing/blob/main/LICENSE",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": null,
-          "last_updated": "2026-12-14",
-          "notes": "Syncs between devices only; it does not provide cloud storage or share links.",
-          "image": null
-        }
-      ]
-    },
-    {
-      "id": "google-drive",
-      "name": "Google Drive",
-      "vendor": "Google",
-      "aliases": [
         "drive",
+        "drop box",
+        "dropbox sync",
         "gdrive",
+        "google",
         "google one storage"
       ],
       "category": "work",
-      "description": "Cloud file storage and sharing",
+      "description": "File sync and sharing",
       "alternatives": [
         {
           "name": "Nextcloud",
@@ -5878,6 +4256,7 @@
           "stars": null,
           "last_updated": "2026-12-14",
           "notes": "Needs a server that you or a provider run; the MCP server comes with the optional Context Agent app.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -5902,8 +4281,12 @@
           "stars": null,
           "last_updated": "2026-12-14",
           "notes": "Syncs between devices only; it does not provide cloud storage or share links.",
+          "mirror_url": null,
           "image": null
         }
+      ],
+      "also": [
+        "Google Drive"
       ]
     },
     {
@@ -5912,6 +4295,8 @@
       "vendor": "AgileBits",
       "aliases": [
         "1pass",
+        "last pass",
+        "lastpas",
         "one password",
         "onepassword"
       ],
@@ -5941,6 +4326,7 @@
           "stars": null,
           "last_updated": "2026-12-11",
           "notes": "Clients are GPL-3.0 and the server AGPL-3.0, except the bitwarden_license folders (separate Bitwarden licence); needs a Bitwarden account or a self-hosted server.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -5965,70 +4351,12 @@
           "stars": null,
           "last_updated": "2026-12-01",
           "notes": "No built-in cloud sync; the database file has to be moved between devices by other means.",
+          "mirror_url": null,
           "image": null
         }
-      ]
-    },
-    {
-      "id": "lastpass",
-      "name": "LastPass",
-      "vendor": "LastPass",
-      "aliases": [
-        "last pass",
-        "lastpas"
       ],
-      "category": "work",
-      "description": "Password manager",
-      "alternatives": [
-        {
-          "name": "Bitwarden",
-          "url": "https://bitwarden.com",
-          "repo_url": "https://github.com/bitwarden/clients",
-          "description": "Password manager with web, browser-extension and desktop clients; the server can be self-hosted.",
-          "license": "GPL-3.0-only",
-          "license_source": "https://github.com/bitwarden/clients/blob/main/LICENSE.txt",
-          "platforms": [
-            "web",
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": true,
-          "mcp_source": "https://github.com/bitwarden/mcp-server",
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": null,
-          "last_updated": "2026-12-11",
-          "notes": "Clients are GPL-3.0 and the server AGPL-3.0, except the bitwarden_license folders (separate Bitwarden licence); needs a Bitwarden account or a self-hosted server.",
-          "image": null
-        },
-        {
-          "name": "KeePassXC",
-          "url": "https://keepassxc.org",
-          "repo_url": "https://github.com/keepassxreboot/keepassxc",
-          "description": "Offline password manager that keeps entries in an encrypted KDBX database file on your computer.",
-          "license": "GPL-2.0-only OR GPL-3.0-only",
-          "license_source": "https://github.com/keepassxreboot/keepassxc/blob/develop/COPYING",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": null,
-          "last_updated": "2026-12-01",
-          "notes": "No built-in cloud sync; the database file has to be moved between devices by other means.",
-          "image": null
-        }
+      "also": [
+        "LastPass"
       ]
     },
     {
@@ -6062,6 +4390,7 @@
           "stars": null,
           "last_updated": "2026-12-11",
           "notes": "Open core: code in the premium and enterprise folders is under separate paid licences.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -6087,9 +4416,11 @@
           "stars": null,
           "last_updated": "2026-12-11",
           "notes": "Some features, including the built-in MCP server, exist only in the vendor's full edition and not in grist-core.",
+          "mirror_url": null,
           "image": null
         }
-      ]
+      ],
+      "also": []
     },
     {
       "id": "postman",
@@ -6124,6 +4455,7 @@
           "stars": null,
           "last_updated": "2026-12-13",
           "notes": "The vendor also sells paid editions with extra features.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -6149,9 +4481,11 @@
           "stars": null,
           "last_updated": "2026-11-27",
           "notes": "The README marks some features as Enterprise edition only.",
+          "mirror_url": null,
           "image": null
         }
-      ]
+      ],
+      "also": []
     },
     {
       "id": "google-analytics",
@@ -6185,6 +4519,7 @@
           "stars": null,
           "last_updated": "2026-12-14",
           "notes": "Self-hosting is free; the Matomo Cloud hosted service is paid. The MCP server is a separate official plugin.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -6207,6 +4542,7 @@
           "stars": null,
           "last_updated": "2026-12-11",
           "notes": "The hosted service is paid; the free self-hosted Community Edition lacks some premium features (funnels, revenue goals, SSO, sites API).",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -6229,21 +4565,27 @@
           "stars": null,
           "last_updated": "2026-12-02",
           "notes": "Needs a self-hosted server, or the vendor's Umami Cloud service.",
+          "mirror_url": null,
           "image": null
         }
-      ]
+      ],
+      "also": []
     },
     {
       "id": "tableau",
       "name": "Tableau",
       "vendor": "Salesforce",
       "aliases": [
+        "microsoft",
+        "pbi",
+        "power bi desktop",
+        "powerbi",
         "tablau",
         "tableau desktop",
         "tableau public"
       ],
       "category": "work",
-      "description": "Data visualization and dashboards",
+      "description": "Dashboards and data visualization",
       "alternatives": [
         {
           "name": "Apache Superset",
@@ -6265,6 +4607,7 @@
           "stars": null,
           "last_updated": "2026-12-13",
           "notes": "Needs a self-hosted server.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -6287,66 +4630,12 @@
           "stars": null,
           "last_updated": "2026-12-14",
           "notes": "Only the Open Source edition is AGPL; code in the enterprise folder and the Pro/Enterprise plans are commercial.",
+          "mirror_url": null,
           "image": null
         }
-      ]
-    },
-    {
-      "id": "power-bi",
-      "name": "Power BI",
-      "vendor": "Microsoft",
-      "aliases": [
-        "pbi",
-        "power bi desktop",
-        "powerbi"
       ],
-      "category": "work",
-      "description": "Business intelligence dashboards",
-      "alternatives": [
-        {
-          "name": "Apache Superset",
-          "url": "https://superset.apache.org",
-          "repo_url": "https://github.com/apache/superset",
-          "description": "Web application for exploring data with SQL and building charts and dashboards.",
-          "license": "Apache-2.0",
-          "license_source": "https://github.com/apache/superset/blob/master/LICENSE.txt",
-          "platforms": [
-            "web"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": true,
-          "mcp_source": "https://github.com/apache/superset/tree/master/superset/mcp_service",
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": null,
-          "last_updated": "2026-12-13",
-          "notes": "Needs a self-hosted server.",
-          "image": null
-        },
-        {
-          "name": "Metabase",
-          "url": "https://www.metabase.com",
-          "repo_url": "https://github.com/metabase/metabase",
-          "description": "Web tool for asking questions of your data and building dashboards, with alerts and scheduled reports.",
-          "license": "AGPL-3.0-only",
-          "license_source": "https://github.com/metabase/metabase/blob/master/LICENSE.txt",
-          "platforms": [
-            "web"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": true,
-          "mcp_source": "https://github.com/metabase/metabase/blob/master/docs/ai/mcp.md",
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": null,
-          "last_updated": "2026-12-14",
-          "notes": "Only the Open Source edition is AGPL; code in the enterprise folder and the Pro/Enterprise plans are commercial.",
-          "image": null
-        }
+      "also": [
+        "Power BI"
       ]
     },
     {
@@ -6380,6 +4669,7 @@
           "stars": null,
           "last_updated": "2026-11-13",
           "notes": "Needs your own web server; premium features and services are sold separately.",
+          "mirror_url": null,
           "image": null
         },
         {
@@ -6398,13 +4688,15 @@
           "mcp_source": null,
           "ai_built": false,
           "ai_built_source": null,
-          "status": "stable",
+          "status": "beta",
           "stars": null,
           "last_updated": "2026-11-13",
           "notes": "README says it is recommended only for personal, non-production use and that Cal.com's team and enterprise features have been removed.",
+          "mirror_url": null,
           "image": null
         }
-      ]
+      ],
+      "also": []
     },
     {
       "id": "teamviewer",
@@ -6439,9 +4731,11 @@
           "stars": null,
           "last_updated": "2026-12-13",
           "notes": "Uses the project's public rendezvous/relay servers unless you set up your own; RustDesk Server Pro is a paid product.",
+          "mirror_url": null,
           "image": null
         }
-      ]
+      ],
+      "also": []
     },
     {
       "id": "notebooklm",
@@ -6477,9 +4771,11 @@
           "stars": null,
           "last_updated": "2026-12-12",
           "notes": "Runs with Docker and needs an AI model provider key or a local model. Its docs describe an MCP server, but that server is maintained by a separate team (Epochal).",
+          "mirror_url": null,
           "image": null
         }
-      ]
+      ],
+      "also": []
     }
   ]
 }

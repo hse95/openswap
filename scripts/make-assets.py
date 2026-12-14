@@ -149,7 +149,7 @@ def stills(browser):
       <div style="height:630px;padding:64px 72px;display:flex;flex-direction:column;justify-content:space-between;background:var(--bg)">
         <div style="display:flex;align-items:center;gap:12px;font-weight:700;font-size:30px;letter-spacing:-.01em">
           <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#f4b740" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8h14M14 4l4 4-4 4M20 16H6M10 12l-4 4 4 4"/></svg>OpenSwap</div>
-        <div style="font-size:76px;line-height:1.02;letter-spacing:-.035em;font-weight:600;max-width:19ch">The free, open-source version of the software you already use.</div>
+        <div style="font-size:74px;line-height:1.03;letter-spacing:-.035em;font-weight:600;max-width:17ch">Free, open-source alternatives to the software you already use.</div>
         <div style="display:flex;gap:14px;font-size:24px;color:var(--muted)">
           <span>Abaqus</span><span style="color:#f4b740">CalculiX</span><span style="opacity:.4">/</span>
           <span>Fusion 360</span><span style="color:#f4b740">FreeCAD</span><span style="opacity:.4">/</span>

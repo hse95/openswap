@@ -36,7 +36,7 @@ export function badges(alt, full = false) {
   }
   if (!alt.web && !os.length) out.push('<li class="badge" title="A web app that you, your organization or a provider runs on a server">Self-hosted</li>');
   if (alt.mcp) out.push('<li class="badge" title="AI agents can operate it through MCP">MCP</li>');
-  if (alt.ai_built) out.push('<li class="badge" title="Project pages or commit history show it was written largely with AI coding tools">AI-built</li>');
+  if (alt.ai_built) out.push('<li class="badge" title="Project pages or commit history show that AI coding tools wrote much of it">AI-built</li>');
   return `<ul class="badges">${out.join('')}</ul>`;
 }
 
@@ -50,13 +50,15 @@ export function altPanel(tool, alts) {
   const a = alts[0];
   if (!a) return '';
   const rest = alts.length - 1;
-  const moreLabel = rest > 0 ? `+${rest} more` : 'Details';
+  const total = tool.alternatives.length;
+  // When a filter hides some alternatives, the button says how many there are in all.
+  const moreLabel = alts.length < total ? `All ${total} options` : rest > 0 ? `+${rest} more` : 'Details';
   // Name one of the others in the hint, preferring a newer AI-built or agent-ready one.
   const others = alts.slice(1);
   const named = others.find((x) => x.ai_built) || others.find((x) => x.mcp) || others[0];
-  const moreHint = rest > 0 ? `<span class="more-hint">incl. ${esc(named.name)}</span>` : '';
+  const moreHint = rest > 0 && alts.length === total ? `<span class="more-hint">incl. ${esc(named.name)}</span>` : '';
   return `
-    <p class="alt-kicker">Free alternative to ${esc(tool.name)}</p>
+    <p class="alt-kicker">Free alternative to ${esc(tool.name)}${(tool.also || []).length ? ' and similar' : ''}</p>
     <a class="alt-link" href="${esc(primaryHref(a))}" target="_blank" rel="noopener">
       <span class="alt-name${a.name.length > 15 ? ' long' : ''}">${esc(a.name)}</span>${icon('ext')}
       <span class="sr"> (opens ${a.web && a.launch_url ? 'the app' : 'the project site'} in a new tab)</span>
@@ -68,12 +70,13 @@ export function altPanel(tool, alts) {
 
 export function tile(tool, alts, catLabel) {
   const n = tool.alternatives.length;
+  const names = [tool.name, ...(tool.also || [])];
   return `
   <li class="tile" data-id="${esc(tool.id)}" data-cat="${esc(tool.category)}">
     <button class="face" type="button" aria-expanded="false" aria-controls="alt-${esc(tool.id)}">
       <span class="face-top">${icon('c-' + tool.category)}<span class="face-count">${n} free ${n === 1 ? 'option' : 'options'}</span></span>
       <span class="face-main">
-        <span class="face-name${tool.name.length > 18 ? ' long' : ''}">${esc(tool.name)}</span>
+        <span class="face-name${names.length > 1 || tool.name.length > 18 ? ' long' : ''}">${names.map((x) => `<span class="n">${esc(x)}</span>`).join('<span class="sep-n">, </span>')}</span>
         <span class="face-desc">${esc(tool.description)}</span>
       </span>
       ${icon('chev', 'face-chev')}

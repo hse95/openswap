@@ -1,7 +1,6 @@
 name: Request a removal or correction
 description: For project maintainers, trademark owners, or anyone who found a wrong or outdated entry.
 title: "Correction: "
-labels: ["correction"]
 body:
   - type: markdown
     attributes:

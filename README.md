@@ -1,6 +1,6 @@
 # OpenSwap
 
-**The free, open-source version of the software you already use.**
+**Free, open-source alternatives to the software you already use.**
 
 Find the paid program you know (Abaqus, Fusion 360, MATLAB, Photoshop, Premiere Pro, and so on) and see the free, open-source alternatives, with a link to open or download each one.
 
@@ -14,7 +14,7 @@ Find the paid program you know (Abaqus, Fusion 360, MATLAB, Photoshop, Premiere 
 
 ## How it works
 
-- Every tile is a paid program, shown by name.
+- Every tile is a paid program, shown by name. Similar programs share one tile (for example Fusion 360, SolidWorks and Onshape), so the same alternative is not repeated.
 - Hover over a tile (or tap it on a phone) to see the most established free alternative.
 - Click the alternative to open its own site. "+N more" lists every alternative, with license, status, platforms and last activity.
 - Search by the name you know. Short names and common misspellings work ("fusion", "abacus", "premier").
@@ -23,7 +23,7 @@ Find the paid program you know (Abaqus, Fusion 360, MATLAB, Photoshop, Premiere 
 
 ## Why
 
-AI coding tools now let small teams and single developers release open-source versions of large commercial programs. These sit next to established projects that have been maintained for decades. OpenSwap lists both in one place, organized by the software people already use, so that someone new to open source can find a starting point.
+AI coding tools now let small teams and single developers release open-source alternatives to large commercial programs. These sit next to established projects that have been maintained for decades. OpenSwap lists both in one place, organized by the software people already use, so that someone new to open source can find a starting point.
 
 Many of the newer projects are early versions. Each alternative carries a status label (Stable, Beta, Alpha), and for engineering analysis and design the user is responsible for verifying results.
 
@@ -37,7 +37,7 @@ Many of the newer projects are early versions. Each alternative carries a status
 1. The alternative is open source: an [OSI-approved license](https://opensource.org/licenses) and public source code. Source-available, "fair-code" and freeware projects are left out.
 2. Every claim comes from the project's own pages (site, README, LICENSE). Nothing is guessed.
 3. **MCP** is shown only when the project documents its own MCP server.
-4. **AI-built** is shown only when the project's own pages or commit history show it was written largely with AI coding tools.
+4. **AI-built** is shown only when the project's own pages or commit history show that AI coding tools wrote much of it.
 5. If important features need a paid service, the entry says so.
 6. Alternatives are ordered by maturity, the most established first.
 7. Wording stays neutral: "free, open-source alternative to X". No claims of equal features or accuracy.
@@ -50,7 +50,7 @@ Everything shown on the site comes from one file, [`data/tools.json`](data/tools
 Two GitHub Actions workflows run the rest:
 
 - **Deploy** (`.github/workflows/deploy.yml`): builds and publishes the site on every push to `main`.
-- **Weekly check** (`.github/workflows/refresh.yml`): every Monday it checks every link, refreshes GitHub stars and last-activity dates, and flags archived projects, projects with no commits in 12 months, and license changes. It opens a pull request with the changes and a report. Nothing is merged automatically.
+- **Weekly check** (`.github/workflows/refresh.yml`): every Monday it checks every link, refreshes GitHub stars and last-activity dates, and flags archived projects, projects with no pushes in 12 months, and license changes. It opens a pull request with the changes and a report. Nothing is merged automatically.
 
 One-time setup for a fork: in **Settings > Pages**, choose **Deploy from a branch** and the `gh-pages` branch. In **Settings > Actions > General > Workflow permissions**, tick **Allow GitHub Actions to create and approve pull requests**.
 
@@ -60,6 +60,7 @@ One-time setup for a fork: in **Settings > Pages**, choose **Deploy from a branc
 {
   "id": "abaqus",                  // also the share link: /#abaqus
   "name": "Abaqus",                // the paid product, plain text
+  "also": ["Ansys Mechanical"],    // similar products that share this tile (optional)
   "vendor": "Dassault Systèmes",
   "aliases": ["abacus", "simulia"], // short names and misspellings, for search
   "category": "engineering",       // ids are in data/site.json
@@ -69,6 +70,7 @@ One-time setup for a fork: in **Settings > Pages**, choose **Deploy from a branc
       "name": "CalculiX",
       "url": "https://www.calculix.de/",          // project site
       "repo_url": "https://github.com/...",       // source code
+      "mirror_url": null,                         // official GitHub mirror, if the source lives elsewhere
       "description": "One plain sentence on what it does.",
       "license": "GPL-2.0-only",                  // SPDX id
       "license_source": "https://...",            // where the license was read
@@ -79,7 +81,7 @@ One-time setup for a fork: in **Settings > Pages**, choose **Deploy from a branc
       "status": "stable",                         // stable, beta or alpha
       "stars": 238, "last_updated": "2026-11-30", // refreshed by the weekly check
       "notes": "Caveats in one short sentence.",
-      "image": null                               // or { src, alt, credit, license, source_url }
+      "image": null                               // or { src, alt, credit, license, source_url }, only if the license allows it
     }
   ]
 }
@@ -102,6 +104,8 @@ The page is plain HTML, CSS and JavaScript with no framework, no tracking and no
 ## Legal
 
 OpenSwap is an independent, personal, non-commercial project. It is not affiliated with, sponsored or endorsed by any company or product named here, or by Kansas State University. All product names and trademarks belong to their owners and are used only to identify the products. Listed open-source projects are third-party; OpenSwap does not control them and is not responsible for their content, security or results. Information is provided as is, without warranty, and may be out of date. Many tools are early versions. For engineering analysis and design, users are responsible for verifying all results. To request a correction or removal, contact samsmith@ksu.edu or open a GitHub issue; requests are handled promptly.
+
+Disclosure: the author maintains two of the listed projects, Nodal and iCalPad. They follow the same rules and are not placed ahead of more established tools.
 
 The full notice is at https://hse95.github.io/openswap/legal/. The site's code and data are under the [MIT License](LICENSE).
 

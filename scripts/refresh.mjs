@@ -2,7 +2,7 @@
 // Weekly check. For every alternative in data/tools.json:
 //   - checks that its links still answer,
 //   - refreshes GitHub stars and last-activity date,
-//   - flags archived projects, projects with no commits in 12 months, and license changes.
+//   - flags archived projects, projects with no pushes in 12 months, and license changes.
 // It rewrites data/tools.json (stars and dates only) and writes refresh-report.md.
 // It never changes a license, a status or an order: a person reviews the pull request.
 import { readFile, writeFile } from 'node:fs/promises';
@@ -34,6 +34,7 @@ async function checkLink(url) {
       const r = await fetchT(url, { method: 'GET' });
       // 401/403/429 usually mean "bot blocked", not "gone"; only clear failures are reported.
       result = r.status === 404 || r.status === 410 || r.status >= 500 ? `HTTP ${r.status}` : 'ok';
+      r.body?.cancel().catch(() => {});
     } catch (e) {
       result = e.name === 'AbortError' ? 'timed out' : `failed (${e.cause?.code || e.message})`;
     }
@@ -76,15 +77,18 @@ for (const t of db.tools) {
       const res = await checkLink(url);
       if (res !== 'ok') flag(t, a, `${label} link ${url} ${res}`);
     }
-    const info = await repoInfo(a.repo_url);
+    // Projects hosted elsewhere can name their official GitHub mirror in mirror_url.
+    const info = await repoInfo(a.mirror_url || a.repo_url);
     if (!info) continue;
-    if (info.error) { flag(t, a, `${info.error} for ${a.repo_url}`); continue; }
+    if (info.error) { flag(t, a, `${info.error} for ${a.mirror_url || a.repo_url}`); continue; }
     if (Number.isInteger(info.stars)) a.stars = info.stars;
     if (info.pushed && (!a.last_updated || info.pushed > a.last_updated)) a.last_updated = info.pushed;
     if (info.archived) flag(t, a, 'repository is archived');
     if (info.moved) flag(t, a, `repository moved to ${info.moved}`);
-    if (info.pushed && new Date(info.pushed) < yearAgo) flag(t, a, `no commits since ${info.pushed}`);
-    if (info.spdx && info.spdx !== 'NOASSERTION' && !String(a.license).includes(info.spdx.replace(/-(only|or-later)$/, ''))) {
+    if (info.pushed && new Date(info.pushed) < yearAgo) flag(t, a, `no pushes since ${info.pushed}`);
+    const base = (x) => x.replace(/-(only|or-later)$/, '');
+    const listed = String(a.license).split(/\s+(?:OR|AND)\s+/).map(base);
+    if (!a.mirror_url && info.spdx && info.spdx !== 'NOASSERTION' && !listed.includes(base(info.spdx))) {
       flag(t, a, `GitHub reports license ${info.spdx}, the listing says ${a.license}. Check the project before changing anything.`);
     }
   }

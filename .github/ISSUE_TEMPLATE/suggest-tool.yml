@@ -1,7 +1,6 @@
 name: Suggest a tool
 description: Suggest an open-source alternative to a paid program, or a paid program that is missing.
 title: "Suggest: "
-labels: ["suggestion"]
 body:
   - type: markdown
     attributes:

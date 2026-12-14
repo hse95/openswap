@@ -9,7 +9,7 @@
 <meta name="theme-color" content="#0d1220">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="../fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
-<script>try{var t=localStorage.getItem('openswap-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('openswap-theme');if(t){document.documentElement.dataset.theme=t;if(t==='light')document.querySelector('meta[name=theme-color]').content='#f3f4f8'}}catch(e){}</script>
 <style>{{CSS}}</style>
 </head>
 <body>
@@ -31,7 +31,10 @@
     <p>Logos and screenshots of open-source projects are shown only where the project's license or media page permits it, with credit next to the image. Where that is unclear, a text monogram is used.</p>
 
     <h2>Engineering and professional use</h2>
-    <p>Nothing on this site is engineering, legal or professional advice. Open-source analysis and design tools, including the site author's own, can contain errors. It is the responsibility of the user to verify results against hand calculations, benchmarks or independently validated software before relying on them, and to meet the requirements of the applicable codes and of their employer or client.</p>
+    <p>Nothing on this site is engineering, legal or professional advice. Open-source analysis and design tools can contain errors. It is the responsibility of the user to verify results against hand calculations, benchmarks or independently validated software before relying on them, and to meet the requirements of the applicable codes and of their employer or client.</p>
+
+    <h2>Disclosure</h2>
+    <p>The site author maintains two of the listed projects, Nodal and iCalPad. They follow the same listing rules as every other entry and are not placed ahead of more established tools.</p>
 
     <h2>No warranty</h2>
     <p>The site and its data are provided "as is", without warranty of any kind, express or implied. The author is not liable for any loss or damage arising from use of this site or of any software it links to. The site's own code and data are released under the <a href="{{REPO}}/blob/main/LICENSE">MIT License</a>.</p>

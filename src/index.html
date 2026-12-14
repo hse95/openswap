@@ -4,10 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>OpenSwap: free, open-source alternatives to the software you already use</title>
-<meta name="description" content="Find the paid software you already use, such as Abaqus, Fusion 360, MATLAB, Photoshop or Premiere Pro, and see the free, open-source alternatives. {{TOOL_COUNT}} tools, {{ALT_COUNT}} alternatives.">
+<meta name="description" content="Find the paid software you already use, such as Abaqus, Fusion 360, MATLAB, Photoshop or Premiere Pro, and see the free, open-source alternatives. {{TOOL_COUNT}} programs, {{ALT_COUNT}} alternatives.">
 <link rel="canonical" href="{{URL}}">
 <meta property="og:type" content="website">
-<meta property="og:title" content="OpenSwap: the free, open-source version of the software you already use">
+<meta property="og:title" content="OpenSwap: free, open-source alternatives to the software you already use">
 <meta property="og:description" content="Find the tool you know. See what you can use instead, at no cost.">
 <meta property="og:url" content="{{URL}}">
 <meta property="og:image" content="{{URL}}assets/og.png">
@@ -17,7 +17,7 @@
 <meta name="theme-color" content="#0d1220">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
-<script>try{var t=localStorage.getItem('openswap-theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+<script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('openswap-theme');if(t){document.documentElement.dataset.theme=t;if(t==='light')document.querySelector('meta[name=theme-color]').content='#f3f4f8'}}catch(e){}</script>
 <style>{{CSS}}</style>
 </head>
 <body>
@@ -26,7 +26,7 @@
 
 <main>
   <section class="hero wrap">
-    <h1>The free, open-source version of the software you already use.</h1>
+    <h1>Free, open-source alternatives to the software you already use.</h1>
     <p class="lede">Find the tool you know. See what you can use instead, at no cost.</p>
     <form class="search" role="search" onsubmit="return false">
       <svg class="i" aria-hidden="true"><use href="#i-search"/></svg>
@@ -49,7 +49,7 @@
   </div>
 
   <div class="wrap" id="tools">
-    <p class="status" id="status" role="status" aria-live="polite">{{TOOL_COUNT}} familiar tools, {{ALT_COUNT}} free alternatives. Hover or tap a tool to see what you can use instead.</p>
+    <p class="status" id="status" role="status" aria-live="polite">{{TOOL_COUNT}} familiar programs, {{ALT_COUNT}} free alternatives. Hover or tap one to see what you can use instead.</p>
     {{GROUPS}}
     <div class="empty" id="empty" hidden>
       <h2>Nothing listed for <span id="empty-q"></span> yet</h2>
@@ -62,8 +62,8 @@
   <section class="wrap about" id="about">
     <div>
       <h2>Open-source software is being rebuilt quickly</h2>
-      <p>With AI coding tools, small teams and single developers now release open-source versions of large commercial programs: CAD, video editing, finite element analysis, office suites. They sit next to established projects that have been maintained for decades.</p>
-      <p>OpenSwap lists both in one place, organized by the <strong>paid software you already know</strong>. Each alternative links to its own project site, where you can open it in the browser or download it. Where several exist, the most established one is shown first.</p>
+      <p>With AI coding tools, small teams and single developers now release open-source alternatives to large commercial programs: CAD, video editing, finite element analysis, office suites. They sit next to established projects that have been maintained for decades.</p>
+      <p>OpenSwap lists both in one place, organized by the <strong>paid software you already know</strong>. Similar programs share one tile, so the same alternative is not repeated. Each alternative links to its own project site, where you can open it in the browser or download it. Where several exist, the most established one is shown first.</p>
       <p><strong>Check before you rely on a tool.</strong> Many of the newer projects are early versions and say so. A status label is shown for every alternative, and for engineering analysis and design the user is responsible for verifying results.</p>
       <p>Links, licenses and activity are re-checked every week. If something is missing or wrong, <a href="{{REPO}}/issues/new/choose" target="_blank" rel="noopener">open an issue on GitHub</a>.</p>
     </div>
@@ -77,7 +77,7 @@
         <li><span class="badge">Desktop</span><span>Download and install on your computer.</span></li>
         <li><span class="badge">MCP</span><span>AI agents such as Claude can operate it through the Model Context Protocol.</span></li>
         <li><span class="badge">Self-hosted</span><span>A web app that you, your organization or a provider runs on a server.</span></li>
-        <li><span class="badge">AI-built</span><span>The project's own pages or commit history show it was written largely with AI coding tools.</span></li>
+        <li><span class="badge">AI-built</span><span>The project's own pages or commit history show that AI coding tools wrote much of it.</span></li>
       </ul>
     </div>
   </section>
