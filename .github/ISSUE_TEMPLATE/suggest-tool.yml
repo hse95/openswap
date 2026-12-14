@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Thank you. A tool is listed only if it is open source (an OSI-approved license and public source code) and its claims can be checked on the project's own pages.
+        Thank you. A tool is listed only if it is open source (an OSI-approved license and public source code), fully free (no paid plan, tier, edition, cloud version, credits or paid download), and its claims can be checked on the project's own pages.
   - type: input
     id: proprietary
     attributes:
@@ -46,6 +46,8 @@ body:
     attributes:
       label: Anything that applies
       options:
+        - label: Fully free, with no paid plan, edition, cloud version or paid download (required)
+          required: true
         - label: Runs in the browser with nothing to install
         - label: The project documents its own MCP server (AI agents can operate it)
         - label: The project says it was written with AI coding tools

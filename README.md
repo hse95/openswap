@@ -2,7 +2,7 @@
 
 **Free, open-source alternatives to the software you already use.**
 
-Find the paid program you know (Abaqus, Fusion 360, MATLAB, Photoshop, Premiere Pro, and so on) and see the free, open-source alternatives, with a link to open or download each one.
+Find the paid program you know (Abaqus, Fusion 360, MATLAB, Photoshop, Premiere Pro, and so on) and see the free, open-source alternatives, with a link to open or download each one. Every listed tool is fully free: no paid plan of any kind.
 
 **Open it here: https://hse95.github.io/openswap/**
 
@@ -35,13 +35,14 @@ Many of the newer projects are early versions. Each alternative carries a status
 ### What gets listed
 
 1. The alternative is open source: an [OSI-approved license](https://opensource.org/licenses) and public source code. Source-available, "fair-code" and freeware projects are left out.
-2. Every claim comes from the project's own pages (site, README, LICENSE). Nothing is guessed.
-3. **MCP** is shown only when the project documents its own MCP server.
-4. **AI-built** is shown only when the project's own pages or commit history show that AI coding tools wrote much of it.
-5. If important features need a paid service, the entry says so.
-6. Alternatives are ordered by maturity, the most established first.
-7. Wording stays neutral: "free, open-source alternative to X". No claims of equal features or accuracy.
-8. Paid products are named in plain text only. Their logos, icons, screenshots and brand colors are not used. Images of open-source projects are used only where the license allows it, with credit.
+2. The alternative is **fully free**: no paid plan, tier, edition, cloud or hosted version, credits, paid add-ons or paid download from the project or its maker. Donations and sponsorships are fine.
+3. Every claim comes from the project's own pages (site, README, LICENSE). Nothing is guessed.
+4. **MCP** is shown only when the project documents its own MCP server.
+5. **AI-built** is shown only when the project's own pages or commit history show that AI coding tools wrote much of it.
+6. If a tool needs something you supply yourself (a server, or your own AI provider key), the entry says so.
+7. Alternatives are ordered by maturity, the most established first.
+8. Wording stays neutral: "free, open-source alternative to X". No claims of equal features or accuracy.
+9. Paid products are named in plain text only. Their logos, icons, screenshots and brand colors are not used. Images of open-source projects are used only where the license allows it, with credit.
 
 ## Keeping it up to date
 

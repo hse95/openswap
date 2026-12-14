@@ -65,29 +65,6 @@
           "image": null
         },
         {
-          "name": "code_aster",
-          "url": "https://code-aster.org/",
-          "repo_url": "https://gitlab.com/codeaster/src",
-          "description": "General-purpose finite element solver for structural mechanics, thermal analysis and dynamics, from EDF R&D.",
-          "license": "GPL-3.0",
-          "license_source": "https://gitlab.com/codeaster/src",
-          "platforms": [
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": null,
-          "last_updated": null,
-          "notes": "Built for Linux; commonly run through the salome_meca platform or container images.",
-          "mirror_url": null,
-          "image": null
-        },
-        {
           "name": "Elmer FEM",
           "url": "https://www.elmerfem.org",
           "repo_url": "https://github.com/ElmerCSC/elmerfem",
@@ -338,29 +315,6 @@
       "description": "Computational fluid dynamics",
       "alternatives": [
         {
-          "name": "OpenFOAM (Foundation)",
-          "url": "https://openfoam.org",
-          "repo_url": "https://github.com/OpenFOAM/OpenFOAM-dev",
-          "description": "CFD toolbox from the OpenFOAM Foundation, with solvers for turbulence, heat transfer and reacting flows.",
-          "license": "GPL-3.0-or-later",
-          "license_source": "https://github.com/OpenFOAM/OpenFOAM-dev",
-          "platforms": [
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": 2300,
-          "last_updated": "2026-12-13",
-          "notes": "Packaged for Ubuntu; runs on Windows through WSL and on macOS through an Ubuntu virtual machine.",
-          "mirror_url": null,
-          "image": null
-        },
-        {
           "name": "OpenFOAM (OpenCFD)",
           "url": "https://www.openfoam.com",
           "repo_url": "https://gitlab.com/openfoam/core/openfoam",
@@ -426,31 +380,6 @@
       "description": "CFD and simulation post-processing",
       "alternatives": [
         {
-          "name": "ParaView",
-          "url": "https://www.paraview.org",
-          "repo_url": "https://gitlab.kitware.com/paraview/paraview",
-          "description": "Data analysis and visualization application for large simulation datasets, from Kitware.",
-          "license": "BSD-3-Clause",
-          "license_source": "https://github.com/Kitware/ParaView",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": null,
-          "last_updated": "2026-12-14",
-          "notes": "The GitHub repository is a mirror; development happens on Kitware's GitLab.",
-          "mirror_url": "https://github.com/Kitware/ParaView",
-          "image": null
-        },
-        {
           "name": "VisIt",
           "url": "https://visit-dav.github.io/visit-website/",
           "repo_url": "https://github.com/visit-dav/visit",
@@ -473,6 +402,57 @@
           "last_updated": "2026-12-10",
           "notes": "",
           "mirror_url": null,
+          "image": null
+        },
+        {
+          "name": "Mayavi",
+          "url": "https://docs.enthought.com/mayavi/mayavi/",
+          "repo_url": "https://github.com/enthought/mayavi",
+          "mirror_url": null,
+          "description": "Visualizes 2D and 3D scalar, vector and tensor fields with contours, slices, glyphs and streamlines, by GUI or Python.",
+          "license": "BSD-3-Clause",
+          "license_source": "https://github.com/enthought/mayavi/blob/HEAD/LICENSE.txt",
+          "platforms": [
+            "windows",
+            "macos",
+            "linux"
+          ],
+          "web": false,
+          "launch_url": null,
+          "mcp": false,
+          "mcp_source": null,
+          "ai_built": false,
+          "ai_built_source": null,
+          "status": "stable",
+          "stars": null,
+          "last_updated": "2026-11-23",
+          "notes": "Installed through Python (pip or conda); the mayavi2 desktop app comes with it.",
+          "image": null
+        },
+        {
+          "name": "F3D",
+          "url": "https://f3d.app",
+          "repo_url": "https://github.com/f3d-app/f3d",
+          "mirror_url": null,
+          "description": "Fast 3D viewer that opens VTK, Exodus and CAD files and colours meshes by result fields, with animation playback.",
+          "license": "BSD-3-Clause",
+          "license_source": "https://github.com/f3d-app/f3d/blob/HEAD/LICENSE.md",
+          "platforms": [
+            "windows",
+            "macos",
+            "linux",
+            "web"
+          ],
+          "web": true,
+          "launch_url": "https://f3d.app/viewer",
+          "mcp": false,
+          "mcp_source": null,
+          "ai_built": false,
+          "ai_built_source": null,
+          "status": "stable",
+          "stars": null,
+          "last_updated": "2026-12-13",
+          "notes": "A viewer only: no slices, streamlines or other filters.",
           "image": null
         }
       ],
@@ -511,7 +491,7 @@
           "status": "stable",
           "stars": null,
           "last_updated": null,
-          "notes": "GPL with a linking exception; the authors sell a commercial license for closed-source redistribution.",
+          "notes": "Free for everyone under the GPL with a linking exception.",
           "mirror_url": null,
           "image": null
         },
@@ -643,6 +623,31 @@
           "image": null
         },
         {
+          "name": "handcalcs",
+          "url": "https://github.com/connorferster/handcalcs",
+          "repo_url": "https://github.com/connorferster/handcalcs",
+          "description": "Python library that renders calculation code as LaTeX showing the formula, substituted values and result.",
+          "license": "Apache-2.0",
+          "license_source": "https://github.com/connorferster/handcalcs",
+          "platforms": [
+            "windows",
+            "macos",
+            "linux"
+          ],
+          "web": false,
+          "launch_url": null,
+          "mcp": false,
+          "mcp_source": null,
+          "ai_built": false,
+          "ai_built_source": null,
+          "status": "stable",
+          "stars": 5800,
+          "last_updated": "2026-12-13",
+          "notes": "Runs inside Jupyter or Streamlit; it formats Python calculations and is not a worksheet application by itself.",
+          "mirror_url": null,
+          "image": null
+        },
+        {
           "name": "CalcpadCE",
           "url": "https://calcpad-ce.org/",
           "repo_url": "https://github.com/imartincei/CalcpadCE",
@@ -686,31 +691,6 @@
           "stars": 0,
           "last_updated": "2026-12-08",
           "notes": "New project; its README says it may contain errors and results should be verified. It does not open Mathcad files.",
-          "mirror_url": null,
-          "image": null
-        },
-        {
-          "name": "handcalcs",
-          "url": "https://github.com/connorferster/handcalcs",
-          "repo_url": "https://github.com/connorferster/handcalcs",
-          "description": "Python library that renders calculation code as LaTeX showing the formula, substituted values and result.",
-          "license": "Apache-2.0",
-          "license_source": "https://github.com/connorferster/handcalcs",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": 5800,
-          "last_updated": "2026-12-13",
-          "notes": "Runs inside Jupyter or Streamlit; it formats Python calculations and is not a worksheet application by itself.",
           "mirror_url": null,
           "image": null
         }
@@ -1051,31 +1031,6 @@
           "notes": "GNU publishes the source; Windows and macOS installers are maintained by volunteers.",
           "mirror_url": null,
           "image": null
-        },
-        {
-          "name": "jamovi",
-          "url": "https://www.jamovi.org",
-          "repo_url": "https://github.com/jamovi/jamovi",
-          "description": "Statistics program with a spreadsheet editor and point-and-click analyses that can show the matching R syntax.",
-          "license": "AGPL-3.0",
-          "license_source": "https://github.com/jamovi/jamovi",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": 808,
-          "last_updated": "2026-12-05",
-          "notes": "Some components are GPL-2.0-or-later; a hosted cloud version with a free guest plan also exists.",
-          "mirror_url": null,
-          "image": null
         }
       ],
       "also": []
@@ -1215,29 +1170,6 @@
           "notes": "Early version that changes fast. Its own disclaimer says geometry and analysis results must be checked by a qualified person.",
           "mirror_url": null,
           "image": null
-        },
-        {
-          "name": "Chili3D",
-          "url": "https://chili3d.com/",
-          "repo_url": "https://github.com/xiangechen/chili3d",
-          "description": "Browser-based 3D CAD with parametric feature lists, constrained 2D sketches and STEP/IGES exchange.",
-          "license": "AGPL-3.0",
-          "license_source": "https://github.com/xiangechen/chili3d/blob/main/LICENSE",
-          "platforms": [
-            "web"
-          ],
-          "web": true,
-          "launch_url": "https://chili3d.com/",
-          "mcp": true,
-          "mcp_source": "https://github.com/xiangechen/chili3d-mcp",
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "beta",
-          "stars": 5100,
-          "last_updated": "2026-11-21",
-          "notes": "Version 0.x; a paid Pro edition adds more direct-editing tools, and the built-in AI assistant needs your own API key.",
-          "mirror_url": null,
-          "image": null
         }
       ],
       "also": [
@@ -1279,31 +1211,6 @@
           "stars": 6500,
           "last_updated": "2026-12-13",
           "notes": "2D only; DWG reading and writing depend on how the build was configured.",
-          "mirror_url": null,
-          "image": null
-        },
-        {
-          "name": "QCAD",
-          "url": "https://www.qcad.org/",
-          "repo_url": "https://github.com/qcad/qcad",
-          "description": "2D CAD for DXF drafting with layers, blocks and a JavaScript scripting interface.",
-          "license": "GPL-3.0",
-          "license_source": "https://www.qcad.org/en/license/",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": 1900,
-          "last_updated": "2026-12-13",
-          "notes": "Only the Community Edition is open source (the trial download with the Professional add-on removed); DWG support is a paid proprietary add-on.",
           "mirror_url": null,
           "image": null
         },
@@ -1623,20 +1530,22 @@
       "name": "Substance 3D Painter",
       "vendor": "Adobe",
       "aliases": [
+        "adobe substance designer",
         "adobe substance painter",
         "substance",
+        "substance designer",
         "substance painter"
       ],
       "category": "cad",
-      "description": "3D texture painting",
+      "description": "3D texture painting and material authoring",
       "alternatives": [
         {
-          "name": "ArmorPaint",
-          "url": "https://armorpaint.org/",
-          "repo_url": "https://github.com/armory3d/armortools",
-          "description": "Application for painting PBR textures directly onto 3D models.",
-          "license": "Zlib",
-          "license_source": "https://github.com/armory3d/armortools/blob/main/license.md",
+          "name": "Material Maker",
+          "url": "https://www.materialmaker.org/",
+          "repo_url": "https://github.com/RodZill4/material-maker",
+          "description": "Node-graph tool for procedural PBR materials, with export for the Godot, Unity and Unreal engines.",
+          "license": "MIT",
+          "license_source": "https://github.com/RodZill4/material-maker/blob/master/LICENSE.md",
           "platforms": [
             "windows",
             "macos",
@@ -1649,9 +1558,9 @@
           "ai_built": false,
           "ai_built_source": null,
           "status": "stable",
-          "stars": 5544,
-          "last_updated": "2026-12-09",
-          "notes": "The source is free to build, but ready-made binaries are sold by the developer; the macOS build is for Apple silicon.",
+          "stars": 6000,
+          "last_updated": "2026-12-05",
+          "notes": "Its 3D painting feature is marked experimental by the author.",
           "mirror_url": null,
           "image": null
         },
@@ -1677,45 +1586,6 @@
           "stars": 894,
           "last_updated": "2026-12-13",
           "notes": "Site label \"In development\"; its roadmap says alpha and its docs advise keeping copies of important projects.",
-          "mirror_url": null,
-          "image": null
-        }
-      ],
-      "also": []
-    },
-    {
-      "id": "substance-designer",
-      "name": "Substance 3D Designer",
-      "vendor": "Adobe",
-      "aliases": [
-        "adobe substance designer",
-        "substance designer"
-      ],
-      "category": "cad",
-      "description": "Procedural material authoring",
-      "alternatives": [
-        {
-          "name": "Material Maker",
-          "url": "https://www.materialmaker.org/",
-          "repo_url": "https://github.com/RodZill4/material-maker",
-          "description": "Node-graph tool for procedural PBR materials, with export for the Godot, Unity and Unreal engines.",
-          "license": "MIT",
-          "license_source": "https://github.com/RodZill4/material-maker/blob/master/LICENSE.md",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": 6000,
-          "last_updated": "2026-12-05",
-          "notes": "Its 3D model painting feature is marked experimental by the author.",
           "mirror_url": null,
           "image": null
         },
@@ -1745,7 +1615,9 @@
           "image": null
         }
       ],
-      "also": []
+      "also": [
+        "Substance 3D Designer"
+      ]
     },
     {
       "id": "unity",
@@ -1830,26 +1702,28 @@
       "description": "Beginner 3D CAD in the browser",
       "alternatives": [
         {
-          "name": "CADAM",
-          "url": "https://adam.new/cadam",
-          "repo_url": "https://github.com/Adam-CAD/CADAM",
-          "description": "Web app that turns a text or image prompt into a parametric OpenSCAD model; exports STL, SCAD or DXF.",
-          "license": "GPL-3.0-only",
-          "license_source": "https://github.com/Adam-CAD/CADAM/blob/master/LICENSE",
+          "name": "OpenSCAD",
+          "url": "https://openscad.org",
+          "repo_url": "https://github.com/openscad/openscad",
+          "mirror_url": null,
+          "description": "Script-based 3D modeller: describe solids in a short code language and export STL files for 3D printing.",
+          "license": "GPL-2.0-or-later",
+          "license_source": "https://github.com/openscad/openscad/blob/HEAD/COPYING",
           "platforms": [
-            "web"
+            "windows",
+            "macos",
+            "linux"
           ],
-          "web": true,
-          "launch_url": "https://adam.new/cadam",
+          "web": false,
+          "launch_url": null,
           "mcp": false,
           "mcp_source": null,
-          "ai_built": true,
-          "ai_built_source": "https://github.com/Adam-CAD/CADAM/commits/master",
-          "status": "beta",
+          "ai_built": false,
+          "ai_built_source": null,
+          "status": "stable",
           "stars": null,
-          "last_updated": "2026-11-26",
-          "notes": "No maturity label (v0.3.0) and no named closed product. The hosted app is run by Adam, the company behind it; self-hosting needs Supabase and your own AI model API keys.",
-          "mirror_url": null,
+          "last_updated": "2026-12-12",
+          "notes": "You model by writing code, not by dragging shapes; the last tagged release is 2021.01, with newer development snapshots offered on the downloads page.",
           "image": null
         }
       ],
@@ -1890,29 +1764,6 @@
           "last_updated": "2026-12-12",
           "notes": "A general 3D suite rather than an architectural sketching tool. The MCP server is a separate Blender Lab add-on.",
           "mirror_url": "https://github.com/blender/blender",
-          "image": null
-        },
-        {
-          "name": "Pascal Editor",
-          "url": "https://editor.pascal.app",
-          "repo_url": "https://github.com/pascalorg/editor",
-          "description": "Browser editor for 3D building models: sites, levels, walls, slabs, roofs, rooms and furniture.",
-          "license": "MIT",
-          "license_source": "https://github.com/pascalorg/editor/blob/main/LICENSE",
-          "platforms": [
-            "web"
-          ],
-          "web": true,
-          "launch_url": "https://editor.pascal.app",
-          "mcp": true,
-          "mcp_source": "https://github.com/pascalorg/editor#connect-an-ai-agent-mcp",
-          "ai_built": true,
-          "ai_built_source": "https://github.com/pascalorg/editor/commits/main",
-          "status": "stable",
-          "stars": null,
-          "last_updated": "2026-12-13",
-          "notes": "The project names no closed product itself. Some hosted operations consume Pascal credits; running it locally with the CLI needs no account.",
-          "mirror_url": null,
           "image": null
         }
       ],
@@ -2190,7 +2041,7 @@
           "status": "stable",
           "stars": 932,
           "last_updated": "2026-12-12",
-          "notes": "New project (first release November 2026); needs macOS 14+ on Apple silicon; AI editing uses your own Claude or ChatGPT plan or a local model.",
+          "notes": "New project (first release November 2026); needs macOS 14 or later on Apple silicon. Optional AI editing uses your own AI provider account or a local model.",
           "mirror_url": null,
           "image": null
         },
@@ -2237,31 +2088,6 @@
       "description": "Motion graphics and compositing",
       "alternatives": [
         {
-          "name": "Natron",
-          "url": "https://natrongithub.github.io/",
-          "repo_url": "https://github.com/NatronGitHub/Natron",
-          "description": "Node-graph video compositor with rotoscoping, tracking and OpenFX plug-in support.",
-          "license": "GPL-2.0-or-later",
-          "license_source": "https://github.com/NatronGitHub/Natron",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "beta",
-          "stars": 5600,
-          "last_updated": "2026-12-13",
-          "notes": "Latest stable release (2.5.0) is from November 2022; 2.6 is in testing and the README says the project is looking for maintainers.",
-          "mirror_url": null,
-          "image": null
-        },
-        {
           "name": "Friction",
           "url": "https://friction.graphics/",
           "repo_url": "https://github.com/friction2d/friction",
@@ -2283,6 +2109,31 @@
           "stars": 1900,
           "last_updated": "2026-11-13",
           "notes": "",
+          "mirror_url": null,
+          "image": null
+        },
+        {
+          "name": "Natron",
+          "url": "https://natrongithub.github.io/",
+          "repo_url": "https://github.com/NatronGitHub/Natron",
+          "description": "Node-graph video compositor with rotoscoping, tracking and OpenFX plug-in support.",
+          "license": "GPL-2.0-or-later",
+          "license_source": "https://github.com/NatronGitHub/Natron",
+          "platforms": [
+            "windows",
+            "macos",
+            "linux"
+          ],
+          "web": false,
+          "launch_url": null,
+          "mcp": false,
+          "mcp_source": null,
+          "ai_built": false,
+          "ai_built_source": null,
+          "status": "beta",
+          "stars": 5600,
+          "last_updated": "2026-12-13",
+          "notes": "Latest stable release (2.5.0) is from November 2022; 2.6 is in testing and the README says the project is looking for maintainers.",
           "mirror_url": null,
           "image": null
         },
@@ -2474,31 +2325,6 @@
           "image": null
         },
         {
-          "name": "Cap",
-          "url": "https://cap.so/",
-          "repo_url": "https://github.com/CapSoftware/Cap",
-          "description": "Screen, camera and microphone recorder with a local editor for zooms, backgrounds, trims and captions.",
-          "license": "AGPL-3.0",
-          "license_source": "https://github.com/CapSoftware/Cap/blob/main/LICENSE",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": 26304,
-          "last_updated": "2026-12-13",
-          "notes": "Hosted share links run on Cap's cloud, which has paid plans; self-hosting and custom S3 storage are supported; some camera and capture crates are MIT.",
-          "mirror_url": null,
-          "image": null
-        },
-        {
           "name": "OpenScreen",
           "url": "https://getopenscreen.com",
           "repo_url": "https://github.com/getopenscreen/openscreen",
@@ -2542,31 +2368,6 @@
       "description": "Audio recording and editing",
       "alternatives": [
         {
-          "name": "Audacity",
-          "url": "https://www.audacityteam.org/",
-          "repo_url": "https://github.com/audacity/audacity",
-          "description": "Multi-track audio recorder and editor with effects, analysis tools and plug-in support.",
-          "license": "GPL-3.0-or-later",
-          "license_source": "https://github.com/audacity/audacity/blob/master/LICENSE.txt",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": 19318,
-          "last_updated": "2026-12-11",
-          "notes": "Audacity 4 (September 2026) has a rebuilt interface; the team says some earlier features return in 4.1.",
-          "mirror_url": null,
-          "image": null
-        },
-        {
           "name": "Tenacity",
           "url": "https://tenacityaudio.org/",
           "repo_url": "https://codeberg.org/tenacityteam/tenacity",
@@ -2590,6 +2391,29 @@
           "notes": "",
           "mirror_url": null,
           "image": null
+        },
+        {
+          "name": "Kwave",
+          "url": "https://kwave.sourceforge.net",
+          "repo_url": "https://invent.kde.org/multimedia/kwave",
+          "mirror_url": "https://github.com/KDE/kwave",
+          "description": "Sound editor for recording, cutting and editing audio files, with effects and up to 32-bit sample support.",
+          "license": "GPL-2.0-or-later",
+          "license_source": "https://github.com/KDE/kwave/blob/HEAD/LICENSES",
+          "platforms": [
+            "linux"
+          ],
+          "web": false,
+          "launch_url": null,
+          "mcp": false,
+          "mcp_source": null,
+          "ai_built": false,
+          "ai_built_source": null,
+          "status": "stable",
+          "stars": null,
+          "last_updated": "2026-12-13",
+          "notes": "Linux only.",
+          "image": null
         }
       ],
       "also": []
@@ -2612,15 +2436,14 @@
       "description": "Audio recording and mixing",
       "alternatives": [
         {
-          "name": "Ardour",
-          "url": "https://ardour.org/",
-          "repo_url": "https://github.com/Ardour/ardour",
-          "description": "Digital audio workstation for multi-track recording, editing, mixing and MIDI.",
-          "license": "GPL-2.0",
-          "license_source": "https://ardour.org/faq.html",
+          "name": "Qtractor",
+          "url": "https://qtractor.org",
+          "repo_url": "https://github.com/rncbc/qtractor",
+          "mirror_url": null,
+          "description": "Multitrack audio and MIDI recorder and sequencer with mixer, effect plugins, automation and loop recording.",
+          "license": "GPL-2.0-or-later",
+          "license_source": "https://github.com/rncbc/qtractor/blob/HEAD/LICENSE",
           "platforms": [
-            "windows",
-            "macos",
             "linux"
           ],
           "web": false,
@@ -2630,10 +2453,32 @@
           "ai_built": false,
           "ai_built_source": null,
           "status": "stable",
-          "stars": 5411,
-          "last_updated": "2026-12-14",
-          "notes": "Ready-to-run builds from ardour.org ask for a payment or subscription; the source code is free and Linux distributions package it. Repo link is the official GitHub mirror.",
+          "stars": null,
+          "last_updated": "2026-12-12",
+          "notes": "Linux only; uses the JACK audio system.",
+          "image": null
+        },
+        {
+          "name": "MusE",
+          "url": "https://muse-sequencer.github.io",
+          "repo_url": "https://github.com/muse-sequencer/muse",
           "mirror_url": null,
+          "description": "Audio and MIDI sequencer for recording, editing and mixing multitrack projects, with plugin and score editor support.",
+          "license": "GPL-2.0-or-later",
+          "license_source": "https://github.com/muse-sequencer/muse/blob/HEAD/src/COPYING",
+          "platforms": [
+            "linux"
+          ],
+          "web": false,
+          "launch_url": null,
+          "mcp": false,
+          "mcp_source": null,
+          "ai_built": false,
+          "ai_built_source": null,
+          "status": "stable",
+          "stars": null,
+          "last_updated": "2026-12-13",
+          "notes": "Linux only. The last packaged release (4.2.1) is from 2023; development continues on GitHub.",
           "image": null
         },
         {
@@ -2684,6 +2529,31 @@
       "description": "Music production",
       "alternatives": [
         {
+          "name": "Helio",
+          "url": "https://helio.fm",
+          "repo_url": "https://github.com/helio-fm/helio-workstation",
+          "mirror_url": null,
+          "description": "Music sequencer with piano roll and pattern views for sketching songs, with microtonal scales and plugin instruments.",
+          "license": "GPL-3.0-only",
+          "license_source": "https://github.com/helio-fm/helio-workstation/blob/HEAD/LICENSE",
+          "platforms": [
+            "windows",
+            "macos",
+            "linux"
+          ],
+          "web": false,
+          "launch_url": null,
+          "mcp": false,
+          "mcp_source": null,
+          "ai_built": false,
+          "ai_built_source": null,
+          "status": "stable",
+          "stars": null,
+          "last_updated": "2026-11-18",
+          "notes": "Made for composing and sketching ideas; it does not record audio.",
+          "image": null
+        },
+        {
           "name": "LMMS",
           "url": "https://lmms.io/",
           "repo_url": "https://github.com/LMMS/lmms",
@@ -2705,31 +2575,6 @@
           "stars": 10759,
           "last_updated": "2026-12-13",
           "notes": "Latest stable release is 1.2.2 from 2020; 1.3.0-alpha.2 came out in September 2026.",
-          "mirror_url": null,
-          "image": null
-        },
-        {
-          "name": "Ardour",
-          "url": "https://ardour.org/",
-          "repo_url": "https://github.com/Ardour/ardour",
-          "description": "Digital audio workstation for recording, mixing and MIDI, with a cue page for launching clips.",
-          "license": "GPL-2.0",
-          "license_source": "https://ardour.org/faq.html",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": 5411,
-          "last_updated": "2026-12-14",
-          "notes": "Ready-to-run builds from ardour.org ask for a payment or subscription; the source code is free and Linux distributions package it. Repo link is the official GitHub mirror.",
           "mirror_url": null,
           "image": null
         }
@@ -3090,52 +2935,51 @@
       "description": "Interface design and prototyping",
       "alternatives": [
         {
-          "name": "Penpot",
-          "url": "https://penpot.app/",
-          "repo_url": "https://github.com/penpot/penpot",
-          "description": "Web-based design and prototyping tool for teams, with components, design tokens and code inspection.",
-          "license": "MPL-2.0",
-          "license_source": "https://github.com/penpot/penpot",
-          "platforms": [
-            "web"
-          ],
-          "web": true,
-          "launch_url": "https://design.penpot.app",
-          "mcp": true,
-          "mcp_source": "https://help.penpot.app/mcp/",
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": 62300,
-          "last_updated": "2026-12-13",
-          "notes": "The hosted app needs an account; it can also be self-hosted, and a paid Enterprise plan adds SSO and admin features.",
+          "name": "Pencil Project",
+          "url": "https://pencil.evolus.vn",
+          "repo_url": "https://github.com/evolus/pencil",
           "mirror_url": null,
-          "image": null
-        },
-        {
-          "name": "OpenPencil",
-          "url": "https://openpencil.dev",
-          "repo_url": "https://github.com/open-pencil/open-pencil",
-          "description": "Design editor that opens and saves .fig files, with a CLI, live collaboration and a built-in AI chat.",
-          "license": "MIT",
-          "license_source": "https://github.com/open-pencil/open-pencil/blob/master/LICENSE",
+          "description": "Desktop tool for wireframes, UI mockups and click-through prototypes built from stencil libraries.",
+          "license": "GPL-2.0-only",
+          "license_source": "https://github.com/evolus/pencil/blob/HEAD/LICENSE.md",
           "platforms": [
             "windows",
             "macos",
-            "linux",
+            "linux"
+          ],
+          "web": false,
+          "launch_url": null,
+          "mcp": true,
+          "mcp_source": "https://github.com/evolus/pencil#design-with-ai",
+          "ai_built": false,
+          "ai_built_source": null,
+          "status": "stable",
+          "stars": null,
+          "last_updated": "2026-12-07",
+          "notes": "No real-time collaboration. Not related to the paid pencil.dev product.",
+          "image": null
+        },
+        {
+          "name": "Quant-UX",
+          "url": "https://quant-ux.com",
+          "repo_url": "https://github.com/KlausSchaefers/quant-ux",
+          "mirror_url": null,
+          "description": "Browser tool to design clickable app prototypes, run user tests on them and view heatmaps of the results.",
+          "license": "GPL-3.0-only",
+          "license_source": "https://github.com/KlausSchaefers/quant-ux/blob/HEAD/LICENSE",
+          "platforms": [
             "web"
           ],
           "web": true,
-          "launch_url": "https://cloud.openpencil.dev/demo",
-          "mcp": true,
-          "mcp_source": "https://openpencil.dev/developers/mcp-server",
+          "launch_url": "https://quant-ux.com",
+          "mcp": false,
+          "mcp_source": null,
           "ai_built": false,
           "ai_built_source": null,
-          "status": "beta",
+          "status": "stable",
           "stars": null,
-          "last_updated": "2026-12-14",
-          "notes": "Pre-1.0 (v0.18.0) with no maturity label; Figma compatibility gaps are listed on its roadmap. The AI chat needs your own API key; a hosted cloud is optional.",
-          "mirror_url": null,
+          "last_updated": "2026-11-03",
+          "notes": "Self-hosting needs both this front end and the separate qux-java backend.",
           "image": null
         },
         {
@@ -3318,31 +3162,6 @@
           "image": null
         },
         {
-          "name": "ONLYOFFICE Desktop Editors",
-          "url": "https://www.onlyoffice.com/desktop",
-          "repo_url": "https://github.com/ONLYOFFICE/DesktopEditors",
-          "description": "Desktop office suite with editors for text documents, spreadsheets, presentations and PDFs.",
-          "license": "AGPL-3.0-only",
-          "license_source": "https://github.com/ONLYOFFICE/DesktopEditors/blob/master/LICENSE",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": null,
-          "last_updated": "2026-11-13",
-          "notes": "AGPL-3.0 with extra attribution and trademark terms added in the LICENSE file; the server editions for teams are partly commercial.",
-          "mirror_url": null,
-          "image": null
-        },
-        {
           "name": "WordCraft",
           "url": "https://getartcraft.com/apps/wordcraft",
           "repo_url": "https://github.com/storytold/wordcraft",
@@ -3439,12 +3258,59 @@
       "description": "Email and calendar client",
       "alternatives": [
         {
-          "name": "Thunderbird",
-          "url": "https://www.thunderbird.net/",
-          "repo_url": "https://github.com/thunderbird/thunderbird-desktop",
-          "description": "Desktop app for email, calendars and contacts.",
+          "name": "Evolution",
+          "url": "https://gitlab.gnome.org/GNOME/evolution/-/wikis/home",
+          "repo_url": "https://gitlab.gnome.org/GNOME/evolution",
+          "mirror_url": "https://github.com/GNOME/evolution",
+          "description": "GNOME mail, calendar, contacts and tasks app with Exchange (EWS), Microsoft 365, IMAP and CalDAV account support.",
+          "license": "LGPL-2.0-only OR LGPL-3.0-only",
+          "license_source": "https://github.com/GNOME/evolution/blob/HEAD/COPYING",
+          "platforms": [
+            "linux"
+          ],
+          "web": false,
+          "launch_url": null,
+          "mcp": false,
+          "mcp_source": null,
+          "ai_built": false,
+          "ai_built_source": null,
+          "status": "stable",
+          "stars": null,
+          "last_updated": "2026-12-12",
+          "notes": "Linux only; easiest to install from Flathub or your distribution.",
+          "image": null
+        },
+        {
+          "name": "KMail (Kontact)",
+          "url": "https://apps.kde.org/kmail2/",
+          "repo_url": "https://invent.kde.org/pim/kmail",
+          "mirror_url": "https://github.com/KDE/kmail",
+          "description": "KDE email client that works inside the Kontact suite with calendar, contacts and to-dos.",
+          "license": "GPL-2.0-or-later",
+          "license_source": "https://github.com/KDE/kmail/tree/HEAD/LICENSES",
+          "platforms": [
+            "linux"
+          ],
+          "web": false,
+          "launch_url": null,
+          "mcp": false,
+          "mcp_source": null,
+          "ai_built": false,
+          "ai_built_source": null,
+          "status": "stable",
+          "stars": null,
+          "last_updated": "2026-12-14",
+          "notes": "Linux only in practice; works best on a KDE Plasma desktop.",
+          "image": null
+        },
+        {
+          "name": "Betterbird",
+          "url": "https://www.betterbird.eu",
+          "repo_url": "https://github.com/Betterbird/thunderbird-patches",
+          "mirror_url": null,
+          "description": "Desktop email, calendar and contacts app built on Thunderbird, with extra features and faster bug fixes.",
           "license": "MPL-2.0",
-          "license_source": "https://www.thunderbird.net/en-US/about/",
+          "license_source": "https://github.com/Betterbird/thunderbird-patches/blob/HEAD/LICENSE",
           "platforms": [
             "windows",
             "macos",
@@ -3459,33 +3325,7 @@
           "status": "stable",
           "stars": null,
           "last_updated": "2026-12-13",
-          "notes": "A separate Thunderbird app exists for Android.",
-          "mirror_url": null,
-          "image": null
-        },
-        {
-          "name": "MailCraft",
-          "url": "https://mailcraft.work",
-          "repo_url": "https://github.com/UCSLabs/mailcraft",
-          "description": "Mail, calendar, contacts and tasks client for Microsoft 365, Outlook.com and IMAP; imports .pst files.",
-          "license": "MIT OR Apache-2.0",
-          "license_source": "https://github.com/UCSLabs/mailcraft/blob/main/LICENSE-MIT",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": true,
-          "mcp_source": "https://github.com/UCSLabs/mailcraft/blob/main/docs/mcp.md",
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "beta",
-          "stars": null,
-          "last_updated": "2026-12-14",
-          "notes": "Public beta; its roadmap estimates about 25% readiness for real work. A community Craft app, not made by ArtCraft. A WebAssembly build exists for self-hosting.",
-          "mirror_url": null,
+          "notes": "Source is published as patches on top of Thunderbird; the app asks for a donation once a year.",
           "image": null
         }
       ],
@@ -3506,15 +3346,14 @@
       "description": "Project scheduling and Gantt charts",
       "alternatives": [
         {
-          "name": "GanttProject",
-          "url": "https://www.ganttproject.biz/",
-          "repo_url": "https://github.com/bardsoftware/ganttproject",
-          "description": "Desktop project scheduler with Gantt and resource load charts; reads Microsoft Project files.",
-          "license": "GPL-3.0-or-later",
-          "license_source": "https://github.com/bardsoftware/ganttproject/blob/master/README.md",
+          "name": "Calligra Plan",
+          "url": "https://apps.kde.org/calligraplan/",
+          "repo_url": "https://invent.kde.org/office/calligraplan",
+          "mirror_url": "https://github.com/KDE/calligraplan",
+          "description": "Desktop project planner with Gantt charts, resource views, task dependencies, scheduling and cost tracking.",
+          "license": "GPL-2.0-or-later",
+          "license_source": "https://github.com/KDE/calligraplan/tree/HEAD/LICENSES",
           "platforms": [
-            "windows",
-            "macos",
             "linux"
           ],
           "web": false,
@@ -3526,21 +3365,19 @@
           "status": "stable",
           "stars": null,
           "last_updated": "2026-12-13",
-          "notes": "The optional GanttProject Cloud collaboration service is commercial.",
-          "mirror_url": null,
+          "notes": "Official packages are for Linux; version 4.0 (Jan 2026) moved it to Qt 6.",
           "image": null
         },
         {
-          "name": "ProjectLibre",
-          "url": "https://www.projectlibre.com/",
-          "repo_url": "https://sourceforge.net/projects/projectlibre/",
-          "description": "Desktop project management app with Gantt charts and network diagrams; opens Microsoft Project files.",
-          "license": "CPAL-1.0",
-          "license_source": "https://sourceforge.net/projects/projectlibre/",
+          "name": "Redmine",
+          "url": "https://www.redmine.org",
+          "repo_url": "https://svn.redmine.org/redmine",
+          "mirror_url": "https://github.com/redmine/redmine",
+          "description": "Web-based project tracker with issues, Gantt chart, calendar, time tracking, wiki and multiple projects.",
+          "license": "GPL-2.0-or-later",
+          "license_source": "https://github.com/redmine/redmine/blob/HEAD/LICENSE.txt",
           "platforms": [
-            "windows",
-            "macos",
-            "linux"
+            "web"
           ],
           "web": false,
           "launch_url": null,
@@ -3550,32 +3387,8 @@
           "ai_built_source": null,
           "status": "stable",
           "stars": null,
-          "last_updated": null,
-          "notes": "Only the desktop app is open source; ProjectLibre Cloud is a separate subscription product.",
-          "mirror_url": null,
-          "image": null
-        },
-        {
-          "name": "OpenProject",
-          "url": "https://www.openproject.org/",
-          "repo_url": "https://github.com/opf/openproject",
-          "description": "Web-based project management for tasks, bugs, agile workflows and roadmaps; can be self-hosted.",
-          "license": "GPL-3.0-only",
-          "license_source": "https://github.com/opf/openproject/blob/dev/COPYRIGHT",
-          "platforms": [
-            "web"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": true,
-          "mcp_source": "https://github.com/opf/openproject/blob/dev/docs/system-admin-guide/ai/mcp-server/README.md",
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": null,
-          "last_updated": "2026-12-14",
-          "notes": "The Community edition is free to self-host; hosting and Enterprise add-ons are paid.",
-          "mirror_url": null,
+          "last_updated": "2026-12-13",
+          "notes": "Needs a server that you run yourself.",
           "image": null
         }
       ],
@@ -3600,31 +3413,6 @@
       "category": "office",
       "description": "Notes and personal knowledge base",
       "alternatives": [
-        {
-          "name": "Joplin",
-          "url": "https://joplinapp.org/",
-          "repo_url": "https://github.com/laurent22/joplin",
-          "description": "Offline-first note-taking app with Markdown notes, notebooks, search and optional encrypted sync.",
-          "license": "AGPL-3.0-or-later",
-          "license_source": "https://github.com/laurent22/joplin/blob/dev/LICENSE",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": true,
-          "mcp_source": "https://github.com/laurent22/joplin/blob/dev/readme/apps/ai_mcp.md",
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": null,
-          "last_updated": "2026-12-13",
-          "notes": "Sync works through services such as Nextcloud, Dropbox or OneDrive; Joplin Cloud is paid and Joplin Server has its own non-open licence.",
-          "mirror_url": null,
-          "image": null
-        },
         {
           "name": "Trilium Notes",
           "url": "https://triliumnotes.org/",
@@ -3651,29 +3439,53 @@
           "image": null
         },
         {
-          "name": "Logseq",
-          "url": "https://logseq.com/",
-          "repo_url": "https://github.com/logseq/logseq",
-          "description": "Knowledge management app for linked notes that keeps your data under your own control.",
-          "license": "AGPL-3.0-only",
-          "license_source": "https://github.com/logseq/logseq/blob/master/LICENSE.md",
+          "name": "Zim",
+          "url": "https://zim-wiki.org",
+          "repo_url": "https://github.com/zim-desktop-wiki/zim-desktop-wiki",
+          "mirror_url": null,
+          "description": "Desktop wiki for notes, journals and task lists; each page is a plain text file with links and attachments.",
+          "license": "GPL-2.0-or-later",
+          "license_source": "https://github.com/zim-desktop-wiki/zim-desktop-wiki/blob/HEAD/LICENSE",
           "platforms": [
             "windows",
             "macos",
-            "linux",
-            "web"
+            "linux"
           ],
-          "web": true,
-          "launch_url": "https://app.logseq.com/",
-          "mcp": true,
-          "mcp_source": "https://github.com/logseq/docs/blob/master/db-version.md#mcp-server",
+          "web": false,
+          "launch_url": null,
+          "mcp": false,
+          "mcp_source": null,
           "ai_built": false,
           "ai_built_source": null,
-          "status": "beta",
+          "status": "stable",
           "stars": null,
-          "last_updated": "2026-12-13",
-          "notes": "README says the database version is in beta and its sync in alpha, that data loss is possible, and recommends backups.",
+          "last_updated": "2026-10-24",
+          "notes": "Desktop only, no built-in sync; on macOS install through Homebrew or MacPorts.",
+          "image": null
+        },
+        {
+          "name": "QOwnNotes",
+          "url": "https://www.qownnotes.org",
+          "repo_url": "https://github.com/pbek/QOwnNotes",
           "mirror_url": null,
+          "description": "Markdown notes kept as plain text files, with tags, to-dos, encryption and optional Nextcloud sync.",
+          "license": "GPL-2.0-only",
+          "license_source": "https://github.com/pbek/QOwnNotes/blob/HEAD/LICENSE",
+          "platforms": [
+            "windows",
+            "macos",
+            "linux"
+          ],
+          "web": false,
+          "launch_url": null,
+          "mcp": true,
+          "mcp_source": "https://www.qownnotes.org/getting-started/overview.html",
+          "ai_built": false,
+          "ai_built_source": null,
+          "status": "stable",
+          "stars": null,
+          "last_updated": "2026-12-12",
+          "notes": "Syncs through a folder service or Nextcloud/ownCloud that you set up yourself.",
           "image": null
         }
       ],
@@ -3694,13 +3506,38 @@
       "description": "Docs, wikis and databases workspace",
       "alternatives": [
         {
-          "name": "AppFlowy",
-          "url": "https://www.appflowy.com",
-          "repo_url": "https://github.com/AppFlowy-IO/AppFlowy",
-          "description": "Workspace app for documents, wikis, kanban boards and databases that keeps data under your control.",
-          "license": "AGPL-3.0-only",
-          "license_source": "https://github.com/AppFlowy-IO/AppFlowy/blob/main/LICENSE",
+          "name": "BookStack",
+          "url": "https://www.bookstackapp.com",
+          "repo_url": "https://codeberg.org/bookstack/bookstack",
+          "mirror_url": "https://github.com/BookStackApp/BookStack",
+          "description": "Self-hosted wiki that organises pages into shelves, books and chapters, with a WYSIWYG or Markdown editor.",
+          "license": "MIT",
+          "license_source": "https://github.com/BookStackApp/BookStack/blob/HEAD/LICENSE",
           "platforms": [
+            "web"
+          ],
+          "web": false,
+          "launch_url": null,
+          "mcp": false,
+          "mcp_source": null,
+          "ai_built": false,
+          "ai_built_source": null,
+          "status": "stable",
+          "stars": null,
+          "last_updated": "2026-12-10",
+          "notes": "Needs a server that you run yourself.",
+          "image": null
+        },
+        {
+          "name": "TiddlyWiki",
+          "url": "https://tiddlywiki.com",
+          "repo_url": "https://github.com/TiddlyWiki/TiddlyWiki5",
+          "mirror_url": null,
+          "description": "Personal wiki and notebook stored in one HTML file, with links, tags, filters and many plugins.",
+          "license": "BSD-3-Clause",
+          "license_source": "https://github.com/TiddlyWiki/TiddlyWiki5/blob/HEAD/license",
+          "platforms": [
+            "web",
             "windows",
             "macos",
             "linux"
@@ -3713,35 +3550,8 @@
           "ai_built_source": null,
           "status": "stable",
           "stars": null,
-          "last_updated": "2026-10-28",
-          "notes": "Sync and team features need AppFlowy Cloud, either the project's hosted service or a self-hosted server.",
-          "mirror_url": null,
-          "image": null
-        },
-        {
-          "name": "AFFiNE",
-          "url": "https://affine.pro",
-          "repo_url": "https://github.com/toeverything/AFFiNE",
-          "description": "Local-first workspace for docs, wikis and knowledge bases, with optional real-time sync.",
-          "license": "MIT",
-          "license_source": "https://github.com/toeverything/AFFiNE/blob/canary/LICENSE",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux",
-            "web"
-          ],
-          "web": true,
-          "launch_url": "https://app.affine.pro",
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": null,
           "last_updated": "2026-12-13",
-          "notes": "Client code is MIT; the server and native packages have a separate licence file (MPL-2.0 for Community Edition parts); AFFiNE Cloud plans are paid.",
-          "mirror_url": null,
+          "notes": "Runs in any browser from a single file; saving needs a download, a saver add-on or its Node.js server.",
           "image": null
         }
       ],
@@ -3763,31 +3573,6 @@
       "category": "office",
       "description": "Reference manager",
       "alternatives": [
-        {
-          "name": "Zotero",
-          "url": "https://www.zotero.org/",
-          "repo_url": "https://github.com/zotero/zotero",
-          "description": "Reference manager for collecting, organising, annotating and citing research sources.",
-          "license": "AGPL-3.0-or-later",
-          "license_source": "https://github.com/zotero/zotero/blob/main/COPYING",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": null,
-          "last_updated": "2026-12-13",
-          "notes": "Sync is optional and uses a Zotero account; larger cloud file storage is a paid upgrade. iOS and Android apps also exist.",
-          "mirror_url": null,
-          "image": null
-        },
         {
           "name": "JabRef",
           "url": "https://www.jabref.org/",
@@ -3812,6 +3597,29 @@
           "notes": "",
           "mirror_url": null,
           "image": null
+        },
+        {
+          "name": "KBibTeX",
+          "url": "https://apps.kde.org/kbibtex/",
+          "repo_url": "https://invent.kde.org/office/kbibtex",
+          "mirror_url": "https://github.com/KDE/kbibtex",
+          "description": "Reference manager for BibTeX libraries: online search, duplicate merging, PDF links and export to many formats.",
+          "license": "GPL-2.0-or-later",
+          "license_source": "https://github.com/KDE/kbibtex/blob/HEAD/README.md",
+          "platforms": [
+            "linux"
+          ],
+          "web": false,
+          "launch_url": null,
+          "mcp": false,
+          "mcp_source": null,
+          "ai_built": false,
+          "ai_built_source": null,
+          "status": "stable",
+          "stars": null,
+          "last_updated": "2026-12-06",
+          "notes": "Linux only; last tagged release is 0.10.0 (2023), with ongoing development commits since.",
+          "image": null
         }
       ],
       "also": [
@@ -3830,31 +3638,6 @@
       "category": "office",
       "description": "Grammar and writing checker",
       "alternatives": [
-        {
-          "name": "LanguageTool",
-          "url": "https://languagetool.org",
-          "repo_url": "https://github.com/languagetool-org/languagetool",
-          "description": "Grammar, style and spelling checker for English and more than 20 other languages; can run on your own machine.",
-          "license": "LGPL-2.1-or-later",
-          "license_source": "https://github.com/languagetool-org/languagetool/blob/master/README.md",
-          "platforms": [
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": null,
-          "last_updated": "2026-12-13",
-          "notes": "The README states that the core in this repository is LGPL; LanguageTool's commercial apps and hosted service are separate from it.",
-          "mirror_url": null,
-          "image": null
-        },
         {
           "name": "Harper",
           "url": "https://writewithharper.com",
@@ -3896,26 +3679,78 @@
       "description": "Online collaborative whiteboard",
       "alternatives": [
         {
-          "name": "Excalidraw",
-          "url": "https://excalidraw.com",
-          "repo_url": "https://github.com/excalidraw/excalidraw",
-          "description": "Browser whiteboard with a hand-drawn look, live collaboration and end-to-end encryption.",
-          "license": "MIT",
-          "license_source": "https://github.com/excalidraw/excalidraw/blob/master/LICENSE",
+          "name": "OpenBoard",
+          "url": "https://openboard.ch",
+          "repo_url": "https://github.com/OpenBoard-org/OpenBoard",
+          "mirror_url": null,
+          "description": "Interactive whiteboard for teaching: write, draw and annotate on pages with pen, tablet or mouse.",
+          "license": "GPL-3.0-only",
+          "license_source": "https://github.com/OpenBoard-org/OpenBoard/blob/HEAD/LICENSE",
           "platforms": [
-            "web"
+            "windows",
+            "macos",
+            "linux"
           ],
-          "web": true,
-          "launch_url": "https://excalidraw.com",
-          "mcp": true,
-          "mcp_source": "https://github.com/excalidraw/excalidraw-mcp",
+          "web": false,
+          "launch_url": null,
+          "mcp": false,
+          "mcp_source": null,
           "ai_built": false,
           "ai_built_source": null,
           "status": "stable",
           "stars": null,
-          "last_updated": "2026-12-13",
-          "notes": "Cloud storage, team workspaces and comments belong to the paid Excalidraw+ service.",
+          "last_updated": "2026-12-04",
+          "notes": "Single-user board for presenting; it has no real-time multi-user editing.",
+          "image": null
+        },
+        {
+          "name": "Drawpile",
+          "url": "https://drawpile.net",
+          "repo_url": "https://github.com/drawpile/Drawpile",
           "mirror_url": null,
+          "description": "Shared drawing canvas where several people sketch, paint and chat together in real time.",
+          "license": "GPL-3.0-or-later",
+          "license_source": "https://github.com/drawpile/Drawpile/blob/HEAD/LICENSE.txt",
+          "platforms": [
+            "windows",
+            "macos",
+            "linux"
+          ],
+          "web": false,
+          "launch_url": null,
+          "mcp": false,
+          "mcp_source": null,
+          "ai_built": false,
+          "ai_built_source": null,
+          "status": "stable",
+          "stars": null,
+          "last_updated": "2026-12-11",
+          "notes": "Built for freehand drawing rather than sticky notes; guests can also join some sessions from a browser via an invite link.",
+          "image": null
+        },
+        {
+          "name": "Rnote",
+          "url": "https://rnote.flxzt.net",
+          "repo_url": "https://github.com/flxzt/rnote",
+          "mirror_url": null,
+          "description": "Infinite-canvas sketching and handwritten-notes app for pen tablets, with shapes, PDF import and export.",
+          "license": "GPL-3.0-or-later",
+          "license_source": "https://github.com/flxzt/rnote/blob/HEAD/LICENSE",
+          "platforms": [
+            "windows",
+            "macos",
+            "linux"
+          ],
+          "web": false,
+          "launch_url": null,
+          "mcp": false,
+          "mcp_source": null,
+          "ai_built": false,
+          "ai_built_source": null,
+          "status": "beta",
+          "stars": null,
+          "last_updated": "2026-12-11",
+          "notes": "Single-user only, and the file format may still change between versions.",
           "image": null
         }
       ],
@@ -3937,42 +3772,40 @@
       "description": "Team chat",
       "alternatives": [
         {
-          "name": "Mattermost",
-          "url": "https://mattermost.com",
-          "repo_url": "https://github.com/mattermost/mattermost",
-          "description": "Self-hosted team chat with channels, voice calls, screen sharing and workflow automation.",
+          "name": "Cinny",
+          "url": "https://cinny.in",
+          "repo_url": "https://github.com/cinnyapp/cinny",
+          "mirror_url": null,
+          "description": "Team chat app for the open Matrix network, with rooms, spaces, threads and end-to-end encryption.",
           "license": "AGPL-3.0-only",
-          "license_source": "https://github.com/mattermost/mattermost/blob/master/LICENSE.txt",
+          "license_source": "https://github.com/cinnyapp/cinny/blob/HEAD/LICENSE",
           "platforms": [
-            "web",
             "windows",
             "macos",
-            "linux"
+            "linux",
+            "web"
           ],
-          "web": false,
-          "launch_url": null,
+          "web": true,
+          "launch_url": "https://app.cinny.in",
           "mcp": false,
           "mcp_source": null,
           "ai_built": false,
           "ai_built_source": null,
           "status": "stable",
           "stars": null,
-          "last_updated": "2026-12-14",
-          "notes": "Open core: source is AGPL-3.0 and Mattermost's own builds are MIT; enterprise features, including the official MCP endpoint, need a paid licence.",
-          "mirror_url": null,
+          "last_updated": "2026-12-10",
+          "notes": "Needs a Matrix account, free on matrix.org or on a server that you run yourself.",
           "image": null
         },
         {
-          "name": "Zulip",
-          "url": "https://zulip.com",
-          "repo_url": "https://github.com/zulip/zulip",
-          "description": "Team chat that organises conversations into topics, for both live and asynchronous discussion.",
-          "license": "Apache-2.0",
-          "license_source": "https://github.com/zulip/zulip/blob/main/LICENSE",
+          "name": "FluffyChat",
+          "url": "https://fluffychat.im",
+          "repo_url": "https://github.com/krille-chan/fluffychat",
+          "mirror_url": null,
+          "description": "Easy Matrix chat app with group chats, spaces, voice messages, video calls and end-to-end encryption.",
+          "license": "AGPL-3.0-or-later",
+          "license_source": "https://github.com/krille-chan/fluffychat/blob/HEAD/LICENSE",
           "platforms": [
-            "web",
-            "windows",
-            "macos",
             "linux"
           ],
           "web": false,
@@ -3984,34 +3817,7 @@
           "status": "stable",
           "stars": null,
           "last_updated": "2026-12-13",
-          "notes": "Needs a self-hosted server or an account on the project's Zulip Cloud service.",
-          "mirror_url": null,
-          "image": null
-        },
-        {
-          "name": "Element",
-          "url": "https://element.io/",
-          "repo_url": "https://github.com/element-hq/element-web",
-          "description": "Chat client for the Matrix network, usable in a browser or as a desktop app.",
-          "license": "AGPL-3.0-or-later OR GPL-3.0-or-later",
-          "license_source": "https://github.com/element-hq/element-web/blob/develop/README.md",
-          "platforms": [
-            "web",
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": true,
-          "launch_url": "https://app.element.io",
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": null,
-          "last_updated": "2026-12-11",
-          "notes": "Needs an account on a Matrix server, either a public one or one you host; also offered under a paid commercial licence.",
-          "mirror_url": null,
+          "notes": "Needs a Matrix account, free on matrix.org or on a server that you run yourself.",
           "image": null
         }
       ],
@@ -4032,35 +3838,38 @@
       "description": "Video meetings",
       "alternatives": [
         {
-          "name": "Jitsi Meet",
-          "url": "https://jitsi.org/",
-          "repo_url": "https://github.com/jitsi/jitsi-meet",
-          "description": "Browser-based video meetings, usable on the public meet.jit.si service or on your own server.",
-          "license": "Apache-2.0",
-          "license_source": "https://github.com/jitsi/jitsi-meet/blob/master/LICENSE",
+          "name": "Jami",
+          "url": "https://jami.net",
+          "repo_url": "https://git.jami.net/savoirfairelinux/jami-client-qt",
+          "mirror_url": "https://github.com/savoirfairelinux/jami-client-qt",
+          "description": "Peer-to-peer app for encrypted video calls, group meetings, screen sharing and chat, with no central server.",
+          "license": "GPL-3.0-or-later",
+          "license_source": "https://github.com/savoirfairelinux/jami-client-qt/blob/HEAD/COPYING",
           "platforms": [
-            "web"
+            "windows",
+            "macos",
+            "linux"
           ],
-          "web": true,
-          "launch_url": "https://meet.jit.si",
+          "web": false,
+          "launch_url": null,
           "mcp": false,
           "mcp_source": null,
           "ai_built": false,
           "ai_built_source": null,
           "status": "stable",
           "stars": null,
-          "last_updated": "2026-12-11",
-          "notes": "On meet.jit.si, starting a meeting requires signing in with a Google, Facebook or GitHub account.",
-          "mirror_url": null,
+          "last_updated": "2026-12-12",
+          "notes": "Group calls run peer to peer, so large meetings depend on the host's bandwidth.",
           "image": null
         },
         {
-          "name": "BigBlueButton",
-          "url": "https://bigbluebutton.org",
-          "repo_url": "https://github.com/bigbluebutton/bigbluebutton",
-          "description": "Virtual classroom with audio, video, slides, whiteboard, polls and breakout rooms.",
-          "license": "LGPL-3.0-or-later",
-          "license_source": "https://github.com/bigbluebutton/bigbluebutton/blob/v4.0.x-develop/LICENSE",
+          "name": "Galene",
+          "url": "https://galene.org",
+          "repo_url": "https://github.com/jech/galene",
+          "mirror_url": null,
+          "description": "Light video meeting server for lectures and meetings, with screen sharing, recording and a browser client.",
+          "license": "MIT",
+          "license_source": "https://github.com/jech/galene/blob/HEAD/LICENCE",
           "platforms": [
             "web"
           ],
@@ -4072,9 +3881,8 @@
           "ai_built_source": null,
           "status": "stable",
           "stars": null,
-          "last_updated": "2026-12-14",
-          "notes": "Needs its own server (README: installs on Ubuntu 24.04); designed mainly for online teaching.",
-          "mirror_url": null,
+          "last_updated": "2026-12-03",
+          "notes": "Needs a server that you run yourself.",
           "image": null
         }
       ],
@@ -4098,81 +3906,36 @@
       "description": "Project and task tracking",
       "alternatives": [
         {
-          "name": "OpenProject",
-          "url": "https://www.openproject.org/",
-          "repo_url": "https://github.com/opf/openproject",
-          "description": "Web-based project management for tasks, bugs, agile workflows and roadmaps; can be self-hosted.",
-          "license": "GPL-3.0-only",
-          "license_source": "https://github.com/opf/openproject/blob/dev/COPYRIGHT",
+          "name": "Redmine",
+          "url": "https://www.redmine.org",
+          "repo_url": "https://svn.redmine.org/redmine",
+          "mirror_url": "https://github.com/redmine/redmine",
+          "description": "Web app for project and issue tracking with Gantt charts, calendars, wikis, time tracking and roles.",
+          "license": "GPL-2.0-or-later",
+          "license_source": "https://github.com/redmine/redmine/blob/HEAD/LICENSE.txt",
           "platforms": [
             "web"
           ],
           "web": false,
           "launch_url": null,
-          "mcp": true,
-          "mcp_source": "https://github.com/opf/openproject/blob/dev/docs/system-admin-guide/ai/mcp-server/README.md",
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": null,
-          "last_updated": "2026-12-14",
-          "notes": "The Community edition is free to self-host; hosting and Enterprise add-ons are paid.",
-          "mirror_url": null,
-          "image": null
-        },
-        {
-          "name": "Plane",
-          "url": "https://plane.so",
-          "repo_url": "https://github.com/makeplane/plane",
-          "description": "Project tracker for issues, cycles and product roadmaps; cloud-hosted or self-hosted.",
-          "license": "AGPL-3.0-only",
-          "license_source": "https://github.com/makeplane/plane/blob/preview/LICENSE.txt",
-          "platforms": [
-            "web"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": true,
-          "mcp_source": "https://github.com/makeplane/plane-mcp-server",
+          "mcp": false,
+          "mcp_source": null,
           "ai_built": false,
           "ai_built_source": null,
           "status": "stable",
           "stars": null,
           "last_updated": "2026-12-13",
-          "notes": "This repository is the self-hostable Community edition; Plane Cloud is the vendor's hosted service.",
-          "mirror_url": null,
+          "notes": "Needs a server that you run yourself.",
           "image": null
         },
         {
-          "name": "Vikunja",
-          "url": "https://vikunja.io/",
-          "repo_url": "https://github.com/go-vikunja/vikunja",
-          "description": "Task manager for personal and team to-do lists and boards; self-hosted or on the hosted service.",
-          "license": "AGPL-3.0-or-later",
-          "license_source": "https://github.com/go-vikunja/vikunja/blob/main/README.md",
-          "platforms": [
-            "web"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": true,
-          "mcp_source": "https://github.com/go-vikunja/vikunja/tree/main/pkg/modules/mcp",
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": null,
-          "last_updated": "2026-12-13",
-          "notes": "The hosted Vikunja Cloud and Vikunja Pro are paid; self-hosting is free.",
+          "name": "Kanboard",
+          "url": "https://kanboard.org",
+          "repo_url": "https://github.com/kanboard/kanboard",
           "mirror_url": null,
-          "image": null
-        },
-        {
-          "name": "WeKan",
-          "url": "https://wekan.fi/",
-          "repo_url": "https://github.com/wekan/wekan",
-          "description": "Collaborative kanban board application that you host yourself.",
+          "description": "Simple Kanban board web app with swimlanes, subtasks, automatic actions, plugins and a REST API.",
           "license": "MIT",
-          "license_source": "https://github.com/wekan/wekan/blob/main/LICENSE",
+          "license_source": "https://github.com/kanboard/kanboard/blob/HEAD/LICENSE",
           "platforms": [
             "web"
           ],
@@ -4185,31 +3948,7 @@
           "status": "stable",
           "stars": null,
           "last_updated": "2026-12-13",
-          "notes": "Self-hosted; paid hosting and commercial support are offered by the maintainer.",
-          "mirror_url": null,
-          "image": null
-        },
-        {
-          "name": "Taiga",
-          "url": "https://taiga.io",
-          "repo_url": "https://github.com/taigaio/taiga-back",
-          "description": "Web-based project management platform for agile teams; this repository is its server backend.",
-          "license": "MPL-2.0",
-          "license_source": "https://github.com/taigaio/taiga-back/blob/main/LICENSE",
-          "platforms": [
-            "web"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": null,
-          "last_updated": "2026-12-02",
-          "notes": "Self-hosted, or used through the project's hosted service.",
-          "mirror_url": null,
+          "notes": "Needs a server that you run yourself; the project is in maintenance mode (fixes, few new features).",
           "image": null
         }
       ],
@@ -4234,32 +3973,6 @@
       "description": "File sync and sharing",
       "alternatives": [
         {
-          "name": "Nextcloud",
-          "url": "https://nextcloud.com",
-          "repo_url": "https://github.com/nextcloud/server",
-          "description": "Self-hosted file sync and sharing server with apps for calendar, contacts, mail and video calls.",
-          "license": "AGPL-3.0-or-later",
-          "license_source": "https://github.com/nextcloud/server/blob/master/README.md",
-          "platforms": [
-            "web",
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": true,
-          "mcp_source": "https://docs.nextcloud.com/server/latest/admin_manual/ai/app_context_agent.html",
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": null,
-          "last_updated": "2026-12-14",
-          "notes": "Needs a server that you or a provider run; the MCP server comes with the optional Context Agent app.",
-          "mirror_url": null,
-          "image": null
-        },
-        {
           "name": "Syncthing",
           "url": "https://syncthing.net/",
           "repo_url": "https://github.com/syncthing/syncthing",
@@ -4283,6 +3996,31 @@
           "notes": "Syncs between devices only; it does not provide cloud storage or share links.",
           "mirror_url": null,
           "image": null
+        },
+        {
+          "name": "LocalSend",
+          "url": "https://localsend.org",
+          "repo_url": "https://github.com/localsend/localsend",
+          "mirror_url": null,
+          "description": "Sends files and text between nearby devices over the local network, encrypted, with no account or cloud.",
+          "license": "Apache-2.0",
+          "license_source": "https://github.com/localsend/localsend/blob/HEAD/LICENSE",
+          "platforms": [
+            "windows",
+            "macos",
+            "linux"
+          ],
+          "web": false,
+          "launch_url": null,
+          "mcp": false,
+          "mcp_source": null,
+          "ai_built": false,
+          "ai_built_source": null,
+          "status": "stable",
+          "stars": null,
+          "last_updated": "2026-12-14",
+          "notes": "Transfers files between devices on the same network; it does not keep folders in sync.",
+          "image": null
         }
       ],
       "also": [
@@ -4303,32 +4041,6 @@
       "category": "work",
       "description": "Password manager",
       "alternatives": [
-        {
-          "name": "Bitwarden",
-          "url": "https://bitwarden.com",
-          "repo_url": "https://github.com/bitwarden/clients",
-          "description": "Password manager with web, browser-extension and desktop clients; the server can be self-hosted.",
-          "license": "GPL-3.0-only",
-          "license_source": "https://github.com/bitwarden/clients/blob/main/LICENSE.txt",
-          "platforms": [
-            "web",
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": true,
-          "mcp_source": "https://github.com/bitwarden/mcp-server",
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": null,
-          "last_updated": "2026-12-11",
-          "notes": "Clients are GPL-3.0 and the server AGPL-3.0, except the bitwarden_license folders (separate Bitwarden licence); needs a Bitwarden account or a self-hosted server.",
-          "mirror_url": null,
-          "image": null
-        },
         {
           "name": "KeePassXC",
           "url": "https://keepassxc.org",
@@ -4353,6 +4065,30 @@
           "notes": "No built-in cloud sync; the database file has to be moved between devices by other means.",
           "mirror_url": null,
           "image": null
+        },
+        {
+          "name": "KeePass Password Safe",
+          "url": "https://keepass.info",
+          "repo_url": "https://sourceforge.net/projects/keepass/",
+          "mirror_url": null,
+          "description": "Offline password manager that keeps passwords in one encrypted database file, with plugins and autotype.",
+          "license": "GPL-2.0-or-later",
+          "license_source": "https://sourceforge.net/projects/keepass/",
+          "platforms": [
+            "windows",
+            "linux"
+          ],
+          "web": false,
+          "launch_url": null,
+          "mcp": false,
+          "mcp_source": null,
+          "ai_built": false,
+          "ai_built_source": null,
+          "status": "stable",
+          "stars": null,
+          "last_updated": "2026-05-01",
+          "notes": "Built for Windows; runs on Linux through Mono. Source is on SourceForge, not GitHub.",
+          "image": null
         }
       ],
       "also": [
@@ -4371,40 +4107,15 @@
       "description": "No-code database and spreadsheet",
       "alternatives": [
         {
-          "name": "Baserow",
-          "url": "https://baserow.io",
-          "repo_url": "https://github.com/baserow/baserow",
-          "description": "No-code database with a spreadsheet-style interface, plus application, automation and dashboard builders.",
+          "name": "Saltcorn",
+          "url": "https://saltcorn.com",
+          "repo_url": "https://github.com/saltcorn/saltcorn",
+          "mirror_url": null,
+          "description": "Build database apps without code: define tables, then design list, edit and form views by drag and drop.",
           "license": "MIT",
-          "license_source": "https://github.com/baserow/baserow/blob/develop/LICENSE",
+          "license_source": "https://github.com/saltcorn/saltcorn/blob/HEAD/LICENSE",
           "platforms": [
             "web"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": true,
-          "mcp_source": "https://github.com/baserow/baserow-mcp",
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": null,
-          "last_updated": "2026-12-11",
-          "notes": "Open core: code in the premium and enterprise folders is under separate paid licences.",
-          "mirror_url": null,
-          "image": null
-        },
-        {
-          "name": "Grist",
-          "url": "https://www.getgrist.com",
-          "repo_url": "https://github.com/gristlabs/grist-core",
-          "description": "Spreadsheet-database hybrid with Python formulas; self-hosted, with a desktop app for local files.",
-          "license": "Apache-2.0",
-          "license_source": "https://github.com/gristlabs/grist-core/blob/main/LICENSE.txt",
-          "platforms": [
-            "web",
-            "windows",
-            "macos",
-            "linux"
           ],
           "web": false,
           "launch_url": null,
@@ -4414,9 +4125,8 @@
           "ai_built_source": null,
           "status": "stable",
           "stars": null,
-          "last_updated": "2026-12-11",
-          "notes": "Some features, including the built-in MCP server, exist only in the vendor's full edition and not in grist-core.",
-          "mirror_url": null,
+          "last_updated": "2026-12-04",
+          "notes": "Needs a server that you run yourself. The free shared instance at saltcorn.com is for trying it out only.",
           "image": null
         }
       ],
@@ -4434,12 +4144,13 @@
       "description": "API client and testing tool",
       "alternatives": [
         {
-          "name": "Bruno",
-          "url": "https://www.usebruno.com",
-          "repo_url": "https://github.com/usebruno/bruno",
-          "description": "Desktop API client that stores request collections as plain files in a folder on your disk.",
-          "license": "MIT",
-          "license_source": "https://github.com/usebruno/bruno/blob/main/license.md",
+          "name": "Posting",
+          "url": "https://posting.sh",
+          "repo_url": "https://github.com/darrenburns/posting",
+          "mirror_url": null,
+          "description": "Keyboard-driven HTTP client that runs in the terminal; requests are saved as readable YAML files.",
+          "license": "Apache-2.0",
+          "license_source": "https://github.com/darrenburns/posting/blob/HEAD/LICENSE",
           "platforms": [
             "windows",
             "macos",
@@ -4447,41 +4158,40 @@
           ],
           "web": false,
           "launch_url": null,
-          "mcp": true,
-          "mcp_source": "https://github.com/usebruno/bruno-mcp",
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": null,
-          "last_updated": "2026-12-13",
-          "notes": "The vendor also sells paid editions with extra features.",
-          "mirror_url": null,
-          "image": null
-        },
-        {
-          "name": "Hoppscotch",
-          "url": "https://hoppscotch.io",
-          "repo_url": "https://github.com/hoppscotch/hoppscotch",
-          "description": "API request builder and tester that runs in the browser, with desktop apps also available.",
-          "license": "MIT",
-          "license_source": "https://github.com/hoppscotch/hoppscotch/blob/main/LICENSE",
-          "platforms": [
-            "web",
-            "windows",
-            "macos",
-            "linux"
-          ],
-          "web": true,
-          "launch_url": "https://hoppscotch.io",
           "mcp": false,
           "mcp_source": null,
           "ai_built": false,
           "ai_built_source": null,
           "status": "stable",
           "stars": null,
-          "last_updated": "2026-11-27",
-          "notes": "The README marks some features as Enterprise edition only.",
+          "last_updated": "2026-12-09",
+          "notes": "Terminal app with no graphical window; no WebSocket support.",
+          "image": null
+        },
+        {
+          "name": "Restfox",
+          "url": "https://restfox.dev",
+          "repo_url": "https://github.com/flawiddsouza/Restfox",
           "mirror_url": null,
+          "description": "Offline-first HTTP, GraphQL and WebSocket testing client for the browser and desktop, with collections and environments.",
+          "license": "MIT",
+          "license_source": "https://github.com/flawiddsouza/Restfox/blob/HEAD/LICENSE",
+          "platforms": [
+            "windows",
+            "macos",
+            "linux",
+            "web"
+          ],
+          "web": true,
+          "launch_url": "https://restfox.dev",
+          "mcp": false,
+          "mcp_source": null,
+          "ai_built": false,
+          "ai_built_source": null,
+          "status": "beta",
+          "stars": null,
+          "last_updated": "2026-12-05",
+          "notes": "Still on 0.x version numbers.",
           "image": null
         }
       ],
@@ -4500,35 +4210,13 @@
       "description": "Website traffic analytics",
       "alternatives": [
         {
-          "name": "Matomo",
-          "url": "https://matomo.org",
-          "repo_url": "https://github.com/matomo-org/matomo",
-          "description": "Web analytics platform that you install on your own server, so visitor data stays with you.",
-          "license": "GPL-3.0-or-later",
-          "license_source": "https://github.com/matomo-org/matomo/blob/6.x-dev/README.md",
-          "platforms": [
-            "web"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": true,
-          "mcp_source": "https://github.com/matomo-org/plugin-McpServer",
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": null,
-          "last_updated": "2026-12-14",
-          "notes": "Self-hosting is free; the Matomo Cloud hosted service is paid. The MCP server is a separate official plugin.",
+          "name": "Ackee",
+          "url": "https://ackee.electerious.com",
+          "repo_url": "https://github.com/electerious/Ackee",
           "mirror_url": null,
-          "image": null
-        },
-        {
-          "name": "Plausible Analytics",
-          "url": "https://plausible.io/",
-          "repo_url": "https://github.com/plausible/analytics",
-          "description": "Lightweight, cookie-free web analytics with a single dashboard; available as a self-hosted Community Edition.",
-          "license": "AGPL-3.0-or-later",
-          "license_source": "https://github.com/plausible/analytics/blob/master/README.md",
+          "description": "Privacy-focused website analytics that you host yourself, with a minimal dashboard, events and a GraphQL API.",
+          "license": "MIT",
+          "license_source": "https://github.com/electerious/Ackee/blob/HEAD/LICENSE",
           "platforms": [
             "web"
           ],
@@ -4540,32 +4228,54 @@
           "ai_built_source": null,
           "status": "stable",
           "stars": null,
-          "last_updated": "2026-12-11",
-          "notes": "The hosted service is paid; the free self-hosted Community Edition lacks some premium features (funnels, revenue goals, SSO, sites API).",
-          "mirror_url": null,
+          "last_updated": "2026-12-02",
+          "notes": "Needs a server that you run yourself.",
           "image": null
         },
         {
-          "name": "Umami",
-          "url": "https://umami.is",
-          "repo_url": "https://github.com/umami-software/umami",
-          "description": "Web analytics tool that reports pageviews, visitors, referrers and events for your sites.",
-          "license": "MIT",
-          "license_source": "https://github.com/umami-software/umami/blob/master/LICENSE",
+          "name": "Shynet",
+          "url": "https://github.com/milesmcc/shynet",
+          "repo_url": "https://github.com/milesmcc/shynet",
+          "mirror_url": null,
+          "description": "Cookie-free website analytics that you host yourself; it can track visits even without JavaScript.",
+          "license": "Apache-2.0",
+          "license_source": "https://github.com/milesmcc/shynet/blob/HEAD/LICENSE",
+          "platforms": [
+            "web"
+          ],
+          "web": false,
+          "launch_url": null,
+          "mcp": false,
+          "mcp_source": null,
+          "ai_built": false,
+          "ai_built_source": null,
+          "status": "stable",
+          "stars": null,
+          "last_updated": "2026-03-15",
+          "notes": "Needs a server that you run yourself.",
+          "image": null
+        },
+        {
+          "name": "Liwan",
+          "url": "https://liwan.dev",
+          "repo_url": "https://github.com/explodingcamera/liwan",
+          "mirror_url": null,
+          "description": "Light, cookie-free website analytics in one program with a built-in database and real-time dashboard.",
+          "license": "Apache-2.0",
+          "license_source": "https://github.com/explodingcamera/liwan/blob/HEAD/LICENSE.md",
           "platforms": [
             "web"
           ],
           "web": false,
           "launch_url": null,
           "mcp": true,
-          "mcp_source": "https://github.com/umami-software/umami/tree/master/packages/mcp",
+          "mcp_source": "https://github.com/explodingcamera/liwan/blob/HEAD/README.md",
           "ai_built": false,
           "ai_built_source": null,
           "status": "stable",
           "stars": null,
-          "last_updated": "2026-12-02",
-          "notes": "Needs a self-hosted server, or the vendor's Umami Cloud service.",
-          "mirror_url": null,
+          "last_updated": "2026-12-13",
+          "notes": "Needs a server that you run yourself.",
           "image": null
         }
       ],
@@ -4611,26 +4321,26 @@
           "image": null
         },
         {
-          "name": "Metabase",
-          "url": "https://www.metabase.com",
-          "repo_url": "https://github.com/metabase/metabase",
-          "description": "Web tool for asking questions of your data and building dashboards, with alerts and scheduled reports.",
-          "license": "AGPL-3.0-only",
-          "license_source": "https://github.com/metabase/metabase/blob/master/LICENSE.txt",
+          "name": "Redash",
+          "url": "https://redash.io",
+          "repo_url": "https://github.com/getredash/redash",
+          "mirror_url": null,
+          "description": "Write SQL queries against many data sources, turn results into charts, and combine them into shared dashboards.",
+          "license": "BSD-2-Clause",
+          "license_source": "https://github.com/getredash/redash/blob/HEAD/LICENSE",
           "platforms": [
             "web"
           ],
           "web": false,
           "launch_url": null,
-          "mcp": true,
-          "mcp_source": "https://github.com/metabase/metabase/blob/master/docs/ai/mcp.md",
+          "mcp": false,
+          "mcp_source": null,
           "ai_built": false,
           "ai_built_source": null,
           "status": "stable",
           "stars": null,
-          "last_updated": "2026-12-14",
-          "notes": "Only the Open Source edition is AGPL; code in the enterprise folder and the Pro/Enterprise plans are commercial.",
-          "mirror_url": null,
+          "last_updated": "2026-12-01",
+          "notes": "Needs a server that you run yourself. Charts are built from SQL queries, not drag-and-drop fields.",
           "image": null
         }
       ],
@@ -4650,35 +4360,13 @@
       "description": "Meeting scheduling links",
       "alternatives": [
         {
-          "name": "Easy!Appointments",
-          "url": "https://easyappointments.org",
-          "repo_url": "https://github.com/alextselegidis/easyappointments",
-          "description": "Self-hosted appointment scheduling web app that runs on PHP and MySQL.",
-          "license": "GPL-3.0-only",
-          "license_source": "https://github.com/alextselegidis/easyappointments/blob/main/README.md",
-          "platforms": [
-            "web"
-          ],
-          "web": false,
-          "launch_url": null,
-          "mcp": false,
-          "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
-          "status": "stable",
-          "stars": null,
-          "last_updated": "2026-11-13",
-          "notes": "Needs your own web server; premium features and services are sold separately.",
+          "name": "calit",
+          "url": "https://asm0dey.github.io/calit/",
+          "repo_url": "https://github.com/asm0dey/calit",
           "mirror_url": null,
-          "image": null
-        },
-        {
-          "name": "Cal.diy",
-          "url": "https://github.com/calcom/cal.diy",
-          "repo_url": "https://github.com/calcom/cal.diy",
-          "description": "Self-hosted scheduling platform; the MIT-licensed community edition of Cal.com.",
-          "license": "MIT",
-          "license_source": "https://github.com/calcom/cal.diy/blob/main/LICENSE",
+          "description": "Self-hosted booking pages for several users: meeting types, availability, approvals and optional Google Calendar sync.",
+          "license": "AGPL-3.0-only",
+          "license_source": "https://github.com/asm0dey/calit/blob/HEAD/LICENSE",
           "platforms": [
             "web"
           ],
@@ -4686,13 +4374,12 @@
           "launch_url": null,
           "mcp": false,
           "mcp_source": null,
-          "ai_built": false,
-          "ai_built_source": null,
+          "ai_built": true,
+          "ai_built_source": "https://github.com/asm0dey/calit/commits/main",
           "status": "beta",
           "stars": null,
-          "last_updated": "2026-11-13",
-          "notes": "README says it is recommended only for personal, non-production use and that Cal.com's team and enterprise features have been removed.",
-          "mirror_url": null,
+          "last_updated": "2026-12-11",
+          "notes": "Needs a server that you run yourself (Docker and Postgres); a young one-developer project started in June 2026.",
           "image": null
         }
       ],
@@ -4710,12 +4397,13 @@
       "description": "Remote desktop access",
       "alternatives": [
         {
-          "name": "RustDesk",
-          "url": "https://rustdesk.com",
-          "repo_url": "https://github.com/rustdesk/rustdesk",
-          "description": "Remote desktop app for viewing and controlling another computer, with an option to run your own relay server.",
-          "license": "AGPL-3.0-only",
-          "license_source": "https://github.com/rustdesk/rustdesk/blob/master/LICENCE",
+          "name": "TigerVNC",
+          "url": "https://tigervnc.org",
+          "repo_url": "https://github.com/TigerVNC/tigervnc",
+          "mirror_url": null,
+          "description": "Fast VNC viewer and server for remote control of desktops, with TLS encryption.",
+          "license": "GPL-2.0-or-later",
+          "license_source": "https://github.com/TigerVNC/tigervnc/blob/HEAD/LICENCE.TXT",
           "platforms": [
             "windows",
             "macos",
@@ -4729,9 +4417,54 @@
           "ai_built_source": null,
           "status": "stable",
           "stars": null,
-          "last_updated": "2026-12-13",
-          "notes": "Uses the project's public rendezvous/relay servers unless you set up your own; RustDesk Server Pro is a paid product.",
+          "last_updated": "2026-12-14",
+          "notes": "Direct connections only; reaching a computer over the internet needs a VPN or port forwarding.",
+          "image": null
+        },
+        {
+          "name": "Apache Guacamole",
+          "url": "https://guacamole.apache.org",
+          "repo_url": "https://github.com/apache/guacamole-client",
           "mirror_url": null,
+          "description": "Remote desktop gateway that opens RDP, VNC and SSH sessions in a web browser, with no client to install.",
+          "license": "Apache-2.0",
+          "license_source": "https://github.com/apache/guacamole-client/blob/HEAD/LICENSE",
+          "platforms": [
+            "web"
+          ],
+          "web": false,
+          "launch_url": null,
+          "mcp": false,
+          "mcp_source": null,
+          "ai_built": false,
+          "ai_built_source": null,
+          "status": "stable",
+          "stars": null,
+          "last_updated": "2026-12-11",
+          "notes": "Needs a server that you run yourself (guacamole-server plus the web app).",
+          "image": null
+        },
+        {
+          "name": "MeshCentral",
+          "url": "https://meshcentral.com",
+          "repo_url": "https://github.com/Ylianst/MeshCentral",
+          "mirror_url": null,
+          "description": "Web-based remote desktop, terminal and file access for many computers through small agents.",
+          "license": "Apache-2.0",
+          "license_source": "https://github.com/Ylianst/MeshCentral/blob/HEAD/LICENSE",
+          "platforms": [
+            "web"
+          ],
+          "web": false,
+          "launch_url": null,
+          "mcp": false,
+          "mcp_source": null,
+          "ai_built": false,
+          "ai_built_source": null,
+          "status": "stable",
+          "stars": null,
+          "last_updated": "2026-12-13",
+          "notes": "Needs a server that you run yourself.",
           "image": null
         }
       ],
