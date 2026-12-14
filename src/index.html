@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -14,10 +14,10 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0d1220">
+<meta name="theme-color" content="#f3f4f8">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
-<script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('openswap-theme');if(t){document.documentElement.dataset.theme=t;if(t==='light')document.querySelector('meta[name=theme-color]').content='#f3f4f8'}}catch(e){}</script>
+<script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('openswap-theme');if(t){document.documentElement.dataset.theme=t;if(t==='dark')document.querySelector('meta[name=theme-color]').content='#0d1220'}}catch(e){}</script>
 <style>{{CSS}}</style>
 </head>
 <body>
@@ -44,13 +44,18 @@
       <span class="sep" aria-hidden="true"></span>
       <button class="chip flag" type="button" data-flag="web" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="#i-web"/></svg>Runs in browser</button>
       <button class="chip flag" type="button" data-flag="mcp" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="#i-agent"/></svg>AI-agent ready (MCP)</button>
-      <button class="chip flag" type="button" data-flag="ai" aria-pressed="false"><svg class="i" aria-hidden="true"><use href="#i-spark"/></svg>AI-built</button>
+      <button class="chip flag" type="button" data-flag="ai" aria-pressed="true"><svg class="i" aria-hidden="true"><use href="#i-spark"/></svg>AI-built</button>
     </div>
   </div>
 
   <div class="wrap" id="tools">
     <p class="status" id="status" role="status" aria-live="polite">{{TOOL_COUNT}} familiar programs, {{ALT_COUNT}} free alternatives. Hover or tap one to see what you can use instead.</p>
     {{GROUPS}}
+    <div class="empty" id="flag-empty" hidden>
+      <h2 id="flag-empty-text"></h2>
+      <p>The filter chips above narrow the list. Turn them off to see every free alternative.</p>
+      <button class="btn btn-solid" type="button" id="clear-flags">Show all matches</button>
+    </div>
     <div class="empty" id="empty" hidden>
       <h2>Nothing listed for <span id="empty-q"></span> yet</h2>
       <p>Check the spelling, or suggest the tool and an open-source alternative will be looked for.</p>

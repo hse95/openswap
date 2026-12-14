@@ -8,7 +8,9 @@
   const $ = (s, r = document) => r.querySelector(s);
   const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 
-  const state = { q: '', cat: 'all', flags: new Set() };
+  // AI-built tools are shown by default; the chip turns the filter off.
+  const DEFAULT_FLAGS = ['ai'];
+  const state = { q: '', cat: 'all', flags: new Set(DEFAULT_FLAGS) };
   const phone = window.matchMedia('(max-width: 40rem)');
   const noHover = window.matchMedia('(hover: none)');
 
@@ -83,15 +85,20 @@
   const statusEl = $('#status');
   const emptyEl = $('#empty');
   const input = $('#q');
+  const flagEmptyEl = $('#flag-empty');
   const searchBox = $('.search');
 
+  const flagLabel = { web: 'Runs in browser', mcp: 'AI-agent ready (MCP)', ai: 'AI-built' };
   function apply() {
     const found = searchIds(state.q);
     let shown = 0;
+    let withoutFlags = 0;
     for (const li of $$('.tile')) {
       const t = byId.get(li.dataset.id);
       const alts = matchAlts(t);
-      const ok = alts.length > 0 && (state.cat === 'all' || t.category === state.cat) && (!found || found.ids.has(t.id));
+      const base = (state.cat === 'all' || t.category === state.cat) && (!found || found.ids.has(t.id));
+      if (base) withoutFlags++;
+      const ok = alts.length > 0 && base;
       li.hidden = !ok;
       if (ok) {
         shown++;
@@ -112,15 +119,25 @@
       g.hidden = n === 0;
       $('h2 small', g).textContent = String(n);
     }
+    const flagsOnly = !found && state.cat === 'all' && state.flags.size > 0;
     const filtered = found || state.cat !== 'all' || state.flags.size;
-    emptyEl.hidden = shown > 0;
+    // Nothing shown only because of a flag filter: offer to show everything that matches.
+    const hiddenByFlags = shown === 0 && withoutFlags > 0 && state.flags.size > 0;
+    emptyEl.hidden = shown > 0 || hiddenByFlags;
+    flagEmptyEl.hidden = !hiddenByFlags;
+    if (hiddenByFlags) {
+      $('#flag-empty-text').textContent = `No ${state.q.trim() ? `alternative for “${state.q.trim()}”` : 'alternative here'} matches the filter: ${[...state.flags].map((f) => flagLabel[f]).join(', ')}.`;
+      $('#clear-flags').textContent = `Show all ${withoutFlags} ${withoutFlags === 1 ? 'match' : 'matches'}`;
+    }
     if (!shown) {
       $('#empty-q').textContent = state.q.trim() ? `“${state.q.trim()}”` : 'that filter';
     }
     statusEl.textContent = !filtered
       ? `${data.programCount} familiar programs, ${data.altCount} free alternatives. Hover or tap one to see what you can use instead.`
+      : flagsOnly && state.flags.size === 1 && state.flags.has('ai')
+      ? `Showing the ${shown} tools that have an AI-built alternative. Turn off “AI-built” to see all ${data.programCount} programs.`
       : shown === 0 ? ''
-      : `${shown} ${shown === 1 ? 'match' : 'matches'}${found && found.fuzzy ? ` close to “${state.q.trim()}”` : ''}`;
+      : `${shown} ${shown === 1 ? 'match' : 'matches'}${found && found.fuzzy ? ` close to “${state.q.trim()}”` : ''}${state.flags.size ? ` (filtered: ${[...state.flags].map((f) => flagLabel[f]).join(', ')})` : ''}`;
     searchBox.classList.toggle('has-q', state.q.length > 0);
   }
 
@@ -151,10 +168,14 @@
       apply();
     });
   }
+  function setFlags(list) {
+    state.flags = new Set(list);
+    $$('.chip[data-flag]').forEach((c) => c.setAttribute('aria-pressed', String(state.flags.has(c.dataset.flag))));
+  }
+  $('#clear-flags').addEventListener('click', () => { setFlags([]); apply(); });
   $('#reset').addEventListener('click', () => {
-    input.value = ''; state.q = ''; state.cat = 'all'; state.flags.clear();
+    input.value = ''; state.q = ''; state.cat = 'all'; setFlags([]);
     $$('.chip[data-cat]').forEach((c) => c.setAttribute('aria-pressed', String(c.dataset.cat === 'all')));
-    $$('.chip[data-flag]').forEach((c) => c.setAttribute('aria-pressed', 'false'));
     apply();
     input.focus();
   });
@@ -222,6 +243,8 @@
     const id = linkId.get(slug(raw));
     if (!id) return;
     const li = $(`.tile[data-id="${CSS.escape(id)}"]`);
+    // A shared link must show its tool even when the default filter would hide it.
+    if (li && li.hidden) { setFlags([]); apply(); }
     if (li) li.scrollIntoView({ block: 'center' });
     openPanel(id, li && $('.more', li));
   }

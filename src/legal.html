@@ -1,15 +1,15 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en" data-theme="light">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Legal notice | OpenSwap</title>
 <meta name="description" content="OpenSwap legal notice: independence, trademarks, third-party projects, no warranty, and how to request a correction or removal.">
 <link rel="canonical" href="{{URL}}legal/">
-<meta name="theme-color" content="#0d1220">
+<meta name="theme-color" content="#f3f4f8">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="../fonts/bricolage-grotesque-latin.woff2" as="font" type="font/woff2" crossorigin>
-<script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('openswap-theme');if(t){document.documentElement.dataset.theme=t;if(t==='light')document.querySelector('meta[name=theme-color]').content='#f3f4f8'}}catch(e){}</script>
+<script>document.documentElement.classList.add('js');try{var t=localStorage.getItem('openswap-theme');if(t){document.documentElement.dataset.theme=t;if(t==='dark')document.querySelector('meta[name=theme-color]').content='#0d1220'}}catch(e){}</script>
 <style>{{CSS}}</style>
 </head>
 <body>
@@ -52,6 +52,6 @@
   </article>
 </main>
 {{FOOTER}}
-<script>document.getElementById('theme').addEventListener('click',function(){var r=document.documentElement,n=r.dataset.theme==='light'?'dark':'light';r.dataset.theme=n;try{localStorage.setItem('openswap-theme',n)}catch(e){}});</script>
+<script>document.getElementById('theme').addEventListener('click',function(){var r=document.documentElement,n=r.dataset.theme==='light'?'dark':'light';r.dataset.theme=n;document.querySelector('meta[name=theme-color]').content=n==='light'?'#f3f4f8':'#0d1220';try{localStorage.setItem('openswap-theme',n)}catch(e){}});</script>
 </body>
 </html>
